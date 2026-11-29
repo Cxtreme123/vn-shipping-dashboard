@@ -10,7 +10,7 @@
   "terminalHint": "Tan Cang",
   "pob": "01:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -23,7 +23,7 @@
   "terminalHint": "Tan Cang",
   "pob": "02:00",
   "alongside": "06:00",
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -36,7 +36,7 @@
   "terminalHint": "Cat Lai",
   "pob": "02:30",
   "alongside": "04:00",
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -49,7 +49,7 @@
   "terminalHint": "Tan Cang",
   "pob": "03:00",
   "alongside": "06:00",
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -62,7 +62,7 @@
   "terminalHint": "Cat Lai",
   "pob": "09:30",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -75,7 +75,7 @@
   "terminalHint": "Tan Cang",
   "pob": "11:00",
   "alongside": "13:00",
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -83,12 +83,12 @@
   "vessel": "TRUONG AN 03",
   "draught": 7.0,
   "loa": 111.0,
-  "wharf": "H25 - CanGio",
+  "wharf": "P/s1 - CanGio",
   "port": "HCMC",
   "terminalHint": "Tan Cang",
   "pob": "16:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -101,7 +101,7 @@
   "terminalHint": "Cat Lai",
   "pob": "17:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -109,12 +109,12 @@
   "vessel": "EVER OASIS",
   "draught": 10.5,
   "loa": 195.0,
-  "wharf": "P/s3 - CL3",
+  "wharf": "P/s3 - CL4",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "17:00",
+  "pob": "17:30",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -127,7 +127,7 @@
   "terminalHint": "Cat Lai",
   "pob": "18:00",
   "alongside": "21:00",
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -135,12 +135,25 @@
   "vessel": "POS SINGAPORE",
   "draught": 8.2,
   "loa": 172.0,
-  "wharf": "H25 - TCHP",
+  "wharf": "P/s1 - TCHP",
   "port": "HCMC",
   "terminalHint": "TCHP",
-  "pob": "19:00",
+  "pob": "18:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
+ },
+ {
+  "source": "tancangpilot",
+  "direction": "ARRIVING",
+  "vessel": "ADORA FLORA CITY",
+  "draught": 8.2,
+  "loa": 342.0,
+  "wharf": "CR - P/S",
+  "port": "HCMC",
+  "terminalHint": "P/S",
+  "pob": "22:00",
+  "alongside": null,
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -153,7 +166,7 @@
   "terminalHint": "CM4",
   "pob": "02:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -166,7 +179,7 @@
   "terminalHint": "P/S3",
   "pob": "02:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -179,7 +192,7 @@
   "terminalHint": "K12B",
   "pob": "11:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -192,7 +205,7 @@
   "terminalHint": "Cat Lai",
   "pob": "05:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -200,12 +213,12 @@
   "vessel": "KMTC TAIPEIS",
   "draught": 8.8,
   "loa": 172.0,
-  "wharf": "CL1 - P/s3",
+  "wharf": "CL1 - P/s2",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
   "pob": "07:30",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -213,12 +226,12 @@
   "vessel": "PEGASUS PROTO",
   "draught": 8.5,
   "loa": 172.0,
-  "wharf": "BNPH - P/s3",
+  "wharf": "BNPH - P/s2",
   "port": "HCMC",
   "terminalHint": "Tan Cang",
   "pob": "06:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -226,12 +239,12 @@
   "vessel": "TRUONG AN 06",
   "draught": 3.0,
   "loa": 96.0,
-  "wharf": "CanGio - H25",
+  "wharf": "CanGio - P/s2",
   "port": "HCMC",
   "terminalHint": "Tan Cang",
   "pob": "06:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -239,12 +252,12 @@
   "vessel": "YUN GANG ZHI XING",
   "draught": 6.8,
   "loa": 159.0,
-  "wharf": "TCHP - H25",
+  "wharf": "TCHP - P/s2",
   "port": "HCMC",
   "terminalHint": "TCHP",
   "pob": "13:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -252,12 +265,12 @@
   "vessel": "HAI TIAN LONG",
   "draught": 4.0,
   "loa": 98.0,
-  "wharf": "BNPH - H25",
+  "wharf": "BNPH - P/s2",
   "port": "HCMC",
   "terminalHint": "Tan Cang",
   "pob": "13:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -268,9 +281,9 @@
   "wharf": "CL3 - P/s3",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "14:00",
+  "pob": "15:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -281,9 +294,9 @@
   "wharf": "CL4 - P/s3",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "14:00",
+  "pob": "21:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -294,9 +307,9 @@
   "wharf": "CL5 - P/s3",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "15:00",
+  "pob": "13:30",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -307,9 +320,9 @@
   "wharf": "CL2 - H25",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "15:30",
+  "pob": "20:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -322,7 +335,7 @@
   "terminalHint": "Cat Lai",
   "pob": "21:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -335,7 +348,7 @@
   "terminalHint": "Tan Cang",
   "pob": "23:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -343,12 +356,12 @@
   "vessel": "SAWASDEE INCHEON",
   "draught": 9.6,
   "loa": 172.0,
-  "wharf": "BP6 - CL4",
+  "wharf": "BP6 - CL3",
   "port": "HCMC",
   "terminalHint": "Tan Cang",
-  "pob": "14:00",
+  "pob": "15:00",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -361,7 +374,20 @@
   "terminalHint": "Tan Cang",
   "pob": "13:30",
   "alongside": null,
-  "planDt": "2026-11-29T08:10:00+07:00"
+  "planDt": "2026-11-29T15:50:00+07:00"
+ },
+ {
+  "source": "tancangpilot",
+  "direction": "SHIFTING",
+  "vessel": "MINH QUANG 05",
+  "draught": 6.4,
+  "loa": 105.0,
+  "wharf": "CanGio - Phao BP13",
+  "port": "HCMC",
+  "terminalHint": "Tan Cang",
+  "pob": "17:00",
+  "alongside": null,
+  "planDt": "2026-11-29T15:50:00+07:00"
  },
  {
   "source": "haiphong-plan",
@@ -509,6 +535,32 @@
  {
   "source": "haiphong-plan",
   "direction": "DEPARTING",
+  "vessel": "YM HORIZON",
+  "draught": 7.9,
+  "loa": 168.8,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "12:30",
+  "prevPort": "",
+  "nextPort": "Ho Chi Minh",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "FORTUNE NAVIGATOR",
+  "draught": 8.2,
+  "loa": 119.1,
+  "port": "HAIPHONG",
+  "terminalHint": "Chua Ve",
+  "time": "14:00",
+  "prevPort": "",
+  "nextPort": "Ho Chi Minh",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
   "vessel": "HONG RUN 18",
   "draught": 5.1,
   "loa": 121.0,
@@ -517,6 +569,19 @@
   "time": "14:30",
   "prevPort": "",
   "nextPort": "China",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "JJ SUN",
+  "draught": 7.8,
+  "loa": 147.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "22:30",
+  "prevPort": "",
+  "nextPort": "Hong Kong",
   "planDt": "2026-11-29"
  },
  {
@@ -652,19 +717,6 @@
  {
   "source": "haiphong-plan",
   "direction": "ARRIVING",
-  "vessel": "SUNNY ACACIA",
-  "draught": 8.2,
-  "loa": 137.6,
-  "port": "HAIPHONG",
-  "terminalHint": "Tan Vu",
-  "time": "11:30",
-  "prevPort": "China",
-  "nextPort": "",
-  "planDt": "2026-11-29"
- },
- {
-  "source": "haiphong-plan",
-  "direction": "ARRIVING",
   "vessel": "HANSA HOMBURG",
   "draught": 9.0,
   "loa": 175.5,
@@ -678,13 +730,26 @@
  {
   "source": "haiphong-plan",
   "direction": "ARRIVING",
+  "vessel": "SUNNY ACACIA",
+  "draught": 8.2,
+  "loa": 137.6,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "11:30",
+  "prevPort": "China",
+  "nextPort": "",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
   "vessel": "PHUC THAI",
   "draught": 7.8,
   "loa": 129.5,
   "port": "HAIPHONG",
   "terminalHint": "Chua Ve",
   "time": "12:00",
-  "prevPort": "Ho Chi Minh",
+  "prevPort": "Long Son",
   "nextPort": "",
   "planDt": "2026-11-29"
  },
@@ -713,5 +778,356 @@
   "prevPort": "Taiwan",
   "nextPort": "",
   "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "PACIFIC GRACE",
+  "draught": 8.2,
+  "loa": 144.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "15:30",
+  "prevPort": "Ho Chi Minh",
+  "nextPort": "",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "ACE GOLD",
+  "draught": 7.0,
+  "loa": 144.6,
+  "port": "HAIPHONG",
+  "terminalHint": "Chua Ve",
+  "time": "18:00",
+  "prevPort": "China",
+  "nextPort": "",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "XIN YUAN 237",
+  "draught": 6.0,
+  "loa": 114.3,
+  "port": "HAIPHONG",
+  "terminalHint": "VIMC Dinh Vu",
+  "time": "23:30",
+  "prevPort": "China",
+  "nextPort": "",
+  "planDt": "2026-11-29"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "MSC CAPE III",
+  "draught": 10.2,
+  "loa": 221.8,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HTIT)",
+  "time": "00:30",
+  "prevPort": "",
+  "nextPort": "Singapore",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "PHUC THAI",
+  "draught": 7.6,
+  "loa": 129.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Chua Ve",
+  "time": "04:00",
+  "prevPort": "",
+  "nextPort": "Long Son",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "PACIFIC GRACE",
+  "draught": 8.1,
+  "loa": 144.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "04:30",
+  "prevPort": "",
+  "nextPort": "Ho Chi Minh",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "OOCL BERLIN",
+  "draught": 9.5,
+  "loa": 366.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HICT)",
+  "time": "05:00",
+  "prevPort": "",
+  "nextPort": "China",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "UNI-PRUDENT",
+  "draught": 8.0,
+  "loa": 181.8,
+  "port": "HAIPHONG",
+  "terminalHint": "VIP Greenport",
+  "time": "06:30",
+  "prevPort": "",
+  "nextPort": "Taiwan",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "AAL MUMBAI",
+  "draught": 6.9,
+  "loa": 179.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "06:30",
+  "prevPort": "",
+  "nextPort": "China",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "SNL DA LIAN",
+  "draught": 7.9,
+  "loa": 147.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Hai Dinh Vu",
+  "time": "08:30",
+  "prevPort": "",
+  "nextPort": "Hong Kong",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "BIENDONG NAVIGATOR",
+  "draught": 8.6,
+  "loa": 149.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "08:30",
+  "prevPort": "",
+  "nextPort": "Ho Chi Minh",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "SUNNY ACACIA",
+  "draught": 7.0,
+  "loa": 137.6,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "08:30",
+  "prevPort": "",
+  "nextPort": "China",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "MSC UGANDA",
+  "draught": 13.1,
+  "loa": 260.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HTIT)",
+  "time": "09:00",
+  "prevPort": "",
+  "nextPort": "Ho Chi Minh",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "HANSA HOMBURG",
+  "draught": 9.3,
+  "loa": 175.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "10:30",
+  "prevPort": "",
+  "nextPort": "Singapore",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "DEPARTING",
+  "vessel": "XIN YUAN 237",
+  "draught": 4.8,
+  "loa": 114.3,
+  "port": "HAIPHONG",
+  "terminalHint": "VIMC Dinh Vu",
+  "time": "12:30",
+  "prevPort": "",
+  "nextPort": "China",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "GREAT LADY",
+  "draught": 5.0,
+  "loa": 118.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HICT)",
+  "time": "13:00",
+  "prevPort": "Hai Linh",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "HAIAN TIME",
+  "draught": 7.0,
+  "loa": 161.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Hai Dinh Vu",
+  "time": "13:30",
+  "prevPort": "Hai An",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "MORNING VINAFCO",
+  "draught": 7.6,
+  "loa": 115.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Chua Ve",
+  "time": "02:00",
+  "prevPort": "Ho Chi Minh",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "HAIAN TIME",
+  "draught": 8.9,
+  "loa": 161.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Hai An",
+  "time": "03:30",
+  "prevPort": "Ho Chi Minh",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "ZIM CANADA",
+  "draught": 12.0,
+  "loa": 329.9,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HTIT)",
+  "time": "08:30",
+  "prevPort": "Ho Chi Minh",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "YM WELLHEAD",
+  "draught": 13.0,
+  "loa": 368.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HICT)",
+  "time": "08:30",
+  "prevPort": "Ho Chi Minh",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "MACSTAR HAI PHONG",
+  "draught": 6.0,
+  "loa": 90.1,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "09:30",
+  "prevPort": "Nghi Son",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "HAIAN EAST",
+  "draught": 10.0,
+  "loa": 182.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "09:30",
+  "prevPort": "Singapore",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "PEGASUS DREAM",
+  "draught": 8.7,
+  "loa": 146.5,
+  "port": "HAIPHONG",
+  "terminalHint": "Hai An",
+  "time": "13:30",
+  "prevPort": "Korea",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "DONG HO",
+  "draught": 8.2,
+  "loa": 119.2,
+  "port": "HAIPHONG",
+  "terminalHint": "Tan Vu",
+  "time": "13:30",
+  "prevPort": "China",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "SITC JIANGSU",
+  "draught": 9.2,
+  "loa": 172.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Nam Dinh Vu",
+  "time": "15:30",
+  "prevPort": "Thailand",
+  "nextPort": "",
+  "planDt": "2026-11-30"
+ },
+ {
+  "source": "haiphong-plan",
+  "direction": "ARRIVING",
+  "vessel": "AN VU 68",
+  "draught": 4.6,
+  "loa": 70.0,
+  "port": "HAIPHONG",
+  "terminalHint": "Lach Huyen (HICT)",
+  "time": "16:00",
+  "prevPort": "Nghe An",
+  "nextPort": "",
+  "planDt": "2026-11-30"
  }
 ]

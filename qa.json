@@ -1,70 +1,85 @@
 {
- "calls": 554,
- "ataCoverage": 0.96,
- "atdCoverage": 0.671,
- "planLinked": 0.088,
- "predictedEtd": 0.444,
- "dupSchedEtaShare": 0.706,
- "modalTeu4Share": 0.15,
+ "calls": 548,
+ "ataCoverage": 0.956,
+ "atdCoverage": 0.686,
+ "planLinked": 0.12,
+ "predictedEtd": 0.412,
+ "dupSchedEtaShare": 0.695,
+ "modalTeu4Share": 0.13,
  "berthDrift": [
   {
    "port": "HAIPHONG",
    "terminal": "Lach Huyen (HICT)",
-   "n": 8,
+   "n": 12,
    "declared": [
     20.832,
     106.789
    ],
    "observedMedian": [
-    20.84109,
-    106.77619
+    20.83827,
+    106.77783
    ],
-   "driftKm": 1.67,
-   "flag": true
+   "driftKm": 1.35,
+   "flag": false
+  },
+  {
+   "port": "HAIPHONG",
+   "terminal": "Lach Huyen (HTIT)",
+   "n": 7,
+   "declared": [
+    20.827,
+    106.797
+   ],
+   "observedMedian": [
+    20.82751,
+    106.79581
+   ],
+   "driftKm": 0.14,
+   "flag": false
   },
   {
    "port": "HAIPHONG",
    "terminal": "Lach Huyen (HHIT)",
-   "n": 5,
+   "n": 6,
    "declared": [
     20.822,
     106.805
    ],
    "observedMedian": [
     20.82573,
-    106.82249
+    106.82261
    ],
-   "driftKm": 1.87,
+   "driftKm": 1.88,
    "flag": true
   },
   {
    "port": "HAIPHONG",
    "terminal": "Chua Ve",
-   "n": 8,
+   "n": 10,
    "declared": [
     20.869,
     106.667
    ],
    "observedMedian": [
-    20.87714,
-    106.67462
+    20.87748,
+    106.66063
    ],
-   "driftKm": 1.2,
+   "driftKm": 1.15,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 10,
+   "n": 9,
    "declared": [
     10.767,
     106.772
    ],
    "observedMedian": [
-    10.75797,
-    106.78571
+    10.74986,
+    106.78327
    ],
-   "driftKm": 1.8,
+   "driftKm": 2.26,
    "flag": true
   },
   {
@@ -76,55 +91,55 @@
     106.715
    ],
    "observedMedian": [
-    10.76461,
-    106.73382
+    10.7637,
+    106.73357
    ],
-   "driftKm": 2.21,
+   "driftKm": 2.23,
    "flag": true
   },
   {
    "port": "HCMC",
    "terminal": "Tan Cang Hiep Phuoc",
-   "n": 14,
+   "n": 15,
    "declared": [
     10.702,
     106.743
    ],
    "observedMedian": [
-    10.70502,
-    106.75385
+    10.70252,
+    106.75298
    ],
-   "driftKm": 1.23,
+   "driftKm": 1.09,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "Gemalink",
-   "n": 9,
+   "n": 7,
    "declared": [
     10.4978,
     107.0021
    ],
    "observedMedian": [
-    10.4971,
-    107.00088
+    10.49531,
+    107.00091
    ],
-   "driftKm": 0.15,
+   "driftKm": 0.3,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "CMIT",
-   "n": 12,
+   "n": 9,
    "declared": [
     10.5135,
     107.0134
    ],
    "observedMedian": [
-    10.52054,
-    107.01181
+    10.52421,
+    107.01183
    ],
-   "driftKm": 0.8,
+   "driftKm": 1.2,
    "flag": false
   },
   {
@@ -145,23 +160,23 @@
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 13,
+   "n": 15,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57903,
-    107.02674
+    10.58096,
+    107.02739
    ],
-   "driftKm": 0.96,
+   "driftKm": 1.19,
    "flag": false
   }
  ],
- "berthDriftFlagged": 4,
+ "berthDriftFlagged": 3,
  "status": "WARN",
  "warnings": [
-  "berth drift: HAIPHONG/Lach Huyen (HICT) 1.67km (n=8); HAIPHONG/Lach Huyen (HHIT) 1.87km (n=5); HCMC/Cat Lai 1.8km (n=10); HCMC/Tan Cang 2.21km (n=13)"
+  "berth drift: HAIPHONG/Lach Huyen (HHIT) 1.88km (n=6); HCMC/Cat Lai 2.26km (n=9); HCMC/Tan Cang 2.23km (n=13)"
  ],
- "generatedAt": "2026-11-29T08:26+07:00"
+ "generatedAt": "2026-11-29T17:35+07:00"
 }
