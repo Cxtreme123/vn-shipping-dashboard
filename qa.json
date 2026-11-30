@@ -1,75 +1,45 @@
 {
- "calls": 518,
- "ataCoverage": 0.952,
- "atdCoverage": 0.512,
- "planLinked": 0.108,
- "predictedEtd": 0.498,
- "dupSchedEtaShare": 0.859,
- "modalTeu4Share": 0.164,
+ "calls": 223,
+ "ataCoverage": 0.857,
+ "atdCoverage": 0.094,
+ "planLinked": 0.372,
+ "predictedEtd": 0.735,
+ "dupSchedEtaShare": 0.816,
+ "modalTeu4Share": 0.152,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 11,
+   "n": 9,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.76,
-    106.799
+    10.7592,
+    106.79582
    ],
-   "driftKm": 0.16,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "SP-PSA",
-   "n": 6,
-   "declared": [
-    10.5707,
-    107.0242
-   ],
-   "observedMedian": [
-    10.57374,
-    107.02371
-   ],
-   "driftKm": 0.34,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "SITV",
-   "n": 6,
-   "declared": [
-    10.5985,
-    107.0257
-   ],
-   "observedMedian": [
-    10.59803,
-    107.02433
-   ],
-   "driftKm": 0.16,
+   "driftKm": 0.38,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "Phuoc An",
-   "n": 5,
+   "n": 6,
    "declared": [
     10.616,
     107.0009
    ],
    "observedMedian": [
-    10.61603,
-    107.00062
+    10.61891,
+    107.00014
    ],
-   "driftKm": 0.03,
+   "driftKm": 0.33,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-11-20T11:05+07:00"
+ "generatedAt": "2026-11-30T16:52+07:00"
 }
