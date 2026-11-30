@@ -63,21 +63,80 @@ PORTS = [
         "id": "HAIPHONG", "name": "Hai Phong", "locode": "VNHPH", "region": "North",
         "lat": 20.865, "lon": 106.683, "maxDraftM": 16.8,
         "terminals": [
-            # Lach Huyen deep-sea berths (sourced: HICT b1-2 750m/-16m;
-            # HTIT b3-4 750m/-16m; HHIT b5-6 ~900m/16.8-18.4m alongside)
-            {"name": "Lach Huyen (HICT)", "geo": [20.832, 106.789], "berths": _berths(["H1", "H2"], 380, 16.0, "NEOPAN")},
-            {"name": "Lach Huyen (HTIT)", "geo": [20.827, 106.797], "berths": _berths(["T3", "T4"], 375, 16.0, "NEOPAN")},
-            {"name": "Lach Huyen (HHIT)", "geo": [20.822, 106.805], "berths": _berths(["I5", "I6"], 450, 16.8, "ULCV")},
-            # Dinh Vu / river terminals — berth splits INDICATIVE (operator
-            # berth numbering not public); depths from operator/VPA data
-            {"name": "Nam Dinh Vu", "berths": _berths(["NDV1", "NDV2", "NDV3", "NDV4"], 240, 9.5, "FEEDER")},
-            {"name": "Nam Hai Dinh Vu", "berths": _berths(["NHD1", "NHD2"], 228, 8.5, "FEEDER")},
-            {"name": "VIMC Dinh Vu", "berths": _berths(["VDV1", "VDV2", "VDV3"], 210, 8.5, "FEEDER")},
-            {"name": "VIP Greenport", "berths": _berths(["VGP1", "VGP2"], 220, 8.5, "FEEDER")},
-            {"name": "Tan Vu", "berths": _berths(["TV1", "TV2"], 200, 8.5, "FEEDER")},
-            {"name": "Hai An", "berths": _berths(["HAN1", "HAN2"], 200, 8.0, "FEEDER")},
-            {"name": "Nam Hai", "berths": _berths(["NH1", "NH2"], 200, 8.0, "FEEDER")},
-            {"name": "Chua Ve", "geo": [20.869, 106.667], "berths": _berths(["C1", "C2", "C3", "C4"], 180, 8.5, "FEEDER")},
+            # ==== Calibrated 2026-11-20: incodocs.com VNHPH terminal register
+            # (port-authority DMS positions) cross-validated against our own
+            # live AIS mooring clusters cross-labelled with the user's
+            # BerthView chart. The OLD declared Lach Huyen centroids sat 2-4 km
+            # too far west (on top of the Dinh Vu strip) and pulled Nam Dinh
+            # Vu / MPC / VIP Greenport vessels into "HHIT"/"HICT".
+            #
+            # --- Lach Huyen channel mouth (SE tip of Dinh Vu peninsula) ---
+            # Physical quay order W->E along the channel: MPC (106.805) —
+            # Nam Dinh Vu (1.5 km quay, 106.810-106.826) — Lach Huyen deep-sea
+            # (HICT B1-2 from ~106.826 E/SE). Tight radii + nearest-centroid
+            # resolve the shared boundaries; berth-drift QA watches.
+            # MPC Port (MIPEC): 380 m quay, -9.5 m, vessels to 40,000 DWT /
+            # 225 m LOA (mpcport.com). Geo: terminal register 20.8267 N /
+            # 106.8053 E, confirmed by AIS (AAL DUBAI 0.12 km, SUNNY PEAK
+            # 0.21 km — BerthView MPC B1/B2, 2026-11-20).
+            # attrKm 0.45: register point is AIS-proven quay-accurate (0.13-
+            # 0.21 km for alongside vessels); anything ≥0.4 km is on the
+            # Lach Huyen approach buoys, NOT the 380 m quay.
+            {"name": "MPC Port", "geo": [20.8267, 106.8053], "attrKm": 0.45,
+             "berths": _berths(["MPC1", "MPC2"], 190, 9.5, "FEEDER")},
+            # Nam Dinh Vu (Gemadept/Sao Do): phase-2 in service 880 m / 3
+            # berths, master plan 7 wharves / 1.5 km, -9.5 m CD, vessels to
+            # 48,000 DWT (gemadept.com.vn). Register 20°49'25"N 106°49'09"E =
+            # mid-quay; AIS-confirmed (MILD TUNE, NORDBALTIC, YM HORIZON,
+            # NZ SUZHOU — BerthView NDV B2/B3). Berth IDs indicative.
+            {"name": "Nam Dinh Vu", "geo": [20.8240, 106.8192], "attrKm": 1.1,
+             "berths": [dict(b, maxDwt=48000) for b in _berths(["NDV1", "NDV2", "NDV3", "NDV4", "NDV5", "NDV6"], 240, 9.5, "FEEDER")]},
+            # HICT (Saigon Newport/MOL/Wan Hai/Itochu): berths B1-2, 750 m,
+            # -16 m (MOL 2018). Geo = east end of the observed quay line
+            # (XIN BIN HONG alongside HICT B2 per BerthView, AIS
+            # 20.8236/106.826). NOTE: the register's "HICT" point
+            # (20.7992 N, 106.9075 E) is the pilot/anchorage area 9 km ESE
+            # (ONE MANHATTAN & XIN BIN HONG anchored there 2026-11-20) — it
+            # is NOT the quay; never calibrate on it.
+            {"name": "Lach Huyen (HICT)", "geo": [20.8235, 106.8270], "attrKm": 0.9, "berths": _berths(["H1", "H2"], 380, 16.0, "NEOPAN")},
+            # HTIT (B3-4) / HHIT (B5-6, Hateco+APM, 900 m, -16.8/-18.4 m):
+            # deliberately NO geo — zero AIS fixes have ever been observed
+            # E/SE of 106.827 at the deep-sea quay (satellite coverage gap;
+            # BV shows ONE MANHATTAN / GREENLAND / CMA CGM FLORIDA alongside
+            # but our feed only catches them at the anchorage). A wrong
+            # extrapolated centroid would invent attributions on open water;
+            # hint-only keeps the board honest until a verified mooring pins
+            # the quay (the Hai Phong gov plan names HTIT/HHIT, so plan
+            # coverage still works).
+            {"name": "Lach Huyen (HTIT)", "berths": _berths(["T3", "T4"], 375, 16.0, "NEOPAN")},
+            {"name": "Lach Huyen (HHIT)", "berths": _berths(["I5", "I6"], 450, 16.8, "ULCV")},
+            # --- Dinh Vu strip (river quays, register coords AIS-verified:
+            # SITC LIANYUNGANG 0.06 km off DINH VU, ZHONG GU DIZHONG HAI
+            # 0.05 km off TAN VU, HAIAN PARK 0.05 km off HAI AN, NEW VISION
+            # 0.11 km off PTSC — all matching BerthView 2026-11-20) ---
+            {"name": "Nam Hai Dinh Vu", "geo": [20.8306, 106.7867], "attrKm": 0.5, "berths": _berths(["NHD1", "NHD2"], 228, 8.5, "FEEDER")},
+            {"name": "VIP Greenport", "geo": [20.8283, 106.7894], "attrKm": 0.5, "berths": _berths(["VGP1", "VGP2"], 220, 8.5, "FEEDER")},
+            {"name": "VIMC Dinh Vu", "geo": [20.8336, 106.7811], "attrKm": 0.6, "berths": _berths(["VDV1", "VDV2", "VDV3"], 210, 8.5, "FEEDER")},
+            {"name": "Tan Vu", "geo": [20.8383, 106.7750], "attrKm": 0.6, "berths": _berths(["TV1", "TV2"], 200, 8.5, "FEEDER")},
+            # Dinh Vu Port: 2 berths 236.8+188.2 m, design 20,000 DWT /
+            # 9.9 m (registered to 50,000 DWT reduced load) — dinhvuport.com.vn
+            {"name": "Dinh Vu", "geo": [20.8417, 106.7703], "attrKm": 0.6, "berths": _berths(["DV1", "DV2"], 212, 9.9, "FEEDER")},
+            # PTSC Dinh Vu: mixed liquid/general quay that also takes the
+            # odd container call (BerthView lists NEW VISION there)
+            {"name": "PTSC Dinh Vu", "geo": [20.8431, 106.7678], "attrKm": 0.6, "berths": _berths(["PT1", "PT2"], 180, 8.5, "FEEDER")},
+            {"name": "Tan Cang 189", "geo": [20.8469, 106.7603], "attrKm": 0.6, "berths": _berths(["T9A", "T9B"], 200, 8.5, "FEEDER")},
+            {"name": "Hai An", "geo": [20.8492, 106.7533], "attrKm": 0.6, "berths": _berths(["HAN1", "HAN2"], 200, 8.0, "FEEDER")},
+            {"name": "Tan Cang 128", "geo": [20.8550, 106.7397], "attrKm": 0.7, "berths": _berths(["T8A", "T8B", "T8C"], 180, 8.0, "FEEDER")},
+            # --- Cam river strip ---
+            # Chua Ve: register 20.8597/106.7292 — old geo (20.869, 106.667)
+            # was 6.8 km off (city centre) and sucked Hoang Dieu vessels in.
+            {"name": "Chua Ve", "geo": [20.8597, 106.7292], "attrKm": 0.7, "berths": _berths(["C1", "C2", "C3", "C4"], 180, 8.5, "FEEDER")},
+            {"name": "Green Port", "geo": [20.8644, 106.7233], "attrKm": 0.5, "berths": _berths(["GP1", "GP2"], 180, 8.0, "FEEDER")},
+            # Doan Xa / Nam Hai quays sit ~180 m apart — boundary vessels
+            # resolve to the nearer centroid and may occasionally flip.
+            {"name": "Doan Xa", "geo": [20.8692, 106.7181], "attrKm": 0.4, "berths": _berths(["DX1", "DX2"], 200, 7.0, "FEEDER")},
+            {"name": "Nam Hai", "geo": [20.8703, 106.7169], "attrKm": 0.4, "berths": _berths(["NH1", "NH2"], 200, 8.0, "FEEDER")},
+            {"name": "Hoang Dieu", "geo": [20.8683, 106.6911], "attrKm": 1.0, "berths": _berths(["HD1", "HD2"], 220, 8.5, "FEEDER")},
         ],
         "role": "Northern deep-water gateway; direct US/EU mainline calls at Lach Huyen",
         "geofence": [[20.72, 106.55], [20.98, 106.95]],  # AISstream bounding box
@@ -86,7 +145,8 @@ PORTS = [
         "id": "DANANG", "name": "Da Nang", "locode": "VNDAD", "region": "Central",
         "lat": 16.115, "lon": 108.210, "maxDraftM": 11.0,
         "terminals": [
-            {"name": "Tien Sa", "geo": [16.117, 108.213], "berths": _berths(["T1", "T2", "T3"], 230, 11.0, "PANAMAX")},
+            # register position (incodocs VNDAD: 16°07'13"N 108°13'01"E)
+            {"name": "Tien Sa", "geo": [16.1203, 108.2169], "berths": _berths(["T1", "T2", "T3"], 230, 11.0, "PANAMAX")},
         ],
         "role": "Central coast regional port; intra-Asia feeders",
         "geofence": [[16.02, 108.12], [16.22, 108.32]],
@@ -95,47 +155,108 @@ PORTS = [
         "id": "HCMC", "name": "Ho Chi Minh (Cat Lai)", "locode": "VNSGN", "region": "South",
         "lat": 10.755, "lon": 106.760, "maxDraftM": 11.0,
         "terminals": [
-            {"name": "Cat Lai", "geo": [10.767, 106.772], "berths": _berths(["A1", "A2", "A3", "A4", "A5", "A6"], 220, 10.5, "PANAMAX")},
-            {"name": "Tan Cang", "geo": [10.772, 106.715], "berths": _berths(["R1", "R2"], 170, 9.0, "FEEDER")},
+            # Cat Lai: geo RE-CALIBRATED 2026-11-20 — the old point
+            # (10.767, 106.772) was 2.9 km west of the real quay, so genuine
+            # Cat Lai vessels fell outside the attribution radius and showed
+            # unassigned. New geo = median moored position of 10 BerthView-
+            # confirmed Cat Lai vessels in our AIS; terminal register
+            # (incodocs VNSGN: 10°45'39"N 106°47'42"E) is 0.4 km west and
+            # confirms the fix. BerthView shows berth rows B1-B8 -> 8 berths;
+            # observed alongside drafts reach 11.2 m (KMTC SHANGHAI,
+            # BerthView B1 2026-11-20) although the register still says
+            # -10.5 m (dredged since) — depth set from observation.
+            {"name": "Cat Lai", "geo": [10.7614, 106.7985], "attrKm": 1.2,
+             "berths": _berths(["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8"], 135, 11.5, "PANAMAX")},
+            {"name": "Tan Cang", "geo": [10.772, 106.715], "attrKm": 1.0, "berths": _berths(["R1", "R2"], 170, 9.0, "FEEDER")},
             # berth splits indicative (operator numbering not public)
-            {"name": "Tan Cang Hiep Phuoc", "geo": [10.702, 106.743], "berths": _berths(["TCH1", "TCH2"], 200, 9.5, "FEEDER")},
+            {"name": "Tan Cang Hiep Phuoc", "geo": [10.702, 106.743], "attrKm": 1.0, "berths": _berths(["TCH1", "TCH2"], 200, 9.5, "FEEDER")},
             {"name": "SP-ITC", "berths": _berths(["SPC1", "SPC2"], 210, 10.0, "FEEDER")},
+            # SPCT (Saigon Premier Container Terminal, DP World + Tan Thuan
+            # IPC JV, Hiep Phuoc/Nha Be on the Soai Rap): register 10°38'24"N
+            # 106°45'38"E (incodocs VNSGN); 2 x 250 m, -9.0 m, max 50,000 DWT
+            # (VPA); RORO-focused since 2017, also boxes/cruise. No AIS
+            # validation yet (0-1 calls/day).
+            {"name": "SPCT", "geo": [10.6400, 106.7606], "attrKm": 1.2, "berths": _berths(["SP1", "SP2"], 250, 9.0, "FEEDER")},
+            # Tan Thuan (Tan Thuan Export Processing Zone quay, Nha Be river
+            # side): centroid = AIS mooring cluster 2026-11 (9 vessels within
+            # 1 km); berth specs indicative.
+            {"name": "Tan Thuan", "geo": [10.7415, 106.7450], "attrKm": 1.0, "berths": _berths(["TTN1", "TTN2"], 180, 9.5, "FEEDER")},
+            # Khanh Hoi (Saigon Port, District 4 riverfront): cruise-focused
+            # quay; centroid approximate (sparse AIS: single vessel 0.9 km).
+            {"name": "Khanh Hoi", "geo": [10.7580, 106.7080], "attrKm": 0.8, "berths": _berths(["K1", "K2"], 150, 9.0, "FEEDER")},
+            # --- Saigon River (District 7) "Ben Nghe cluster" (cangvietnam's
+            # 'sông Sài Gòn' group) — two adjacent quay lines on Bến Nghé St,
+            # Tân Thuận Đông; centroids 0.6 km apart, boundary attribution is
+            # nearest-quay approximate (same caveat as SSIT/TCTT).
+            # VICT (Vietnam International Container Terminal, First Logistics
+            # JV — port code VN VIC): VPA lists 10°46'N 106°44'E, max draft
+            # -11.0 m, vessels to 40,000 DWT; berths V1–V4 (Vinamarine 2023
+            # basin notice); V1 181 m/-10.7 m (VPA). Berth lengths indicative.
+            # Geo 2026-11-20: terminal register (incodocs VNSGN 10°46'09"N
+            # 106°44'11"E); AIS-verified (HAIAN TIME moored 0.03 km off).
+            {"name": "VICT", "geo": [10.7692, 106.7364], "attrKm": 0.8, "berths": _berths(["V1", "V2", "V3", "V4"], 190, 11.0, "FEEDER")},
+            # Ben Nghe Port (SAMCO): HCMC maritime-authority berth register —
+            # K.14 88 m/5,000 DWT, K.15 265 m/15,000 DWT, K.15B 175 m and
+            # K.15C 288 m for 30,000 DWT container (60,000 DWT light-loaded
+            # accepted per decision 682/QĐ-CHHVN 2023); berth WGS84 positions
+            # 10°45.58–45.89'N / 106°43.95–44.14'E; max draft -10.5 m.
+            # Depth split indicative (register gives DWT, not alongside depth).
+            {"name": "Ben Nghe", "geo": [10.7617, 106.7342], "attrKm": 0.6, "berths": _berths(["K14", "K15", "K15B", "K15C"], 200, 10.5, "FEEDER")},
         ],
         "role": "Busiest river terminal; draft-limited to ~5,000 TEU feeders",
-        "geofence": [[10.68, 106.68], [10.83, 106.85]],
+        # south edge 10.62 to cover SPCT (10.640) + Soai Rap approach margin
+        "geofence": [[10.62, 106.66], [10.83, 106.85]],
     },
     {
         "id": "CAIMEP", "name": "Cai Mep - Thi Vai", "locode": "VNCMT", "region": "South",
         "lat": 10.520, "lon": 107.020, "maxDraftM": 16.8,
-        # Terminal positions re-sourced 2026-11: Danish ENS Vietnam Port Study
-        # (2024) UTM->WGS84 centroids, cross-checked against operator pages and
-        # validated against live AIS mooring clusters. Order downstream->upstream:
-        # Gemalink, SSIT, TCTT, CMIT, TCIT, SP-PSA (SITV further upriver —
-        # Hutchison, mostly barge/regional — not modelled yet).
+        # Terminal positions: incodocs VNVUT terminal register (port-authority
+        # DMS), cross-checked against live AIS mooring clusters (2026-11-20:
+        # all five deep-sea register points sit within 0.25 km of observed
+        # vessels). Order downstream->upstream: Gemalink, SSIT, TCTT, CMIT,
+        # TCIT, SP-PSA, SITV, Phuoc An. BerthView's "TCCT" rows are physically
+        # ON the TCIT quay line (SEATTLE BRIDGE moored 0.08 km off the TCIT
+        # register point) — TCCT is a schedule-facing name for SNP's quay,
+        # not a separate terminal; we model it as TCIT.
         "terminals": [
             # Gemalink (Gemadept–CMA CGM/Terminal Link): 761 m main berth phase 1,
             # depth before berth -15 m, +219 m barge berth (gemadept.com.vn)
-            {"name": "Gemalink", "geo": [10.4978, 107.0021], "berths": _berths(["GML1", "GML2"], 380, 15.0, "ULCV")},
+            {"name": "Gemalink", "geo": [10.4978, 107.0014], "attrKm": 1.0, "berths": _berths(["GML1", "GML2"], 380, 15.0, "ULCV")},
             # SSIT (Saigon Port–SSA Marine): 2 berths, 600 m, water depth 16.5 m,
             # +425 m dedicated barge berth (ssit.com.vn)
-            {"name": "SSIT", "geo": [10.5060, 107.0088], "berths": _berths(["S1", "S2"], 300, 16.5, "ULCV")},
+            {"name": "SSIT", "geo": [10.5056, 107.0069], "attrKm": 0.8, "berths": _berths(["S1", "S2"], 300, 16.5, "ULCV")},
             # TCTT (Saigon Newport): 2 berths, 600 m, vessels to 166,000 DWT,
             # 1.1m TEU (saigonport.vn); joint 1,200 m berth with CMIT since
             # Oct-2026. Depth indicative (operator figure not published).
-            {"name": "TCTT", "geo": [10.5095, 107.0111], "berths": _berths(["TT1", "TT2"], 300, 16.0, "ULCV")},
+            {"name": "TCTT", "geo": [10.5097, 107.0108], "attrKm": 0.8, "berths": _berths(["TT1", "TT2"], 300, 16.0, "ULCV")},
             # CMIT (Saigon Port–APM Terminals): 600 m quay, 16.5 m alongside,
             # vessels to 214,121 DWT (~20,000 TEU), 2.1m TEU (apmterminals.com)
-            {"name": "CMIT", "geo": [10.5135, 107.0134], "berths": _berths(["M1", "M2"], 300, 16.5, "ULCV")},
+            {"name": "CMIT", "geo": [10.5147, 107.0131], "attrKm": 0.8, "berths": _berths(["M1", "M2"], 300, 16.5, "ULCV")},
             # TCIT (Saigon Newport–MOL/Wan Hai/Hanjin): 890 m, 3 berths,
             # 16.8 m at berth (JTTRI port study; tcit.com.vn)
-            {"name": "TCIT", "geo": [10.5362, 107.0285], "berths": _berths(["T1", "T2", "T3"], 297, 16.8, "ULCV")},
+            {"name": "TCIT", "geo": [10.5383, 107.0289], "attrKm": 1.0, "berths": _berths(["T1", "T2", "T3"], 297, 16.8, "ULCV")},
             # SP-PSA (Saigon Port–VIMC–PSA): official berths V1 & V2, 600 m,
             # 14.5 m alongside (VIMC; VPA lists -14 m), max vessel 117,000 DWT
-            # (Vinamarine berth register)
-            {"name": "SP-PSA", "geo": [10.5707, 107.0242], "berths": _berths(["V1", "V2"], 300, 14.5, "NEOPAN")},
+            # (Vinamarine berth register) — enforced as a hard berth constraint
+            {"name": "SP-PSA", "geo": [10.5707, 107.0242], "attrKm": 1.2, "berths": [dict(b, maxDwt=117000) for b in _berths(["V1", "V2"], 300, 14.5, "NEOPAN")]},
+            # SITV (Saigon International Terminals Vietnam, Hutchison, Thi
+            # Vai): 3 berths ~730 m total, -14 m; geo = AIS mooring cluster
+            # centroid 2026-11 (operator publishes no DMS). Berth IDs
+            # indicative.
+            {"name": "SITV", "geo": [10.5985, 107.0257], "attrKm": 1.0, "berths": _berths(["SITV1", "SITV2", "SITV3"], 243, 14.0, "NEOPAN")},
+            # Phuoc An Port (Petrovietnam, Nhon Trach on the Thi Vai river —
+            # in service since autumn 2024): VPA berth register berths No.5 &
+            # No.6, 335 m each, -14.7 m; phase-1 vessels to 60,000 DWT;
+            # master plan 9 berths / 2,830 m. Geo = median of our AIS moored
+            # cluster (n=9: GREENFIELD, MSC JERSEY, NOEMA, ERRIKOS, SINAR
+            # BANGKA ...; SINAR BANGKA confirmed Phuoc An by BerthView
+            # 2026-11-20). 3.4 km from SITV — radii do not overlap.
+            {"name": "Phuoc An", "geo": [10.6160, 107.0009], "attrKm": 1.2,
+             "berths": [dict(b, maxDwt=60000) for b in _berths(["PA5", "PA6"], 335, 14.7, "NEOPAN")]},
         ],
         "role": "Deep-water cluster for ULCVs; direct transpacific & Europe loops",
-        "geofence": [[10.42, 106.92], [10.62, 107.12]],
+        # north edge 10.66 to cover Phuoc An (10.616) + Thi Vai approach margin
+        "geofence": [[10.42, 106.92], [10.66, 107.12]],
     },
 ]
 
@@ -257,18 +378,56 @@ def assign_berths(calls: list[dict], rng: random.Random) -> None:
         pmeta = next(p for p in PORTS if p["id"] == c["port"])
         eta = dt.datetime.fromisoformat(c["eta"])
         etd = dt.datetime.fromisoformat(c["etd"])
+        hint = (c.get("terminalHint") or "").strip()
+        # A hint only counts when it names a modelled terminal of THIS port.
+        # Plan rows sometimes carry port/region words ("Cai Mep", "HCMC
+        # river") or raw berth-leg codes; treating those as terminal names
+        # silently disabled AIS attribution and let the vessel land on any
+        # free berth port-wide (VIMC PIONEER hint "Cai Mep" -> Chua Ve,
+        # 2026-11-19).
+        if hint and hint not in {t["name"] for t in pmeta["terminals"]}:
+            hint = ""
+        if c.get("_obsArr") and not hint:
+            # AIS saw this vessel inside the port but could not attribute a
+            # terminal: unmodelled quay, mid-river buoy, or anchorage. Show
+            # it honestly as unassigned instead of inventing a berth.
+            c["terminal"], c["berth"] = "", ""
+            c["waitH"] = 0.0
+            c["status"] = "IN_PORT" if not c.get("_obsDep") else "DEPARTED"
+            if c["status"] == "DEPARTED":
+                c["stayHours"] = round((etd - eta).total_seconds() / 3600, 1)
+            else:
+                c["stayHours"] = round(max(0.0, (now - eta).total_seconds() / 3600), 1)
+                c["ata"] = iso(eta)
+            continue
         fit = [(t, b) for t in pmeta["terminals"] for b in t["berths"]
-               if b["depthM"] >= c["maxDraft"]]
+               if b["depthM"] >= c["maxDraft"]
+               # an official terminal vessel-size limit is a hard constraint
+               # too (SP-PSA: 117,000 DWT, Vinamarine). Plans/AIS carry LOA &
+               # TEU, not DWT — ~10 t per TEU is the standard container-ship
+               # ratio; used ONLY where an official limit is published.
+               and not (b.get("maxDwt") and c.get("capacity", 0) * 10 > b["maxDwt"])]
+        if hint:
+            hfit = [(t, b) for t, b in fit if t["name"] == hint]
+            if not hfit:
+                # Plan/AIS names terminal X but every berth there fails our
+                # static depth/size table — trust the terminal over our
+                # table (operators dredge ahead of the register: Cat Lai
+                # takes 11.2 m drafts while the register says -10.5 m).
+                # Without this fallback the vessel silently landed on any
+                # free berth port-wide (KMTC SHANGHAI "Cat Lai" -> VICT,
+                # 2026-11-19).
+                hfit = [(t, b) for t in pmeta["terminals"] if t["name"] == hint
+                        for b in t["berths"]]
+            if hfit:
+                fit = hfit
         free = [(t, b) for t, b in fit
                 if busy_until.get((c["port"], t["name"], b["id"]), never) <= eta]
         if free:
-            hint = (c.get("terminalHint") or "").strip()
-            hinted = [(t, b) for t, b in free if hint and t["name"] == hint]
-            pool = hinted or free  # prefer the plan's / observed terminal
             # best-fit: the shallowest berth that still floats the vessel —
             # deep-water berths stay reserved for the ships that need them
             # (otherwise river barges would occupy Lach Huyen / Cai Mep rows)
-            tsel, bsel = min(pool, key=lambda tb: (tb[1]["depthM"], tb[1]["lengthM"]))
+            tsel, bsel = min(free, key=lambda tb: (tb[1]["depthM"], tb[1]["lengthM"]))
         else:
             pool = fit or [(t, b) for t in pmeta["terminals"] for b in t["berths"]]
             tsel, bsel = min(pool, key=lambda tb: busy_until.get(
@@ -1143,20 +1302,60 @@ SRC_NAMES = {
 # Tan Cang Pilot decodes the real alongside time (//HHMM) — it wins ties.
 SRC_RANK = {"tancangpilot": 3, "cangvu-hcmc": 2, "haiphong-plan": 2}
 
-# wharf/terminal codes -> (our port id, terminal hint for display)
+# wharf/terminal codes -> (our port id, terminal hint for display).
+# Tan Cang Pilot wharf strings are towage routes "<leg> - <leg>"; the berth
+# is the leg that is NOT a pilot station (P/s1..P/s3). In the mixed "Cai Mep
+# ship" pane the leg ORDER carries the direction (berth-first = departing).
+# Code mapping verified 2026-11-19 against Vinamarine port-permit records
+# (hanghai.moc.gov.vn), the HCMC maritime authority in-port list
+# (cangvuhanghaitphcm.gov.vn shipinport) and AIS mooring clusters:
+#   CM2, CM3 = TCIT (WAN HAI A01 & HMM RUBY permits: "C CAI MEP TCIT (VT)";
+#             both moored at the TCIT quay 10.535-10.540N 107.028E)
+#   CM4      = TCTT (OOCL LILAC + CSCL EAST CHINA SEA alongside TCTT per the
+#             authority in-port list; AIS mooring 10.511N 107.011E)
+# Other CM codes are NOT verified — port-level only, never guessed into a
+# terminal (the old code passed "CM3" through as a hint, which matched
+# nothing and let the allocator park ULCVs at SP-PSA — the bug behind
+# "wrong vessel at SP-PSA").
+_TCP_PILOT = re.compile(r"^P/?S\s?\d+$")
+_TCP_BERTH_MAP = [
+    (r"GEMALINK|GML",      ("CAIMEP", "Gemalink")),
+    (r"CMIT",              ("CAIMEP", "CMIT")),
+    (r"TCCT",              ("CAIMEP", "TCIT")),  # TCCT = SNP's adjacent quay on the TCIT line — not separately modelled
+    (r"TCIT",              ("CAIMEP", "TCIT")),
+    (r"TCTT",              ("CAIMEP", "TCTT")),
+    (r"SSIT",              ("CAIMEP", "SSIT")),
+    (r"SP.?PSA",           ("CAIMEP", "SP-PSA")),
+    (r"SITV",              ("CAIMEP", "SITV")),
+    (r"PHUOC\s*AN|PHƯỚC\s*AN|PAP\b|PA[56]\b", ("CAIMEP", "Phuoc An")),
+    (r"CM[23]\b",          ("CAIMEP", "TCIT")),
+    (r"CM4\b",             ("CAIMEP", "TCTT")),
+    (r"CM\d|VN\s?CMT",     ("CAIMEP", "")),   # unverified Cai Mep code — no guess
+    (r"VICT",              ("HCMC", "VICT")),  # VICT is on the Saigon river (Q7), NOT Cai Mep
+    (r"SP.?ITC",           ("HCMC", "SP-ITC")),
+    (r"SPCT|SAIGON\s*PREMIER", ("HCMC", "SPCT")),
+    (r"TAN\s*THUAN",      ("HCMC", "Tan Thuan")),
+    (r"KHANH\s*HOI",      ("HCMC", "Khanh Hoi")),
+    (r"TCHP|HIEP\s*PHUOC", ("HCMC", "Tan Cang Hiep Phuoc")),
+    (r"BEN\s*NGHE|K\.?\s?15", ("HCMC", "Ben Nghe")),
+    (r"CL\s?\d|BN_?PH|BP\s?\d", ("HCMC", "Cat Lai")),  # BN_PH buoys are filed under Cát Lái (Tân Cảng) in the gov in-port list
+    (r"CANGIO|CAN\s?GIO|H\d{2}", ("", "")),  # Can Gio / river buoys — anchorage move, not a terminal call
+    (r"TC\b|TAN\s*CANG",   ("HCMC", "Tan Cang")),
+]
+
 def _tcp_wharf_port(wharf: str, direction: str):
-    w = (wharf or "").upper()
-    # last leg is the berth side for arrivals, first leg for departures
-    leg = w.split(" - ")[-1] if direction.startswith("ARRIV") else w.split(" - ")[0]
-    if re.search(r"CM\d|TCIT|CMIT|TCTT|VICT|VN\s?CMT", leg):
-        return "CAIMEP", leg
-    if re.search(r"CL\d", leg):
-        return "HCMC", "Cat Lai"
-    if re.search(r"BNPH|BP\d|H\d{2}|CANGIO|CAN\s?GIO|TC\b", leg):
-        return "HCMC", "Tan Cang"
-    if direction == "ARRIVING_CM":
-        return "CAIMEP", leg
-    return "HCMC", leg  # Tan Cang pilot covers the HCMC river system
+    """Route string -> (port, terminalHint). The berth leg is the one that is
+    not a pilot station; arrivals berth at the route end, departures leave
+    from its start. ('', '') = not a terminal call — the row is dropped."""
+    legs = [l.strip() for l in (wharf or "").upper().split(" - ") if l.strip()]
+    berths = [l for l in legs if not _TCP_PILOT.match(l)]
+    if not berths:
+        return ("CAIMEP" if direction == "ARRIVING_CM" else "HCMC"), ""
+    leg = berths[0] if direction == "DEPARTING" else berths[-1]
+    for pat, res in _TCP_BERTH_MAP:
+        if re.search(pat, leg):
+            return res
+    return ("CAIMEP" if direction == "ARRIVING_CM" else "HCMC"), leg
 
 HP_GOV_URLS = [  # Cảng vụ Hải Phòng official plan: ?d=0 today, ?d=1 tomorrow
     "https://csdltau.cangvuhaiphong.gov.vn/pages/ship_plan.aspx?d=0",
@@ -1181,6 +1380,14 @@ HP_TERM_RULES = [
     (r"NAM\s*DINH\s*VU", "Nam Dinh Vu"),
     (r"VIP\s*GREEN", "VIP Greenport"),
     (r"\bVIMC\b", "VIMC Dinh Vu"),
+    (r"\bPTSC\b", "PTSC Dinh Vu"),
+    (r"\bMPC\b|MIPEC", "MPC Port"),
+    (r"TAN\s*CANG\s*128|CANG\s*128|TC\s?128", "Tan Cang 128"),
+    (r"TAN\s*CANG\s*189|CANG\s*189|TC\s?189", "Tan Cang 189"),
+    (r"DOAN\s*XA", "Doan Xa"),
+    (r"HOANG\s*DIEU", "Hoang Dieu"),
+    (r"GREEN\s*PORT|GREENPORT", "Green Port"),
+    (r"\bDINH\s*VU\b", "Dinh Vu"),  # generic — AFTER Nam/Nam Hai/VIMC/PTSC Dinh Vu
     (r"\bNAM\s*HAI\b", "Nam Hai"),
     (r"\bTAN\s*VU\b", "Tan Vu"),
     (r"\bHAI\s*AN\b", "Hai An"),
@@ -1193,8 +1400,8 @@ HP_TERM_RULES = [
     (r"LACH\s*HUYEN\s*[56]", "Lach Huyen (HHIT)"),
     (r"CHUA\s*VE", "Chua Ve"),
 ]
-# not tracked on the berth board: PTSC/EURO DINH VU (oil&gas), HOANG DIEU,
-# BACH DANG, THUONG LY, VAT CACH, CANG 128 (general cargo), HON DAU (anchorage)
+# not tracked on the berth board: EURO DINH VU (oil&gas), BACH DANG,
+# THUONG LY, VAT CACH (general cargo), HON DAU (anchorage)
 
 
 def _hp_terminal(text: str):
@@ -1255,11 +1462,25 @@ def parse_tancangpilot(raw: str):
                 continue
             note = cells[8] if len(cells) > 8 else ""
             alongside = re.search(r"//\s*(\d{1,2})(\d{2})", note)
-            port, thint = _tcp_wharf_port(cells[6], direction[idx])
+            # Pane 1 ("Cai Mep ship") MIXES arrivals and departures — the leg
+            # order carries the direction: berth-first = leaving (berth ->
+            # pilot station), station-first = arriving. Verified 2026-11-19
+            # against Vinamarine permits (WAN HAI A01 listed "CM2 - P/s3" held
+            # a DEPARTURE permit the same evening).
+            d_row = direction[idx]
+            if idx == 1:
+                legs = [l.strip() for l in cells[6].upper().split(" - ") if l.strip()]
+                if legs and not _TCP_PILOT.match(legs[0]):
+                    d_row = "DEPARTING"
+                elif len(legs) > 1 and not _TCP_PILOT.match(legs[-1]):
+                    d_row = "ARRIVING"
+            port, thint = _tcp_wharf_port(cells[6], d_row)
+            if not port:
+                continue  # Can Gio / river-buoy movement — not a terminal call
             if (thint or "").strip().upper() in ("CR", "CRUISE"):
                 continue  # passenger/cruise terminal row — not a container call
             recs.append({
-                "source": "tancangpilot", "direction": direction[idx],
+                "source": "tancangpilot", "direction": d_row,
                 "vessel": name, "draught": _vn_float(cells[3]), "loa": _vn_float(cells[4]),
                 "wharf": cells[6], "port": port, "terminalHint": thint,
                 "pob": pob.group(1),
@@ -1417,10 +1638,24 @@ def parse_hp_cangvu(raw: str):
 # Cảng vụ Hồ Chí Minh plan (ho-chi-minh.html): wharf/berth text -> (port, hint).
 # Regex-based (the page writes free text, unlike the TCP wharf codes).
 HCM_TERMINALS = [
-    (r"CAI\s?MEP|CÁI\s?MÉP|THI\s?VAI|THI\s?VẢI|CMIT|TCIT|TCTT|VICT|SSIT|GEM|CM\d",
-     ("CAIMEP", "Cai Mep – Thi Vai")),
-    (r"CAT\s?LAI|CÁT\s?LÁI|CL\d", ("HCMC", "Cat Lai")),
-    (r"TAN\s?CANG|TÂN\s?CẢNG|BEN\s?NGHE|BẾN\s?NGHÉ|BNPH|HIEP\s?PHUOC|HIỆP\s?PHƯỚC|KHANH\s?HOI|KHÁNH\s?HỘI|SAIGON|SÀI\s?GÒN",
+    (r"GEMALINK|GEM\b", ("CAIMEP", "Gemalink")),
+    (r"CMIT", ("CAIMEP", "CMIT")),
+    (r"TCCT|TCIT", ("CAIMEP", "TCIT")),  # TCCT = SNP's adjacent quay on the TCIT line
+    (r"TCTT", ("CAIMEP", "TCTT")),
+    (r"SSIT", ("CAIMEP", "SSIT")),
+    (r"SP.?PSA", ("CAIMEP", "SP-PSA")),
+    (r"SITV", ("CAIMEP", "SITV")),
+    (r"PHUOC\s?AN|PHƯỚC\s?AN", ("CAIMEP", "Phuoc An")),
+    (r"CAI\s?MEP|CÁI\s?MÉP|THI\s?VAI|THI\s?VẢI|CM\d", ("CAIMEP", "")),  # generic Cai Mep: no terminal guess
+    (r"\bVICT\b", ("HCMC", "VICT")),  # VICT is on the Saigon river (Q7), NOT Cai Mep
+    (r"SPCT|SAIGON\s?PREMIER", ("HCMC", "SPCT")),
+    (r"SP.?ITC", ("HCMC", "SP-ITC")),
+    (r"TAN\s?THUAN|TÂN\s?THUẬN", ("HCMC", "Tan Thuan")),
+    (r"CAT\s?LAI|CÁT\s?LÁI|CL\d|BN_?PH|BP\s?\d", ("HCMC", "Cat Lai")),
+    (r"BEN\s?NGHE|BẾN\s?NGHÉ", ("HCMC", "Ben Nghe")),
+    (r"HIEP\s?PHUOC|HIỆP\s?PHƯỚC", ("HCMC", "Tan Cang Hiep Phuoc")),
+    (r"KHANH\s?HOI|KHÁNH\s?HỘI", ("HCMC", "Khanh Hoi")),
+    (r"TAN\s?CANG|TÂN\s?CẢNG|SAIGON|SÀI\s?GÒN",
      ("HCMC", "HCMC river")),
 ]
 
@@ -1526,23 +1761,25 @@ def parse_hcmc_cangvu(raw: str):
 HCM_GOV_POSITIONS = [
     (r"GEMALINK|GEMADEPT.?TERMINAL\s*LINK", ("CAIMEP", "Gemalink")),
     (r"CMIT|CAI\s*MEP\s*\(CMIT\)|CANG\s*QUOC\s*TE\s*CAI\s*MEP", ("CAIMEP", "CMIT")),
+    (r"TCCT", ("CAIMEP", "TCIT")),  # TCCT = SNP's adjacent quay on the TCIT line — not separately modelled
     (r"TCIT", ("CAIMEP", "TCIT")),
     (r"TCTT|TAN\s*CANG.*THI\s*VAI", ("CAIMEP", "TCTT")),
     (r"SSIT", ("CAIMEP", "SSIT")),
     (r"SP.?PSA", ("CAIMEP", "SP-PSA")),
-    (r"\bVICT\b", ("CAIMEP", "")),
+    (r"\bVICT\b", ("HCMC", "VICT")),  # VICT is on the Saigon river (Q7), NOT Cai Mep
     (r"CAI\s*MEP|THI\s*VAI", ("CAIMEP", "")),  # generic Cai Mep – Thi Vai
-    (r"C\.?\s?LAI\s*\d?|CL\s?\d", ("HCMC", "Cat Lai")),
+    (r"C\.?\s?LAI\s*\d?|CL\s?\d|BN_?PH|BP\s?\d", ("HCMC", "Cat Lai")),  # the authority files BN_PH buoys under Cát Lái (Tân Cảng)
     (r"SP.?ITC", ("HCMC", "SP-ITC")),
     (r"TCHP|HIEP\s*PHUOC", ("HCMC", "Tan Cang Hiep Phuoc")),
-    (r"BN_?PH|BP\s?\d|BEN\s*NGHE|TAN\s*CANG|KHANH\s*HOI|SAIGON", ("HCMC", "Tan Cang")),
+    (r"BEN\s*NGHE|K\.?\s?15[BCD]?\b", ("HCMC", "Ben Nghe")),
+    (r"TAN\s*CANG|KHANH\s*HOI|SAIGON", ("HCMC", "Tan Cang")),
 ]
 
 
 def _hcm_gov_pos(text: str):
     t = _unacc(text).upper()
     if re.search(r"NEO|MỎ|MO\s|BO\s*BANG|PTSC|PVGAS|CALTEX|ELF\s*GAS|GAS\b|"
-                 r"HYDROCARBON|XMCP|BARIA|BEN\s*DAM|CAU\s*CANG\s*SO|CẦU\s*CẢNG|"
+                 r"HYDROCARBON|XMCP|BARIA|BEN\s*DAM|"
                  r"KV\s*THI\s*CONG|RONG\s*DOI|TE\s*GIAC|SOWATCO-DT|"
                  r"^(CG|SR|HL|NB|K|V|B|G)\d|^HL\s", _unacc(text).upper()):
         return None
@@ -2125,19 +2362,22 @@ def _ow_is_cargo(pr: dict) -> bool:
 
 
 def _ow_terminal(pmeta: dict, lat: float, lon: float) -> str:
-    """Nearest terminal centroid within 2.5 km -> hint, else '' (the berth
-    allocator picks instead of guessing). Centroids are approximate; the
-    Dinh Vu cluster terminals sit too close together to resolve -> no geo."""
-    best, best_d = "", 3.0
+    """Nearest terminal centroid within ITS OWN attribution radius (attrKm,
+    default 2.5 km) -> terminal name, else '' (call stays honestly
+    unassigned — the board never invents a quay). Terminals on the same quay
+    strip (Dinh Vu, Cam river, Lach Huyen mouth) carry tight radii and
+    boundary vessels resolve to the nearest centroid; the berth-drift QA
+    alarm (qa.py) watches each calibrated centroid against fresh fixes."""
+    best, best_d = "", 99.0
     for t in pmeta["terminals"]:
         g = t.get("geo")
         if not g:
             continue
         d = math.hypot((lat - g[0]) * 111.0,
                        (lon - g[1]) * 111.0 * math.cos(math.radians(lat)))
-        if d < best_d:
+        if d <= t.get("attrKm", 2.5) and d < best_d:
             best, best_d = t["name"], d
-    return best if best_d <= 2.5 else ""
+    return best
 
 
 def observe_openwaters(snaps: dict) -> None:
@@ -2157,7 +2397,6 @@ def observe_openwaters(snaps: dict) -> None:
 
     def _record(pr: dict, port_id: str, terminal: str) -> None:
         """Fold one snapshot record into the visit table for port_id."""
-        present.add(f"{pr['mmsi']}|{port_id}")
         if not _ow_is_cargo(pr):
             return
         try:
@@ -2166,6 +2405,10 @@ def observe_openwaters(snaps: dict) -> None:
             return
         if (now - seen).total_seconds() > 3 * 3600:
             return  # stale snapshot entry — long gone or AIS off
+        # count as present only AFTER the freshness gate — a ghost record
+        # (provider re-broadcasting an old fix) must not keep a dead visit
+        # open forever with a frozen terminal attribution
+        present.add(f"{pr['mmsi']}|{port_id}")
         mmsi = str(pr["mmsi"])
         key = f"{mmsi}|{port_id}"
         nav, sog = pr.get("nav_status"), float(pr.get("sog") or 0)
@@ -2212,6 +2455,14 @@ def observe_openwaters(snaps: dict) -> None:
         if key not in present and (now - last).total_seconds() > 3 * 3600:
             v["departed"] = True
             v["atd"] = v["lastSeen"]  # last certain time inside
+    # re-attribute every open visit with the CURRENT terminal table: when a
+    # centroid is recalibrated (or a new terminal is added), already-tracked
+    # vessels converge on the correct terminal at the next refresh instead of
+    # carrying the old attribution until their next satellite pass.
+    for key, v in visits.items():
+        pp = next((p for p in PORTS if p["id"] == v.get("port")), None)
+        if pp and v.get("lat") and v.get("lon"):
+            v["terminal"] = _ow_terminal(pp, v["lat"], v["lon"])
     # purge closed visits older than 7 days so the store can't grow forever
     cutoff_7d = iso(now.astimezone(TZ) - dt.timedelta(days=7))
     for k in [k for k, v in visits.items()

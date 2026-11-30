@@ -1,137 +1,75 @@
 {
- "calls": 540,
- "ataCoverage": 0.948,
- "atdCoverage": 0.667,
- "planLinked": 0.098,
- "predictedEtd": 0.446,
- "dupSchedEtaShare": 0.683,
- "modalTeu4Share": 0.133,
+ "calls": 518,
+ "ataCoverage": 0.952,
+ "atdCoverage": 0.512,
+ "planLinked": 0.108,
+ "predictedEtd": 0.498,
+ "dupSchedEtaShare": 0.859,
+ "modalTeu4Share": 0.164,
  "berthDrift": [
-  {
-   "port": "HAIPHONG",
-   "terminal": "Lach Huyen (HICT)",
-   "n": 13,
-   "declared": [
-    20.832,
-    106.789
-   ],
-   "observedMedian": [
-    20.83833,
-    106.77782
-   ],
-   "driftKm": 1.36,
-   "flag": false
-  },
-  {
-   "port": "HAIPHONG",
-   "terminal": "Lach Huyen (HTIT)",
-   "n": 5,
-   "declared": [
-    20.827,
-    106.797
-   ],
-   "observedMedian": [
-    20.82744,
-    106.79576
-   ],
-   "driftKm": 0.14,
-   "flag": false
-  },
-  {
-   "port": "HAIPHONG",
-   "terminal": "Chua Ve",
-   "n": 12,
-   "declared": [
-    20.869,
-    106.667
-   ],
-   "observedMedian": [
-    20.87749,
-    106.6724
-   ],
-   "driftKm": 1.09,
-   "flag": false
-  },
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 9,
+   "n": 11,
    "declared": [
-    10.767,
-    106.772
+    10.7614,
+    106.7985
    ],
    "observedMedian": [
-    10.74899,
-    106.78347
+    10.76,
+    106.799
    ],
-   "driftKm": 2.35,
-   "flag": true
-  },
-  {
-   "port": "HCMC",
-   "terminal": "Tan Cang",
-   "n": 10,
-   "declared": [
-    10.772,
-    106.715
-   ],
-   "observedMedian": [
-    10.76495,
-    106.73318
-   ],
-   "driftKm": 2.14,
-   "flag": true
-  },
-  {
-   "port": "HCMC",
-   "terminal": "Tan Cang Hiep Phuoc",
-   "n": 20,
-   "declared": [
-    10.702,
-    106.743
-   ],
-   "observedMedian": [
-    10.70403,
-    106.75382
-   ],
-   "driftKm": 1.2,
+   "driftKm": 0.16,
    "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "CMIT",
-   "n": 6,
-   "declared": [
-    10.5135,
-    107.0134
-   ],
-   "observedMedian": [
-    10.53065,
-    107.00951
-   ],
-   "driftKm": 1.94,
-   "flag": true
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 14,
+   "n": 6,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.58235,
-    107.02739
+    10.57374,
+    107.02371
    ],
-   "driftKm": 1.33,
+   "driftKm": 0.34,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "SITV",
+   "n": 6,
+   "declared": [
+    10.5985,
+    107.0257
+   ],
+   "observedMedian": [
+    10.59803,
+    107.02433
+   ],
+   "driftKm": 0.16,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "Phuoc An",
+   "n": 5,
+   "declared": [
+    10.616,
+    107.0009
+   ],
+   "observedMedian": [
+    10.61603,
+    107.00062
+   ],
+   "driftKm": 0.03,
    "flag": false
   }
  ],
- "berthDriftFlagged": 3,
- "status": "WARN",
- "warnings": [
-  "berth drift: HCMC/Cat Lai 2.35km (n=9); HCMC/Tan Cang 2.14km (n=10); CAIMEP/CMIT 1.94km (n=6)"
- ],
- "generatedAt": "2026-11-30T10:35+07:00"
+ "berthDriftFlagged": 0,
+ "status": "PASS",
+ "warnings": [],
+ "generatedAt": "2026-11-20T11:05+07:00"
 }

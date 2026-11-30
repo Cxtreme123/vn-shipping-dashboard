@@ -9,11 +9,86 @@
   "maxDraftM": 16.8,
   "terminals": [
    {
+    "name": "MPC Port",
+    "geo": [
+     20.8267,
+     106.8053
+    ],
+    "attrKm": 0.45,
+    "berths": [
+     {
+      "id": "MPC1",
+      "lengthM": 190,
+      "depthM": 9.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "MPC2",
+      "lengthM": 190,
+      "depthM": 9.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Nam Dinh Vu",
+    "geo": [
+     20.824,
+     106.8192
+    ],
+    "attrKm": 1.1,
+    "berths": [
+     {
+      "id": "NDV1",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     },
+     {
+      "id": "NDV2",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     },
+     {
+      "id": "NDV3",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     },
+     {
+      "id": "NDV4",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     },
+     {
+      "id": "NDV5",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     },
+     {
+      "id": "NDV6",
+      "lengthM": 240,
+      "depthM": 9.5,
+      "maxClass": "FEEDER",
+      "maxDwt": 48000
+     }
+    ]
+   },
+   {
     "name": "Lach Huyen (HICT)",
     "geo": [
-     20.832,
-     106.789
+     20.8235,
+     106.827
     ],
+    "attrKm": 0.9,
     "berths": [
      {
       "id": "H1",
@@ -31,10 +106,6 @@
    },
    {
     "name": "Lach Huyen (HTIT)",
-    "geo": [
-     20.827,
-     106.797
-    ],
     "berths": [
      {
       "id": "T3",
@@ -52,10 +123,6 @@
    },
    {
     "name": "Lach Huyen (HHIT)",
-    "geo": [
-     20.822,
-     106.805
-    ],
     "berths": [
      {
       "id": "I5",
@@ -72,36 +139,12 @@
     ]
    },
    {
-    "name": "Nam Dinh Vu",
-    "berths": [
-     {
-      "id": "NDV1",
-      "lengthM": 240,
-      "depthM": 9.5,
-      "maxClass": "FEEDER"
-     },
-     {
-      "id": "NDV2",
-      "lengthM": 240,
-      "depthM": 9.5,
-      "maxClass": "FEEDER"
-     },
-     {
-      "id": "NDV3",
-      "lengthM": 240,
-      "depthM": 9.5,
-      "maxClass": "FEEDER"
-     },
-     {
-      "id": "NDV4",
-      "lengthM": 240,
-      "depthM": 9.5,
-      "maxClass": "FEEDER"
-     }
-    ]
-   },
-   {
     "name": "Nam Hai Dinh Vu",
+    "geo": [
+     20.8306,
+     106.7867
+    ],
+    "attrKm": 0.5,
     "berths": [
      {
       "id": "NHD1",
@@ -118,7 +161,34 @@
     ]
    },
    {
+    "name": "VIP Greenport",
+    "geo": [
+     20.8283,
+     106.7894
+    ],
+    "attrKm": 0.5,
+    "berths": [
+     {
+      "id": "VGP1",
+      "lengthM": 220,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "VGP2",
+      "lengthM": 220,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
     "name": "VIMC Dinh Vu",
+    "geo": [
+     20.8336,
+     106.7811
+    ],
+    "attrKm": 0.6,
     "berths": [
      {
       "id": "VDV1",
@@ -141,24 +211,12 @@
     ]
    },
    {
-    "name": "VIP Greenport",
-    "berths": [
-     {
-      "id": "VGP1",
-      "lengthM": 220,
-      "depthM": 8.5,
-      "maxClass": "FEEDER"
-     },
-     {
-      "id": "VGP2",
-      "lengthM": 220,
-      "depthM": 8.5,
-      "maxClass": "FEEDER"
-     }
-    ]
-   },
-   {
     "name": "Tan Vu",
+    "geo": [
+     20.8383,
+     106.775
+    ],
+    "attrKm": 0.6,
     "berths": [
      {
       "id": "TV1",
@@ -175,7 +233,78 @@
     ]
    },
    {
+    "name": "Dinh Vu",
+    "geo": [
+     20.8417,
+     106.7703
+    ],
+    "attrKm": 0.6,
+    "berths": [
+     {
+      "id": "DV1",
+      "lengthM": 212,
+      "depthM": 9.9,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "DV2",
+      "lengthM": 212,
+      "depthM": 9.9,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "PTSC Dinh Vu",
+    "geo": [
+     20.8431,
+     106.7678
+    ],
+    "attrKm": 0.6,
+    "berths": [
+     {
+      "id": "PT1",
+      "lengthM": 180,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "PT2",
+      "lengthM": 180,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Tan Cang 189",
+    "geo": [
+     20.8469,
+     106.7603
+    ],
+    "attrKm": 0.6,
+    "berths": [
+     {
+      "id": "T9A",
+      "lengthM": 200,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "T9B",
+      "lengthM": 200,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
     "name": "Hai An",
+    "geo": [
+     20.8492,
+     106.7533
+    ],
+    "attrKm": 0.6,
     "berths": [
      {
       "id": "HAN1",
@@ -192,17 +321,28 @@
     ]
    },
    {
-    "name": "Nam Hai",
+    "name": "Tan Cang 128",
+    "geo": [
+     20.855,
+     106.7397
+    ],
+    "attrKm": 0.7,
     "berths": [
      {
-      "id": "NH1",
-      "lengthM": 200,
+      "id": "T8A",
+      "lengthM": 180,
       "depthM": 8.0,
       "maxClass": "FEEDER"
      },
      {
-      "id": "NH2",
-      "lengthM": 200,
+      "id": "T8B",
+      "lengthM": 180,
+      "depthM": 8.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "T8C",
+      "lengthM": 180,
       "depthM": 8.0,
       "maxClass": "FEEDER"
      }
@@ -211,9 +351,10 @@
    {
     "name": "Chua Ve",
     "geo": [
-     20.869,
-     106.667
+     20.8597,
+     106.7292
     ],
+    "attrKm": 0.7,
     "berths": [
      {
       "id": "C1",
@@ -236,6 +377,94 @@
      {
       "id": "C4",
       "lengthM": 180,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Green Port",
+    "geo": [
+     20.8644,
+     106.7233
+    ],
+    "attrKm": 0.5,
+    "berths": [
+     {
+      "id": "GP1",
+      "lengthM": 180,
+      "depthM": 8.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "GP2",
+      "lengthM": 180,
+      "depthM": 8.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Doan Xa",
+    "geo": [
+     20.8692,
+     106.7181
+    ],
+    "attrKm": 0.4,
+    "berths": [
+     {
+      "id": "DX1",
+      "lengthM": 200,
+      "depthM": 7.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "DX2",
+      "lengthM": 200,
+      "depthM": 7.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Nam Hai",
+    "geo": [
+     20.8703,
+     106.7169
+    ],
+    "attrKm": 0.4,
+    "berths": [
+     {
+      "id": "NH1",
+      "lengthM": 200,
+      "depthM": 8.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "NH2",
+      "lengthM": 200,
+      "depthM": 8.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Hoang Dieu",
+    "geo": [
+     20.8683,
+     106.6911
+    ],
+    "attrKm": 1.0,
+    "berths": [
+     {
+      "id": "HD1",
+      "lengthM": 220,
+      "depthM": 8.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "HD2",
+      "lengthM": 220,
       "depthM": 8.5,
       "maxClass": "FEEDER"
      }
@@ -266,8 +495,8 @@
    {
     "name": "Tien Sa",
     "geo": [
-     16.117,
-     108.213
+     16.1203,
+     108.2169
     ],
     "berths": [
      {
@@ -315,44 +544,57 @@
    {
     "name": "Cat Lai",
     "geo": [
-     10.767,
-     106.772
+     10.7614,
+     106.7985
     ],
+    "attrKm": 1.2,
     "berths": [
      {
       "id": "A1",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      },
      {
       "id": "A2",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      },
      {
       "id": "A3",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      },
      {
       "id": "A4",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      },
      {
       "id": "A5",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      },
      {
       "id": "A6",
-      "lengthM": 220,
-      "depthM": 10.5,
+      "lengthM": 135,
+      "depthM": 11.5,
+      "maxClass": "PANAMAX"
+     },
+     {
+      "id": "A7",
+      "lengthM": 135,
+      "depthM": 11.5,
+      "maxClass": "PANAMAX"
+     },
+     {
+      "id": "A8",
+      "lengthM": 135,
+      "depthM": 11.5,
       "maxClass": "PANAMAX"
      }
     ]
@@ -363,6 +605,7 @@
      10.772,
      106.715
     ],
+    "attrKm": 1.0,
     "berths": [
      {
       "id": "R1",
@@ -384,6 +627,7 @@
      10.702,
      106.743
     ],
+    "attrKm": 1.0,
     "berths": [
      {
       "id": "TCH1",
@@ -415,13 +659,147 @@
       "maxClass": "FEEDER"
      }
     ]
+   },
+   {
+    "name": "SPCT",
+    "geo": [
+     10.64,
+     106.7606
+    ],
+    "attrKm": 1.2,
+    "berths": [
+     {
+      "id": "SP1",
+      "lengthM": 250,
+      "depthM": 9.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "SP2",
+      "lengthM": 250,
+      "depthM": 9.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Tan Thuan",
+    "geo": [
+     10.7415,
+     106.745
+    ],
+    "attrKm": 1.0,
+    "berths": [
+     {
+      "id": "TTN1",
+      "lengthM": 180,
+      "depthM": 9.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "TTN2",
+      "lengthM": 180,
+      "depthM": 9.5,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Khanh Hoi",
+    "geo": [
+     10.758,
+     106.708
+    ],
+    "attrKm": 0.8,
+    "berths": [
+     {
+      "id": "K1",
+      "lengthM": 150,
+      "depthM": 9.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "K2",
+      "lengthM": 150,
+      "depthM": 9.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "VICT",
+    "geo": [
+     10.7692,
+     106.7364
+    ],
+    "attrKm": 0.8,
+    "berths": [
+     {
+      "id": "V1",
+      "lengthM": 190,
+      "depthM": 11.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "V2",
+      "lengthM": 190,
+      "depthM": 11.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "V3",
+      "lengthM": 190,
+      "depthM": 11.0,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "V4",
+      "lengthM": 190,
+      "depthM": 11.0,
+      "maxClass": "FEEDER"
+     }
+    ]
+   },
+   {
+    "name": "Ben Nghe",
+    "geo": [
+     10.7617,
+     106.7342
+    ],
+    "attrKm": 0.6,
+    "berths": [
+     {
+      "id": "K14",
+      "lengthM": 200,
+      "depthM": 10.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "K15",
+      "lengthM": 200,
+      "depthM": 10.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "K15B",
+      "lengthM": 200,
+      "depthM": 10.5,
+      "maxClass": "FEEDER"
+     },
+     {
+      "id": "K15C",
+      "lengthM": 200,
+      "depthM": 10.5,
+      "maxClass": "FEEDER"
+     }
+    ]
    }
   ],
   "role": "Busiest river terminal; draft-limited to ~5,000 TEU feeders",
   "geofence": [
    [
-    10.68,
-    106.68
+    10.62,
+    106.66
    ],
    [
     10.83,
@@ -442,8 +820,9 @@
     "name": "Gemalink",
     "geo": [
      10.4978,
-     107.0021
+     107.0014
     ],
+    "attrKm": 1.0,
     "berths": [
      {
       "id": "GML1",
@@ -462,9 +841,10 @@
    {
     "name": "SSIT",
     "geo": [
-     10.506,
-     107.0088
+     10.5056,
+     107.0069
     ],
+    "attrKm": 0.8,
     "berths": [
      {
       "id": "S1",
@@ -483,9 +863,10 @@
    {
     "name": "TCTT",
     "geo": [
-     10.5095,
-     107.0111
+     10.5097,
+     107.0108
     ],
+    "attrKm": 0.8,
     "berths": [
      {
       "id": "TT1",
@@ -504,9 +885,10 @@
    {
     "name": "CMIT",
     "geo": [
-     10.5135,
-     107.0134
+     10.5147,
+     107.0131
     ],
+    "attrKm": 0.8,
     "berths": [
      {
       "id": "M1",
@@ -525,9 +907,10 @@
    {
     "name": "TCIT",
     "geo": [
-     10.5362,
-     107.0285
+     10.5383,
+     107.0289
     ],
+    "attrKm": 1.0,
     "berths": [
      {
       "id": "T1",
@@ -555,18 +938,73 @@
      10.5707,
      107.0242
     ],
+    "attrKm": 1.2,
     "berths": [
      {
       "id": "V1",
       "lengthM": 300,
       "depthM": 14.5,
-      "maxClass": "NEOPAN"
+      "maxClass": "NEOPAN",
+      "maxDwt": 117000
      },
      {
       "id": "V2",
       "lengthM": 300,
       "depthM": 14.5,
+      "maxClass": "NEOPAN",
+      "maxDwt": 117000
+     }
+    ]
+   },
+   {
+    "name": "SITV",
+    "geo": [
+     10.5985,
+     107.0257
+    ],
+    "attrKm": 1.0,
+    "berths": [
+     {
+      "id": "SITV1",
+      "lengthM": 243,
+      "depthM": 14.0,
       "maxClass": "NEOPAN"
+     },
+     {
+      "id": "SITV2",
+      "lengthM": 243,
+      "depthM": 14.0,
+      "maxClass": "NEOPAN"
+     },
+     {
+      "id": "SITV3",
+      "lengthM": 243,
+      "depthM": 14.0,
+      "maxClass": "NEOPAN"
+     }
+    ]
+   },
+   {
+    "name": "Phuoc An",
+    "geo": [
+     10.616,
+     107.0009
+    ],
+    "attrKm": 1.2,
+    "berths": [
+     {
+      "id": "PA5",
+      "lengthM": 335,
+      "depthM": 14.7,
+      "maxClass": "NEOPAN",
+      "maxDwt": 60000
+     },
+     {
+      "id": "PA6",
+      "lengthM": 335,
+      "depthM": 14.7,
+      "maxClass": "NEOPAN",
+      "maxDwt": 60000
      }
     ]
    }
@@ -578,7 +1016,7 @@
     106.92
    ],
    [
-    10.62,
+    10.66,
     107.12
    ]
   ]
