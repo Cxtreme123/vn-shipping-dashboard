@@ -98,7 +98,7 @@ PORTS = [
             # (20.7992 N, 106.9075 E) is the pilot/anchorage area 9 km ESE
             # (ONE MANHATTAN & XIN BIN HONG anchored there 2026-11-20) — it
             # is NOT the quay; never calibrate on it.
-            {"name": "Lach Huyen (HICT)", "geo": [20.8235, 106.8270], "attrKm": 0.9, "berths": _berths(["H1", "H2"], 380, 16.0, "NEOPAN")},
+            {"name": "Lach Huyen (HICT)", "geo": [20.8235, 106.8295], "attrKm": 0.45, "berths": _berths(["H1", "H2"], 380, 16.0, "NEOPAN")},
             # HTIT (B3-4) / HHIT (B5-6, Hateco+APM, 900 m, -16.8/-18.4 m):
             # deliberately NO geo — zero AIS fixes have ever been observed
             # E/SE of 106.827 at the deep-sea quay (satellite coverage gap;
@@ -435,19 +435,16 @@ def assign_berths(calls: list[dict], rng: random.Random) -> None:
             free_at = busy_until.get((c["port"], tsel["name"], bsel["id"]), never)
             wait_h = (free_at - eta).total_seconds() / 3600
             if wait_h > 6 and c.get("_obsArr"):
-                # AIS saw this vessel inside the port, but no modelled berth is
-                # free: it's alongside a terminal we don't track or at anchor.
-                # Show it in the call list unassigned rather than slip it days.
-                c["terminal"], c["berth"] = "", ""
+                # AIS PROVES this vessel is at the hinted terminal right now —
+                # the "no berth free for 6+ h" state is a modelling artifact
+                # (slipped/predicted occupancies holding berths too long), not
+                # reality. BerthView confirms such vessels alongside at exactly
+                # these terminals (BEROLINA C, MSC KOREA III, ARAYA BHUM,
+                # WAN HAI 283, YM INSTRUCTION — 2026-12-01). Keep the terminal
+                # and take the earliest-free berth anyway (a worst-case display
+                # overlap beats a wiped attribution); do not slip real times.
                 c["waitH"] = 0.0
-                c["status"] = "IN_PORT" if not c.get("_obsDep") else "DEPARTED"
-                if c["status"] == "DEPARTED":
-                    c["stayHours"] = round((etd - eta).total_seconds() / 3600, 1)
-                else:
-                    c["stayHours"] = round(max(0.0, (now - eta).total_seconds() / 3600), 1)
-                    c["ata"] = iso(eta)
-                continue
-            if wait_h > 0:
+            elif wait_h > 0:
                 eta += dt.timedelta(hours=wait_h)
                 etd += dt.timedelta(hours=wait_h)
                 c["eta"], c["etd"] = iso(eta), iso(etd)
@@ -2452,7 +2449,12 @@ def observe_openwaters(snaps: dict) -> None:
             last = dt.datetime.fromisoformat(v["lastSeen"]).astimezone(dt.timezone.utc)
         except Exception:
             continue
-        if key not in present and (now - last).total_seconds() > 3 * 3600:
+        # Departure hysteresis: close a visit only after ~7 h absent from the
+        # snapshots (>=3 consecutive missed passes at 2 h cadence). Satellite
+        # AIS flickers — vessels like CMA CGM NIAGARA / OOCL DAFFODIL were
+        # being marked "departed" after a single missed pass with atd==ata,
+        # then dropped from the board as zero-stay (2026-12-01 incident).
+        if key not in present and (now - last).total_seconds() > 7 * 3600:
             v["departed"] = True
             v["atd"] = v["lastSeen"]  # last certain time inside
     # re-attribute every open visit with the CURRENT terminal table: when a
@@ -2506,8 +2508,14 @@ def build_live_calls() -> list:
                 atd = dt.datetime.fromisoformat(v.get("atd") or v["lastSeen"])
             except Exception:
                 continue
-            if atd <= ata or atd < now - dt.timedelta(hours=96):
-                continue  # malformed or too old for the board
+            if atd < now - dt.timedelta(hours=96):
+                continue  # too old for the board
+            # atd <= ata is NOT malformed: it's a single-snapshot sighting
+            # followed by missed satellite passes (coverage flicker). Keep
+            # the vessel on the board with an honest zero observed stay —
+            # BerthView confirms these calls (NEW MINGZHOU 28, CMA CGM
+            # NIAGARA, KANWAY FORTUNE, SITC SHUNDE, WAN HAI 332… 2026-12-01).
+            # record_stay's own 1h floor keeps them out of the predictor.
             etd = atd
         else:
             if ata < now - dt.timedelta(days=10):

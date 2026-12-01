@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:22+07:00",
+ "generatedAt": "2026-12-01T11:01+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,10 +23,10 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "CAI MEP 06",
-     "mmsi": "574401546",
-     "loa": 66.0,
-     "draught": 0.0
+     "vessel": null,
+     "mmsi": null,
+     "loa": null,
+     "draught": null
     },
     {
      "id": "B2",
@@ -70,15 +70,25 @@
     }
    ],
    "overflow": [],
-   "alongside": 1,
+   "alongside": 0,
    "recent": [
+    {
+     "name": "TAY NAM 45",
+     "mmsi": "574401543",
+     "ata": "2026-12-01T08:43+07:00",
+     "atd": null,
+     "departed": false,
+     "stayH": 0.0,
+     "loa": 0,
+     "draught": 0
+    },
     {
      "name": "CAI MEP 06",
      "mmsi": "574401546",
-     "ata": "2026-12-01T09:03+07:00",
+     "ata": "2026-12-01T08:43+07:00",
      "atd": null,
      "departed": false,
-     "stayH": 0.2,
+     "stayH": 0.0,
      "loa": 66.0,
      "draught": 0
     },
@@ -94,6 +104,16 @@
     },
     {
      "name": "CAI",
+     "mmsi": "574401558",
+     "ata": "2026-11-30T16:48+07:00",
+     "atd": "2026-11-30T22:35+07:00",
+     "departed": true,
+     "stayH": 5.8,
+     "loa": 0,
+     "draught": 0
+    },
+    {
+     "name": "CAI",
      "mmsi": "574401509",
      "ata": "2026-11-30T16:48+07:00",
      "atd": "2026-11-30T16:48+07:00",
@@ -103,12 +123,32 @@
      "draught": 0
     },
     {
-     "name": "CAI",
-     "mmsi": "574401558",
-     "ata": "2026-11-30T16:48+07:00",
-     "atd": "2026-11-30T22:35+07:00",
+     "name": "CAI MEP 38",
+     "mmsi": "574401561",
+     "ata": "2026-11-30T02:45+07:00",
+     "atd": "2026-11-30T02:45+07:00",
      "departed": true,
-     "stayH": 5.8,
+     "stayH": 0.0,
+     "loa": 0,
+     "draught": 0
+    },
+    {
+     "name": "TAY NAM 15",
+     "mmsi": "574401529",
+     "ata": "2026-11-29T17:31+07:00",
+     "atd": "2026-11-29T17:31+07:00",
+     "departed": true,
+     "stayH": 0.0,
+     "loa": 92.0,
+     "draught": 0
+    },
+    {
+     "name": "CAIMEP22",
+     "mmsi": "574401496",
+     "ata": "2026-11-29T17:31+07:00",
+     "atd": "2026-11-29T17:31+07:00",
+     "departed": true,
+     "stayH": 0.0,
      "loa": 0,
      "draught": 0
     }
@@ -183,6 +223,34 @@
    "lastSeen": "2026-11-30T22:30+07:00"
   },
   {
+   "name": "SOWATCO 03",
+   "mmsi": "574402815",
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 20.786113333333333,
+   "lon": 106.91665666666667,
+   "loa": 76.0,
+   "draught": 0,
+   "dest": "",
+   "area": "last: HAIPHONG (departed)",
+   "lastSeen": "2026-11-29T06:43+07:00"
+  },
+  {
+   "name": "SOWATCO 05",
+   "mmsi": "574402816",
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 20.785481666666666,
+   "lon": 106.91704666666666,
+   "loa": 76.0,
+   "draught": 0,
+   "dest": "",
+   "area": "last: HAIPHONG (departed)",
+   "lastSeen": "2026-11-28T07:16+07:00"
+  },
+  {
    "name": "SOWATCO 16",
    "mmsi": "574400315",
    "inRange": false,
@@ -221,22 +289,22 @@
    "loa": 0.0,
    "draught": 0,
    "dest": "",
-   "area": "Trường Thọ channel — ICD row (registry)",
+   "area": "last: HCMC (departed)",
    "lastSeen": "2026-11-30T10:23+07:00"
   },
   {
    "name": "SOWATCO 20",
    "mmsi": "574400191",
-   "inRange": true,
-   "underway": true,
-   "sog": 4.9,
-   "lat": 10.656918333333333,
-   "lon": 106.80764,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.670770000000001,
+   "lon": 106.78432833333333,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2026-12-01T08:59+07:00"
+   "area": "Nhà Bè / Hiệp Phước (registry)",
+   "lastSeen": "2026-12-01T08:39+07:00"
   },
   {
    "name": "SOWATCO 24",
@@ -258,13 +326,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.823465,
-   "lon": 106.75543166666667,
+   "lat": 10.824238333333334,
+   "lon": 106.75542666666666,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-01T09:16+07:00"
+   "lastSeen": "2026-12-01T10:58+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
@@ -286,13 +354,13 @@
    "inRange": false,
    "underway": false,
    "sog": null,
-   "lat": 10.65975,
-   "lon": 106.80134166666667,
+   "lat": 10.697688333333334,
+   "lon": 106.75831833333334,
    "loa": 80.0,
    "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel (registry)",
-   "lastSeen": "2026-11-19T11:48+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-11-26T15:31+07:00"
   },
   {
    "name": "SOWATCO JUPITER",
@@ -314,13 +382,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.882001666666667,
-   "lon": 106.84125166666666,
+   "lat": 10.881921666666667,
+   "lon": 106.84125999999999,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T08:56+07:00"
+   "lastSeen": "2026-12-01T10:35+07:00"
   },
   {
    "name": "SOWATCO PIONEER",
@@ -342,13 +410,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.893591666666667,
-   "lon": 106.84006666666667,
+   "lat": 10.89348,
+   "lon": 106.839945,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T08:55+07:00"
+   "lastSeen": "2026-12-01T10:56+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 2",
@@ -356,13 +424,13 @@
    "inRange": true,
    "underway": true,
    "sog": 4.8,
-   "lat": 10.68652,
-   "lon": 106.76499,
+   "lat": 10.645686666666668,
+   "lon": 106.88361833333333,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Nhà Bè / Hiệp Phước",
-   "lastSeen": "2026-12-01T09:14+07:00"
+   "area": "Soài Rạp / Lòng Tàu channel",
+   "lastSeen": "2026-12-01T10:59+07:00"
   },
   {
    "name": "SOWATCO VENUS",
@@ -376,7 +444,7 @@
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T08:56+07:00"
+   "lastSeen": "2026-12-01T10:59+07:00"
   }
  ],
  "notes": [

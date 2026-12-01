@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:22+07:00",
+ "generatedAt": "2026-12-01T11:01+07:00",
  "dataMode": "live",
  "schedSources": [
   "haiphong-plan",
@@ -17,16 +17,38 @@
   "Pilot/port-authority plans publish ~24–36h ahead — empty berths beyond that horizon are unplanned, not necessarily idle",
   "Berth layouts for the Dinh Vu-area terminals (Nam Dinh Vu, Nam Hai Dinh Vu, VIMC Dinh Vu, VIP Greenport, Tan Vu, Hai An, Nam Hai), Tan Cang Hiep Phuoc, SP-ITC and Gemalink are indicative — depths from operator/VPA publications, but per-berth splits are not public",
   "Port-stay predictions learn from AIS-observed stay history (per vessel, then class-at-port, then class default) — basis shown per call",
-  "TEU calibration: inactive until ≥10 days of observed daily history exist per port — shown TEU are raw draft×stay model estimates"
+  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.60 (14d obs), HAIPHONG ×0.90 (14d obs), HCMC ×0.78 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
  ],
- "teuCalib": {},
+ "teuCalib": {
+  "HAIPHONG": {
+   "factor": 0.899,
+   "days": 14,
+   "anchor": 777860,
+   "region": "Northern",
+   "month": "2026-09"
+  },
+  "HCMC": {
+   "factor": 0.784,
+   "days": 14,
+   "anchor": 907692,
+   "region": "Southeast (HCMC · Dong Nai)",
+   "month": "2026-09"
+  },
+  "CAIMEP": {
+   "factor": 0.599,
+   "days": 14,
+   "anchor": 720876,
+   "region": "Cai Mep – Thi Vai",
+   "month": "2026-09"
+  }
+ },
  "sources": [
   {
    "id": "vpa",
    "label": "VPA monthly throughput report",
    "ok": true,
    "rows": null,
-   "err": "month 2026-09 still current"
+   "err": "no new report fetched; kept existing"
   },
   {
    "id": "tancangpilot",
@@ -40,13 +62,13 @@
    "label": "Hai Phong plan (mirror)",
    "ok": false,
    "rows": null,
-   "err": "<urlopen error timed out>"
+   "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
   },
   {
    "id": "haiphong-cangvu",
    "label": "Cảng vụ Hải Phòng ship plan",
    "ok": true,
-   "rows": 45,
+   "rows": 48,
    "err": ""
   },
   {
@@ -54,20 +76,20 @@
    "label": "Cảng vụ TP.HCM gov schedule",
    "ok": false,
    "rows": null,
-   "err": "<urlopen error timed out>"
+   "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
   },
   {
    "id": "cangvu-hcmc",
    "label": "Cảng vụ TP.HCM plan",
    "ok": false,
    "rows": null,
-   "err": "<urlopen error timed out>"
+   "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
   },
   {
    "id": "ais-haiphong",
    "label": "AIS snapshot · Hai Phong",
    "ok": true,
-   "rows": 271,
+   "rows": 265,
    "err": ""
   },
   {
@@ -81,28 +103,28 @@
    "id": "ais-hcmc",
    "label": "AIS snapshot · Ho Chi Minh (Cat Lai)",
    "ok": true,
-   "rows": 264,
+   "rows": 253,
    "err": ""
   },
   {
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 137,
+   "rows": 136,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 556,
+   "rows": 544,
    "err": ""
   },
   {
    "id": "ais-icdsotrans",
    "label": "AIS geofence · ICD Sotrans",
    "ok": true,
-   "rows": 1,
+   "rows": 0,
    "err": ""
   },
   {
@@ -124,7 +146,7 @@
    "label": "GDELT news feed",
    "ok": false,
    "rows": null,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
   }
  ]
 }
