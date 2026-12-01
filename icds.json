@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:01+07:00",
+ "generatedAt": "2026-12-01T14:02+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -326,13 +326,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.824238333333334,
-   "lon": 106.75542666666666,
+   "lat": 10.824213333333335,
+   "lon": 106.75547,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-01T10:58+07:00"
+   "lastSeen": "2026-12-01T13:52+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
@@ -382,13 +382,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.881921666666667,
-   "lon": 106.84125999999999,
+   "lat": 10.881853333333334,
+   "lon": 106.84115833333334,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T10:35+07:00"
+   "lastSeen": "2026-12-01T13:46+07:00"
   },
   {
    "name": "SOWATCO PIONEER",
@@ -410,27 +410,27 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.89348,
-   "lon": 106.839945,
+   "lat": 10.893658333333333,
+   "lon": 106.83993000000001,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T10:56+07:00"
+   "lastSeen": "2026-12-01T13:15+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 2",
    "mmsi": "574403748",
-   "inRange": true,
-   "underway": true,
-   "sog": 4.8,
-   "lat": 10.645686666666668,
-   "lon": 106.88361833333333,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.767016666666667,
+   "lon": 106.8307,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2026-12-01T10:59+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-11-25T00:41+07:00"
   },
   {
    "name": "SOWATCO VENUS",
@@ -444,7 +444,7 @@
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-01T10:59+07:00"
+   "lastSeen": "2026-12-01T13:43+07:00"
   }
  ],
  "notes": [
