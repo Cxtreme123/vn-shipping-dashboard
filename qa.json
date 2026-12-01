@@ -1,22 +1,22 @@
 {
- "calls": 265,
- "ataCoverage": 0.891,
- "atdCoverage": 0.23,
- "planLinked": 0.223,
- "predictedEtd": 0.74,
- "dupSchedEtaShare": 0.826,
- "modalTeu4Share": 0.2,
+ "calls": 272,
+ "ataCoverage": 0.897,
+ "atdCoverage": 0.224,
+ "planLinked": 0.221,
+ "predictedEtd": 0.75,
+ "dupSchedEtaShare": 0.827,
+ "modalTeu4Share": 0.199,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 16,
+   "n": 17,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.7608,
+    10.76078,
     106.79872
    ],
    "driftKm": 0.07,
@@ -46,8 +46,8 @@
     107.0014
    ],
    "observedMedian": [
-    10.49423,
-    107.00073
+    10.49419,
+    107.00081
    ],
    "driftKm": 0.4,
    "flag": false
@@ -61,8 +61,8 @@
     107.0242
    ],
    "observedMedian": [
-    10.57372,
-    107.02376
+    10.57373,
+    107.02378
    ],
    "driftKm": 0.34,
    "flag": false
@@ -76,7 +76,7 @@
     107.0257
    ],
    "observedMedian": [
-    10.59785,
+    10.59783,
     107.02387
    ],
    "driftKm": 0.21,
@@ -101,5 +101,5 @@
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-01T09:07+07:00"
+ "generatedAt": "2026-12-01T09:22+07:00"
 }

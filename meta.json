@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:07+07:00",
+ "generatedAt": "2026-12-01T09:22+07:00",
  "dataMode": "live",
  "schedSources": [
   "haiphong-plan",
@@ -46,7 +46,7 @@
    "id": "haiphong-cangvu",
    "label": "Cảng vụ Hải Phòng ship plan",
    "ok": true,
-   "rows": 44,
+   "rows": 45,
    "err": ""
   },
   {
@@ -67,7 +67,7 @@
    "id": "ais-haiphong",
    "label": "AIS snapshot · Hai Phong",
    "ok": true,
-   "rows": 266,
+   "rows": 271,
    "err": ""
   },
   {
@@ -88,14 +88,14 @@
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 139,
+   "rows": 137,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 557,
+   "rows": 556,
    "err": ""
   },
   {

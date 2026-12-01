@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:07+07:00",
+ "generatedAt": "2026-12-01T09:22+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -78,7 +78,7 @@
      "ata": "2026-12-01T09:03+07:00",
      "atd": null,
      "departed": false,
-     "stayH": 0.0,
+     "stayH": 0.2,
      "loa": 66.0,
      "draught": 0
     },
@@ -258,13 +258,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.823463333333333,
-   "lon": 106.75541166666667,
+   "lat": 10.823465,
+   "lon": 106.75543166666667,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-01T08:55+07:00"
+   "lastSeen": "2026-12-01T09:16+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
@@ -355,14 +355,14 @@
    "mmsi": "574403748",
    "inRange": true,
    "underway": true,
-   "sog": 4.4,
-   "lat": 10.700371666666666,
-   "lon": 106.75476666666667,
+   "sog": 4.8,
+   "lat": 10.68652,
+   "lon": 106.76499,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Saigon river (central)",
-   "lastSeen": "2026-12-01T09:01+07:00"
+   "area": "Nhà Bè / Hiệp Phước",
+   "lastSeen": "2026-12-01T09:14+07:00"
   },
   {
    "name": "SOWATCO VENUS",
