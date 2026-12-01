@@ -27,10 +27,16 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "chore: data refresh"
-          # survive a race with another run: rebase onto whatever landed
-          # meanwhile and retry a few times before giving up
+          # The robot only ever touches generated data files, which it has
+          # just rebuilt from live sources — so on any conflict with a manual
+          # upload, the robot's fresh version wins automatically (-X theirs).
           for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            sleep 15
+            if git pull --rebase -X theirs origin main; then
+              git push && exit 0
+              sleep 15
+            else
+              git rebase --abort || true
+              sleep 15
+            fi
           done
           exit 1
