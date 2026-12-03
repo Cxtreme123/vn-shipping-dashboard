@@ -1,85 +1,70 @@
 {
- "calls": 750,
- "ataCoverage": 0.973,
- "atdCoverage": 0.693,
- "planLinked": 0.097,
- "predictedEtd": 0.293,
- "dupSchedEtaShare": 0.712,
- "modalTeu4Share": 0.145,
+ "calls": 724,
+ "ataCoverage": 0.959,
+ "atdCoverage": 0.692,
+ "planLinked": 0.115,
+ "predictedEtd": 0.285,
+ "dupSchedEtaShare": 0.709,
+ "modalTeu4Share": 0.141,
  "berthDrift": [
-  {
-   "port": "HAIPHONG",
-   "terminal": "Nam Dinh Vu",
-   "n": 5,
-   "declared": [
-    20.824,
-    106.8192
-   ],
-   "observedMedian": [
-    20.82757,
-    106.81752
-   ],
-   "driftKm": 0.43,
-   "flag": false
-  },
-  {
-   "port": "HAIPHONG",
-   "terminal": "Hoang Dieu",
-   "n": 5,
-   "declared": [
-    20.8683,
-    106.6911
-   ],
-   "observedMedian": [
-    20.86902,
-    106.69163
-   ],
-   "driftKm": 0.1,
-   "flag": false
-  },
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 11,
+   "n": 10,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.75941,
-    106.79591
+    10.7618,
+    106.80099
    ],
-   "driftKm": 0.36,
+   "driftKm": 0.28,
+   "flag": false
+  },
+  {
+   "port": "HCMC",
+   "terminal": "VICT",
+   "n": 5,
+   "declared": [
+    10.7692,
+    106.7364
+   ],
+   "observedMedian": [
+    10.76902,
+    106.73581
+   ],
+   "driftKm": 0.07,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "Gemalink",
-   "n": 6,
+   "n": 5,
    "declared": [
     10.4978,
     107.0014
    ],
    "observedMedian": [
-    10.49763,
-    107.00087
+    10.49752,
+    107.00077
    ],
-   "driftKm": 0.06,
+   "driftKm": 0.08,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 5,
+   "n": 6,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57436,
-    107.02414
+    10.57439,
+    107.02412
    ],
-   "driftKm": 0.4,
+   "driftKm": 0.41,
    "flag": false
   },
   {
@@ -91,15 +76,15 @@
     107.0257
    ],
    "observedMedian": [
-    10.59609,
-    107.02429
+    10.59794,
+    107.02354
    ],
-   "driftKm": 0.31,
+   "driftKm": 0.24,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-02T12:57+07:00"
+ "generatedAt": "2026-12-03T14:37+07:00"
 }
