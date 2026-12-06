@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:23+07:00",
+ "generatedAt": "2026-12-06T20:40+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,10 +23,10 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "CAI",
-     "mmsi": "574401495",
-     "loa": 68.0,
-     "draught": 0.0
+     "vessel": null,
+     "mmsi": null,
+     "loa": null,
+     "draught": null
     },
     {
      "id": "B2",
@@ -70,14 +70,14 @@
     }
    ],
    "overflow": [],
-   "alongside": 1,
+   "alongside": 0,
    "recent": [
     {
      "name": "CAI",
      "mmsi": "574401495",
      "ata": "2026-12-06T10:19+07:00",
-     "atd": null,
-     "departed": false,
+     "atd": "2026-12-06T10:19+07:00",
+     "departed": true,
      "stayH": 0.0,
      "loa": 68.0,
      "draught": 0
@@ -86,8 +86,8 @@
      "name": "TAY.NAM.46",
      "mmsi": "574401499",
      "ata": "2026-12-06T03:35+07:00",
-     "atd": null,
-     "departed": false,
+     "atd": "2026-12-06T03:35+07:00",
+     "departed": true,
      "stayH": 0.0,
      "loa": 94.0,
      "draught": 0
@@ -309,30 +309,30 @@
   {
    "name": "SOWATCO 24",
    "mmsi": "574400192",
-   "inRange": false,
-   "underway": false,
-   "sog": 0.2,
-   "lat": 10.887228333333333,
-   "lon": 106.84378833333334,
+   "inRange": true,
+   "underway": true,
+   "sog": 4.2,
+   "lat": 10.653968333333333,
+   "lon": 106.808035,
    "loa": 76.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-05T01:17+07:00"
+   "area": "Soài Rạp / Lòng Tàu channel",
+   "lastSeen": "2026-12-06T20:35+07:00"
   },
   {
    "name": "SOWATCO 26",
    "mmsi": "574400189",
    "inRange": true,
-   "underway": true,
-   "sog": 6.1,
-   "lat": 10.756276666666668,
-   "lon": 106.79356166666666,
+   "underway": false,
+   "sog": 0.0,
+   "lat": 10.885473333333334,
+   "lon": 106.84413166666667,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Cát Lái reach",
-   "lastSeen": "2026-12-06T10:19+07:00"
+   "area": "Bình Triệu reach — Saigon R.",
+   "lastSeen": "2026-12-06T20:35+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
@@ -393,30 +393,30 @@
   {
    "name": "SOWATCO MASTER",
    "mmsi": "574401464",
-   "inRange": false,
-   "underway": false,
-   "sog": null,
-   "lat": 10.735064999999999,
-   "lon": 106.76452333333333,
+   "inRange": true,
+   "underway": true,
+   "sog": 5.9,
+   "lat": 10.59258,
+   "lon": 107.02495833333334,
    "loa": 80.0,
-   "draught": 0,
+   "draught": 0.0,
    "dest": "",
-   "area": "in range — other waters (registry)",
-   "lastSeen": "2026-12-06T03:36+07:00"
+   "area": "Cái Mép – Thị Vải",
+   "lastSeen": "2026-12-06T20:32+07:00"
   },
   {
    "name": "SOWATCO PIONEER",
    "mmsi": "574401465",
-   "inRange": false,
-   "underway": false,
-   "sog": 0.0,
-   "lat": 10.894753333333334,
-   "lon": 106.83969166666667,
+   "inRange": true,
+   "underway": true,
+   "sog": 4.4,
+   "lat": 10.634903333333334,
+   "lon": 106.89060666666666,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-06T05:06+07:00"
+   "area": "Soài Rạp / Lòng Tàu channel",
+   "lastSeen": "2026-12-06T20:33+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 1",
@@ -435,16 +435,16 @@
   {
    "name": "SOWATCO PLATINUM 2",
    "mmsi": "574403748",
-   "inRange": false,
-   "underway": false,
-   "sog": 0.1,
-   "lat": 10.884221666666667,
-   "lon": 106.84474166666668,
+   "inRange": true,
+   "underway": true,
+   "sog": 3.3,
+   "lat": 10.886663333333333,
+   "lon": 106.84415833333334,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-06T02:23+07:00"
+   "lastSeen": "2026-12-06T20:12+07:00"
   },
   {
    "name": "SOWATCO VENUS",
@@ -452,13 +452,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.893518333333333,
-   "lon": 106.83993166666667,
+   "lat": 10.893611666666667,
+   "lon": 106.83994833333333,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-06T10:17+07:00"
+   "lastSeen": "2026-12-06T20:29+07:00"
   }
  ],
  "notes": [
