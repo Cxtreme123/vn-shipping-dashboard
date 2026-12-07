@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:39+07:00",
+ "generatedAt": "2026-12-07T22:35+07:00",
  "dataMode": "live",
  "schedSources": [
   "haiphong-plan",
@@ -17,25 +17,25 @@
   "Pilot/port-authority plans publish ~24–36h ahead — empty berths beyond that horizon are unplanned, not necessarily idle",
   "Berth layouts for the Dinh Vu-area terminals (Nam Dinh Vu, Nam Hai Dinh Vu, VIMC Dinh Vu, VIP Greenport, Tan Vu, Hai An, Nam Hai), Tan Cang Hiep Phuoc, SP-ITC and Gemalink are indicative — depths from operator/VPA publications, but per-berth splits are not public",
   "Port-stay predictions learn from AIS-observed stay history (per vessel, then class-at-port, then class default) — basis shown per call",
-  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.61 (14d obs), HAIPHONG ×0.89 (14d obs), HCMC ×0.79 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
+  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.59 (14d obs), HAIPHONG ×0.88 (14d obs), HCMC ×0.77 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
  ],
  "teuCalib": {
   "HAIPHONG": {
-   "factor": 0.886,
+   "factor": 0.877,
    "days": 14,
    "anchor": 777860,
    "region": "Northern",
    "month": "2026-09"
   },
   "HCMC": {
-   "factor": 0.791,
+   "factor": 0.766,
    "days": 14,
    "anchor": 907692,
    "region": "Southeast (HCMC · Dong Nai)",
    "month": "2026-09"
   },
   "CAIMEP": {
-   "factor": 0.606,
+   "factor": 0.588,
    "days": 14,
    "anchor": 720876,
    "region": "Cai Mep – Thi Vai",
@@ -54,7 +54,7 @@
    "id": "tancangpilot",
    "label": "Tan Cang Pilot plan",
    "ok": true,
-   "rows": 29,
+   "rows": 31,
    "err": ""
   },
   {
@@ -68,8 +68,8 @@
    "id": "haiphong-cangvu",
    "label": "Cảng vụ Hải Phòng ship plan",
    "ok": true,
-   "rows": 30,
-   "err": "hp-gov: 0 usable rows — page empty or schema changed"
+   "rows": 71,
+   "err": ""
   },
   {
    "id": "cangvu-hcmc-gov",
@@ -89,7 +89,7 @@
    "id": "ais-haiphong",
    "label": "AIS snapshot · Hai Phong",
    "ok": true,
-   "rows": 257,
+   "rows": 259,
    "err": ""
   },
   {
@@ -103,28 +103,28 @@
    "id": "ais-hcmc",
    "label": "AIS snapshot · Ho Chi Minh (Cat Lai)",
    "ok": true,
-   "rows": 272,
+   "rows": 268,
    "err": ""
   },
   {
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 145,
+   "rows": 150,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 550,
+   "rows": 552,
    "err": ""
   },
   {
    "id": "ais-icdsotrans",
    "label": "AIS geofence · ICD Sotrans",
    "ok": true,
-   "rows": 1,
+   "rows": 2,
    "err": ""
   },
   {
