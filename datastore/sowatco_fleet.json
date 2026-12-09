@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:52+07:00",
+ "updatedAt": "2026-12-10T04:14+07:00",
  "hulls": {
   "574402814": {
    "name": "SOWATCO 02",
@@ -7,15 +7,15 @@
    "lastSeen": "2026-12-09T11:35+07:00",
    "lat": 20.84228166666667,
    "lon": 106.77691333333334,
-   "area": "last: HAIPHONG (AIS silent)"
+   "area": "last: HAIPHONG (departed)"
   },
   "574400316": {
    "name": "SOWATCO 18",
    "loa": 0.0,
-   "lastSeen": "2026-12-05T07:57+07:00",
-   "lat": 10.768746666666667,
-   "lon": 106.73610166666667,
-   "area": "last: HCMC (departed)"
+   "lastSeen": "2026-12-10T04:11+07:00",
+   "lat": 10.667481666666667,
+   "lon": 106.79020999999999,
+   "area": "Soài Rạp / Lòng Tàu channel"
   },
   "574400192": {
    "name": "SOWATCO 24",
@@ -28,18 +28,18 @@
   "574400189": {
    "name": "SOWATCO 26",
    "loa": 0.0,
-   "lastSeen": "2026-12-09T11:43+07:00",
-   "lat": 10.767956666666667,
-   "lon": 106.73611333333334,
-   "area": "Saigon river (central)"
+   "lastSeen": "2026-12-10T03:51+07:00",
+   "lat": 10.823638333333333,
+   "lon": 106.75545000000001,
+   "area": "Trường Thọ channel — ICD row"
   },
   "574400188": {
    "name": "SOWATCO DISCOVER",
    "loa": 85.0,
-   "lastSeen": "2026-12-09T00:55+07:00",
-   "lat": 10.891426666666666,
-   "lon": 106.84030666666666,
-   "area": "Bình Triệu reach — Saigon R."
+   "lastSeen": "2026-12-10T04:09+07:00",
+   "lat": 10.826429999999998,
+   "lon": 106.87102666666667,
+   "area": "in range — other waters"
   },
   "574400187": {
    "name": "SOWATCO EXPLORER",
@@ -52,34 +52,34 @@
   "574401464": {
    "name": "SOWATCO MASTER",
    "loa": 80.0,
-   "lastSeen": "2026-12-09T11:47+07:00",
-   "lat": 10.888908333333335,
-   "lon": 106.84169666666666,
+   "lastSeen": "2026-12-10T04:08+07:00",
+   "lat": 10.89221,
+   "lon": 106.84012833333333,
    "area": "Bình Triệu reach — Saigon R."
   },
   "574401465": {
    "name": "SOWATCO PIONEER",
    "loa": 80.0,
-   "lastSeen": "2026-12-09T02:44+07:00",
-   "lat": 10.89414,
-   "lon": 106.839825,
+   "lastSeen": "2026-12-10T04:05+07:00",
+   "lat": 10.893015,
+   "lon": 106.84007,
    "area": "Bình Triệu reach — Saigon R."
   },
   "574402373": {
    "name": "SOWATCO VENUS",
    "loa": 80.0,
-   "lastSeen": "2026-12-04T13:47+07:00",
-   "lat": 10.77134,
-   "lon": 106.84503666666666,
-   "area": "last: HCMC (departed)"
+   "lastSeen": "2026-12-10T04:12+07:00",
+   "lat": 10.755616666666667,
+   "lon": 106.790785,
+   "area": "Cát Lái reach"
   },
   "574403747": {
    "name": "SOWATCO PLATINUM 1",
    "loa": 0.0,
-   "lastSeen": "2026-12-06T02:43+07:00",
-   "lat": 10.508376666666667,
-   "lon": 106.99892,
-   "area": "last: CAIMEP (departed)"
+   "lastSeen": "2026-12-10T02:07+07:00",
+   "lat": 10.494276666666668,
+   "lon": 106.99922,
+   "area": "Cái Mép – Thị Vải"
   },
   "574402374": {
    "name": "SOWATCO JUPITER",
@@ -108,10 +108,10 @@
   "574403748": {
    "name": "SOWATCO PLATINUM 2",
    "loa": 0.0,
-   "lastSeen": "2026-12-09T11:47+07:00",
-   "lat": 10.699943333333332,
-   "lon": 106.75374666666667,
-   "area": "Nhà Bè / Hiệp Phước"
+   "lastSeen": "2026-12-09T15:35+07:00",
+   "lat": 10.893073333333332,
+   "lon": 106.84024500000001,
+   "area": "Bình Triệu reach — Saigon R."
   },
   "574400191": {
    "name": "SOWATCO 20",
@@ -140,10 +140,10 @@
   "574400238": {
    "name": "SOWATCO HEADER",
    "loa": 0.0,
-   "lastSeen": "2026-12-05T17:47+07:00",
-   "lat": 10.790376666666667,
-   "lon": 106.8651,
-   "area": "in range — other waters"
+   "lastSeen": "2026-12-10T04:09+07:00",
+   "lat": 10.690365000000002,
+   "lon": 106.76366333333334,
+   "area": "Nhà Bè / Hiệp Phước"
   },
   "574402813": {
    "name": "SOWATCO 01",
@@ -151,7 +151,7 @@
    "lastSeen": "2026-12-08T11:43+07:00",
    "lat": 20.94084333333333,
    "lon": 106.60104500000001,
-   "area": "last: HAIPHONG (AIS silent)"
+   "area": "last: HAIPHONG (departed)"
   }
  }
 }
