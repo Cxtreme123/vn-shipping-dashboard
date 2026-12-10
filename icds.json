@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:14+07:00",
+ "generatedAt": "2026-12-10T17:38+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,9 +23,9 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "CAI MEP 15",
-     "mmsi": "574401547",
-     "loa": 32.0,
+     "vessel": "HOANG QUAN 17",
+     "mmsi": "574400311",
+     "loa": 0.0,
      "draught": 0.0
     },
     {
@@ -73,11 +73,21 @@
    "alongside": 1,
    "recent": [
     {
+     "name": "HOANG QUAN 17",
+     "mmsi": "574400311",
+     "ata": "2026-12-10T17:37+07:00",
+     "atd": null,
+     "departed": false,
+     "stayH": 0.0,
+     "loa": 0,
+     "draught": 0
+    },
+    {
      "name": "CAI MEP 15",
      "mmsi": "574401547",
      "ata": "2026-12-10T04:12+07:00",
-     "atd": null,
-     "departed": false,
+     "atd": "2026-12-10T04:12+07:00",
+     "departed": true,
      "stayH": 0.0,
      "loa": 32.0,
      "draught": 0
@@ -140,16 +150,6 @@
      "departed": true,
      "stayH": 0.0,
      "loa": 6.0,
-     "draught": 0
-    },
-    {
-     "name": "CAI MEP 45.",
-     "mmsi": "574400548",
-     "ata": "2026-12-07T04:59+07:00",
-     "atd": "2026-12-07T04:59+07:00",
-     "departed": true,
-     "stayH": 0.0,
-     "loa": 0,
      "draught": 0
     }
    ]
@@ -281,30 +281,30 @@
   {
    "name": "SOWATCO 17",
    "mmsi": "574400208",
-   "inRange": false,
+   "inRange": true,
    "underway": false,
-   "sog": null,
-   "lat": 10.750501666666667,
-   "lon": 106.74407666666666,
+   "sog": 0.6,
+   "lat": 10.812938333333333,
+   "lon": 106.75024666666667,
    "loa": 58.0,
-   "draught": 0,
+   "draught": 0.0,
    "dest": "",
-   "area": "Saigon river (central) (registry)",
-   "lastSeen": "2026-12-07T22:33+07:00"
+   "area": "Trường Thọ channel — ICD row",
+   "lastSeen": "2026-12-10T16:42+07:00"
   },
   {
    "name": "SOWATCO 18",
    "mmsi": "574400316",
-   "inRange": true,
-   "underway": true,
-   "sog": 4.2,
-   "lat": 10.667481666666667,
-   "lon": 106.79020999999999,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.768746666666667,
+   "lon": 106.73610166666667,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2026-12-10T04:11+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-12-05T07:57+07:00"
   },
   {
    "name": "SOWATCO 20",
@@ -323,16 +323,16 @@
   {
    "name": "SOWATCO 24",
    "mmsi": "574400192",
-   "inRange": false,
+   "inRange": true,
    "underway": false,
-   "sog": null,
-   "lat": 10.653968333333333,
-   "lon": 106.808035,
+   "sog": 0.0,
+   "lat": 10.818909999999999,
+   "lon": 106.75495333333333,
    "loa": 76.0,
-   "draught": 0,
+   "draught": 0.0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel (registry)",
-   "lastSeen": "2026-12-06T20:35+07:00"
+   "area": "Trường Thọ channel — ICD row",
+   "lastSeen": "2026-12-10T15:38+07:00"
   },
   {
    "name": "SOWATCO 26",
@@ -340,26 +340,26 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.823638333333333,
-   "lon": 106.75545000000001,
+   "lat": 10.82361,
+   "lon": 106.75543666666667,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-10T03:51+07:00"
+   "lastSeen": "2026-12-10T17:00+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
    "mmsi": "574400188",
-   "inRange": true,
-   "underway": true,
-   "sog": 3.5,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
    "lat": 10.826429999999998,
    "lon": 106.87102666666667,
    "loa": 85.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "in range — other waters",
+   "area": "in range — other waters (registry)",
    "lastSeen": "2026-12-10T04:09+07:00"
   },
   {
@@ -379,15 +379,15 @@
   {
    "name": "SOWATCO HEADER",
    "mmsi": "574400238",
-   "inRange": true,
-   "underway": true,
-   "sog": 4.3,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
    "lat": 10.690365000000002,
    "lon": 106.76366333333334,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Nhà Bè / Hiệp Phước",
+   "area": "Nhà Bè / Hiệp Phước (registry)",
    "lastSeen": "2026-12-10T04:09+07:00"
   },
   {
@@ -410,13 +410,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.89221,
-   "lon": 106.84012833333333,
+   "lat": 10.892276666666667,
+   "lon": 106.84032666666667,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-10T04:08+07:00"
+   "lastSeen": "2026-12-10T17:25+07:00"
   },
   {
    "name": "SOWATCO PIONEER",
@@ -424,13 +424,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.893015,
-   "lon": 106.84007,
+   "lat": 10.646715,
+   "lon": 106.80968,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-10T04:05+07:00"
+   "area": "Soài Rạp / Lòng Tàu channel",
+   "lastSeen": "2026-12-10T17:33+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 1",
@@ -438,41 +438,41 @@
    "inRange": true,
    "underway": false,
    "sog": 0.2,
-   "lat": 10.494276666666668,
-   "lon": 106.99922,
+   "lat": 10.606006666666667,
+   "lon": 107.01585666666666,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Cái Mép – Thị Vải",
-   "lastSeen": "2026-12-10T02:07+07:00"
+   "lastSeen": "2026-12-10T16:32+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 2",
    "mmsi": "574403748",
-   "inRange": false,
+   "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.893073333333332,
-   "lon": 106.84024500000001,
+   "lat": 10.892133333333334,
+   "lon": 106.84021166666666,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-09T15:35+07:00"
+   "lastSeen": "2026-12-10T17:35+07:00"
   },
   {
    "name": "SOWATCO VENUS",
    "mmsi": "574402373",
    "inRange": true,
-   "underway": true,
-   "sog": 3.9,
-   "lat": 10.755616666666667,
-   "lon": 106.790785,
+   "underway": false,
+   "sog": 0.0,
+   "lat": 10.53997,
+   "lon": 107.02868166666667,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Cát Lái reach",
-   "lastSeen": "2026-12-10T04:12+07:00"
+   "area": "Cái Mép – Thị Vải",
+   "lastSeen": "2026-12-10T15:24+07:00"
   }
  ],
  "notes": [
