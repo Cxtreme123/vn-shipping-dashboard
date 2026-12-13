@@ -1,40 +1,40 @@
 {
- "calls": 763,
- "ataCoverage": 0.993,
- "atdCoverage": 0.733,
- "planLinked": 0.031,
- "predictedEtd": 0.284,
- "dupSchedEtaShare": 0.759,
- "modalTeu4Share": 0.149,
+ "calls": 694,
+ "ataCoverage": 0.99,
+ "atdCoverage": 0.689,
+ "planLinked": 0.026,
+ "predictedEtd": 0.336,
+ "dupSchedEtaShare": 0.735,
+ "modalTeu4Share": 0.146,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 6,
+   "n": 8,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.76285,
-    106.8005
+    10.76004,
+    106.79683
    ],
-   "driftKm": 0.27,
+   "driftKm": 0.24,
    "flag": false
   },
   {
    "port": "HCMC",
-   "terminal": "Ben Nghe",
-   "n": 9,
+   "terminal": "VICT",
+   "n": 5,
    "declared": [
-    10.7617,
-    106.7342
+    10.7692,
+    106.7364
    ],
    "observedMedian": [
-    10.76117,
-    106.73382
+    10.77023,
+    106.73584
    ],
-   "driftKm": 0.07,
+   "driftKm": 0.13,
    "flag": false
   },
   {
@@ -46,30 +46,15 @@
     107.0242
    ],
    "observedMedian": [
-    10.57274,
-    107.02291
+    10.57449,
+    107.02413
    ],
-   "driftKm": 0.27,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "Phuoc An",
-   "n": 5,
-   "declared": [
-    10.616,
-    107.0009
-   ],
-   "observedMedian": [
-    10.61486,
-    107.00231
-   ],
-   "driftKm": 0.2,
+   "driftKm": 0.42,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-12T22:03+07:00"
+ "generatedAt": "2026-12-13T13:38+07:00"
 }
