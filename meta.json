@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:25+07:00",
+ "generatedAt": "2026-12-15T18:42+07:00",
  "dataMode": "live",
  "schedSources": [
   "tancangpilot"
@@ -16,25 +16,25 @@
   "Pilot/port-authority plans publish ~24–36h ahead — empty berths beyond that horizon are unplanned, not necessarily idle",
   "Berth layouts for the Dinh Vu-area terminals (Nam Dinh Vu, Nam Hai Dinh Vu, VIMC Dinh Vu, VIP Greenport, Tan Vu, Hai An, Nam Hai), Tan Cang Hiep Phuoc, SP-ITC and Gemalink are indicative — depths from operator/VPA publications, but per-berth splits are not public",
   "Port-stay predictions learn from AIS-observed stay history (per vessel, then class-at-port, then class default) — basis shown per call",
-  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.56 (14d obs), HAIPHONG ×0.82 (14d obs), HCMC ×0.75 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
+  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.58 (14d obs), HAIPHONG ×0.84 (14d obs), HCMC ×0.75 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
  ],
  "teuCalib": {
   "HAIPHONG": {
-   "factor": 0.824,
+   "factor": 0.84,
    "days": 14,
    "anchor": 777860,
    "region": "Northern",
    "month": "2026-09"
   },
   "HCMC": {
-   "factor": 0.748,
+   "factor": 0.746,
    "days": 14,
    "anchor": 907692,
    "region": "Southeast (HCMC · Dong Nai)",
    "month": "2026-09"
   },
   "CAIMEP": {
-   "factor": 0.564,
+   "factor": 0.579,
    "days": 14,
    "anchor": 720876,
    "region": "Cai Mep – Thi Vai",
@@ -53,7 +53,7 @@
    "id": "tancangpilot",
    "label": "Tan Cang Pilot plan",
    "ok": true,
-   "rows": 25,
+   "rows": 21,
    "err": ""
   },
   {
@@ -88,7 +88,7 @@
    "id": "ais-haiphong",
    "label": "AIS snapshot · Hai Phong",
    "ok": true,
-   "rows": 297,
+   "rows": 315,
    "err": ""
   },
   {
@@ -102,28 +102,28 @@
    "id": "ais-hcmc",
    "label": "AIS snapshot · Ho Chi Minh (Cat Lai)",
    "ok": true,
-   "rows": 254,
+   "rows": 279,
    "err": ""
   },
   {
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 145,
+   "rows": 161,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 534,
+   "rows": 580,
    "err": ""
   },
   {
    "id": "ais-icdsotrans",
    "label": "AIS geofence · ICD Sotrans",
    "ok": true,
-   "rows": 2,
+   "rows": 1,
    "err": ""
   },
   {
@@ -143,16 +143,9 @@
   {
    "id": "gdelt",
    "label": "GDELT news feed",
-   "ok": true,
-   "rows": 27,
-   "err": ""
-  },
-  {
-   "id": "news-translate",
-   "label": "News VI→EN machine translation",
-   "ok": true,
-   "rows": 23,
-   "err": ""
+   "ok": false,
+   "rows": null,
+   "err": "HTTP Error 429: Too Many Requests"
   }
  ]
 }
