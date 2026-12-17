@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:03+07:00",
+ "generatedAt": "2026-12-17T20:22+07:00",
  "dataMode": "live",
  "schedSources": [
   "tancangpilot"
@@ -16,25 +16,25 @@
   "Pilot/port-authority plans publish ~24–36h ahead — empty berths beyond that horizon are unplanned, not necessarily idle",
   "Berth layouts for the Dinh Vu-area terminals (Nam Dinh Vu, Nam Hai Dinh Vu, VIMC Dinh Vu, VIP Greenport, Tan Vu, Hai An, Nam Hai), Tan Cang Hiep Phuoc, SP-ITC and Gemalink are indicative — depths from operator/VPA publications, but per-berth splits are not public",
   "Port-stay predictions learn from AIS-observed stay history (per vessel, then class-at-port, then class default) — basis shown per call",
-  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.56 (14d obs), HAIPHONG ×0.85 (14d obs), HCMC ×0.73 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
+  "TEU calibration: modelled TEU rescaled to the real VPA 2026-09 regional throughput anchors — CAIMEP ×0.55 (14d obs), HAIPHONG ×0.84 (14d obs), HCMC ×0.72 (14d obs). Per-call TEU remain estimates; the port-level trend is reconciled with association data"
  ],
  "teuCalib": {
   "HAIPHONG": {
-   "factor": 0.85,
+   "factor": 0.837,
    "days": 14,
    "anchor": 777860,
    "region": "Northern",
    "month": "2026-09"
   },
   "HCMC": {
-   "factor": 0.735,
+   "factor": 0.716,
    "days": 14,
    "anchor": 907692,
    "region": "Southeast (HCMC · Dong Nai)",
    "month": "2026-09"
   },
   "CAIMEP": {
-   "factor": 0.555,
+   "factor": 0.552,
    "days": 14,
    "anchor": 720876,
    "region": "Cai Mep – Thi Vai",
@@ -59,9 +59,9 @@
   {
    "id": "haiphong-mirror",
    "label": "Hai Phong plan (mirror)",
-   "ok": true,
-   "rows": 0,
-   "err": ""
+   "ok": false,
+   "rows": null,
+   "err": "<urlopen error timed out>"
   },
   {
    "id": "haiphong-cangvu",
@@ -82,13 +82,13 @@
    "label": "Cảng vụ TP.HCM plan",
    "ok": false,
    "rows": null,
-   "err": "hcm-cangvu: data row before header row"
+   "err": "<urlopen error timed out>"
   },
   {
    "id": "ais-haiphong",
    "label": "AIS snapshot · Hai Phong",
    "ok": true,
-   "rows": 329,
+   "rows": 322,
    "err": ""
   },
   {
@@ -102,28 +102,28 @@
    "id": "ais-hcmc",
    "label": "AIS snapshot · Ho Chi Minh (Cat Lai)",
    "ok": true,
-   "rows": 261,
+   "rows": 291,
    "err": ""
   },
   {
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 159,
+   "rows": 157,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 558,
+   "rows": 582,
    "err": ""
   },
   {
    "id": "ais-icdsotrans",
    "label": "AIS geofence · ICD Sotrans",
    "ok": true,
-   "rows": 3,
+   "rows": 2,
    "err": ""
   },
   {
@@ -143,9 +143,16 @@
   {
    "id": "gdelt",
    "label": "GDELT news feed",
+   "ok": true,
+   "rows": 50,
+   "err": ""
+  },
+  {
+   "id": "news-translate",
+   "label": "News VI→EN machine translation",
    "ok": false,
-   "rows": null,
-   "err": "HTTP Error 429: Too Many Requests"
+   "rows": 13,
+   "err": "53 endpoint call(s) failed — those headlines kept in Vietnamese"
   }
  ]
 }
