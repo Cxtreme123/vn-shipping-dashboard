@@ -1,40 +1,25 @@
 {
- "calls": 772,
- "ataCoverage": 0.997,
- "atdCoverage": 0.694,
- "planLinked": 0.032,
- "predictedEtd": 0.347,
- "dupSchedEtaShare": 0.702,
- "modalTeu4Share": 0.155,
+ "calls": 806,
+ "ataCoverage": 0.995,
+ "atdCoverage": 0.753,
+ "planLinked": 0.029,
+ "predictedEtd": 0.273,
+ "dupSchedEtaShare": 0.69,
+ "modalTeu4Share": 0.153,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 17,
+   "n": 19,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.75955,
-    106.79521
+    10.76003,
+    106.79775
    ],
-   "driftKm": 0.41,
-   "flag": false
-  },
-  {
-   "port": "HCMC",
-   "terminal": "SPCT",
-   "n": 6,
-   "declared": [
-    10.64,
-    106.7606
-   ],
-   "observedMedian": [
-    10.64247,
-    106.76818
-   ],
-   "driftKm": 0.87,
+   "driftKm": 0.17,
    "flag": false
   },
   {
@@ -47,9 +32,9 @@
    ],
    "observedMedian": [
     10.7668,
-    106.73398
+    106.73371
    ],
-   "driftKm": 0.38,
+   "driftKm": 0.4,
    "flag": false
   },
   {
@@ -61,38 +46,23 @@
     107.0014
    ],
    "observedMedian": [
-    10.49841,
-    107.00068
+    10.49514,
+    107.00074
    ],
-   "driftKm": 0.1,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "TCTT",
-   "n": 5,
-   "declared": [
-    10.5097,
-    107.0108
-   ],
-   "observedMedian": [
-    10.51081,
-    107.00992
-   ],
-   "driftKm": 0.16,
+   "driftKm": 0.3,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "TCIT",
-   "n": 6,
+   "n": 5,
    "declared": [
     10.5383,
     107.0289
    ],
    "observedMedian": [
     10.53782,
-    107.02852
+    107.02843
    ],
    "driftKm": 0.07,
    "flag": false
@@ -115,21 +85,36 @@
   {
    "port": "CAIMEP",
    "terminal": "SITV",
-   "n": 8,
+   "n": 9,
    "declared": [
     10.5985,
     107.0257
    ],
    "observedMedian": [
-    10.59796,
-    107.02363
+    10.59792,
+    107.02348
    ],
-   "driftKm": 0.23,
+   "driftKm": 0.25,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "Phuoc An",
+   "n": 6,
+   "declared": [
+    10.616,
+    107.0009
+   ],
+   "observedMedian": [
+    10.61718,
+    106.99992
+   ],
+   "driftKm": 0.17,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-19T06:55+07:00"
+ "generatedAt": "2026-12-19T12:28+07:00"
 }
