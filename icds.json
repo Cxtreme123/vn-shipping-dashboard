@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:51+07:00",
+ "generatedAt": "2026-12-21T03:18+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,8 +23,8 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "AN TAY 25",
-     "mmsi": "574404957",
+     "vessel": "CAI MEP 38",
+     "mmsi": "574401561",
      "loa": 0.0,
      "draught": 0.0
     },
@@ -33,10 +33,10 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": null,
-     "mmsi": null,
-     "loa": null,
-     "draught": null
+     "vessel": "AN TAY 18",
+     "mmsi": "574403119",
+     "loa": 0.0,
+     "draught": 0.0
     },
     {
      "id": "B3",
@@ -70,8 +70,28 @@
     }
    ],
    "overflow": [],
-   "alongside": 1,
+   "alongside": 2,
    "recent": [
+    {
+     "name": "AN TAY 18",
+     "mmsi": "574403119",
+     "ata": "2026-12-21T03:13+07:00",
+     "atd": null,
+     "departed": false,
+     "stayH": 0.0,
+     "loa": 0,
+     "draught": 0
+    },
+    {
+     "name": "CAI MEP 38",
+     "mmsi": "574401561",
+     "ata": "2026-12-21T01:18+07:00",
+     "atd": null,
+     "departed": false,
+     "stayH": 0.0,
+     "loa": 0,
+     "draught": 0
+    },
     {
      "name": "AN TAY 25",
      "mmsi": "574404957",
@@ -86,8 +106,8 @@
      "name": "PHUOC TAO 20",
      "mmsi": "574404532",
      "ata": "2026-12-20T15:21+07:00",
-     "atd": null,
-     "departed": false,
+     "atd": "2026-12-20T15:21+07:00",
+     "departed": true,
      "stayH": 0.0,
      "loa": 60.0,
      "draught": 0
@@ -127,26 +147,6 @@
      "mmsi": "574401537",
      "ata": "2026-12-19T17:32+07:00",
      "atd": "2026-12-19T17:32+07:00",
-     "departed": true,
-     "stayH": 0.0,
-     "loa": 0,
-     "draught": 0
-    },
-    {
-     "name": "AN TAY 26",
-     "mmsi": "574404696",
-     "ata": "2026-12-19T11:03+07:00",
-     "atd": "2026-12-19T11:03+07:00",
-     "departed": true,
-     "stayH": 0.0,
-     "loa": 0,
-     "draught": 0
-    },
-    {
-     "name": "CAIMEP22",
-     "mmsi": "574401496",
-     "ata": "2026-12-18T23:59+07:00",
-     "atd": "2026-12-18T23:59+07:00",
      "departed": true,
      "stayH": 0.0,
      "loa": 0,
@@ -281,30 +281,30 @@
   {
    "name": "SOWATCO 17",
    "mmsi": "574400208",
-   "inRange": false,
-   "underway": false,
-   "sog": null,
-   "lat": 10.821816666666667,
-   "lon": 106.75535666666666,
+   "inRange": true,
+   "underway": true,
+   "sog": 3.8,
+   "lat": 10.815908333333335,
+   "lon": 106.73531166666666,
    "loa": 58.0,
-   "draught": 0,
+   "draught": 0.0,
    "dest": "",
-   "area": "last: HCMC (departed)",
-   "lastSeen": "2026-12-20T14:26+07:00"
+   "area": "Saigon river (central)",
+   "lastSeen": "2026-12-21T03:12+07:00"
   },
   {
    "name": "SOWATCO 18",
    "mmsi": "574400316",
    "inRange": true,
-   "underway": false,
-   "sog": 0.0,
-   "lat": 10.821748333333334,
-   "lon": 106.75533833333334,
+   "underway": true,
+   "sog": 1.9,
+   "lat": 10.818973333333334,
+   "lon": 106.755175,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-20T21:42+07:00"
+   "lastSeen": "2026-12-21T03:12+07:00"
   },
   {
    "name": "SOWATCO 20",
@@ -323,29 +323,29 @@
   {
    "name": "SOWATCO 24",
    "mmsi": "574400192",
-   "inRange": true,
-   "underway": true,
-   "sog": 5.7,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
    "lat": 10.690406666666666,
    "lon": 106.76194333333333,
    "loa": 76.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Nhà Bè / Hiệp Phước",
+   "area": "Nhà Bè / Hiệp Phước (registry)",
    "lastSeen": "2026-12-20T21:46+07:00"
   },
   {
    "name": "SOWATCO 26",
    "mmsi": "574400189",
-   "inRange": true,
+   "inRange": false,
    "underway": false,
-   "sog": 0.0,
+   "sog": null,
    "lat": 10.689024999999999,
    "lon": 106.76679,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Nhà Bè / Hiệp Phước",
+   "area": "last: HCMC (AIS silent)",
    "lastSeen": "2026-12-20T21:45+07:00"
   },
   {
@@ -365,15 +365,15 @@
   {
    "name": "SOWATCO EXPLORER",
    "mmsi": "574400187",
-   "inRange": true,
+   "inRange": false,
    "underway": false,
-   "sog": 0.6,
+   "sog": null,
    "lat": 10.710049999999999,
    "lon": 106.75496166666667,
    "loa": 80.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Saigon river (central)",
+   "area": "last: HCMC (AIS silent)",
    "lastSeen": "2026-12-20T20:45+07:00"
   },
   {
@@ -410,13 +410,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.631208333333332,
-   "lon": 106.89340666666666,
+   "lat": 10.507801666666667,
+   "lon": 106.99715166666667,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2026-12-20T21:33+07:00"
+   "area": "Cái Mép – Thị Vải",
+   "lastSeen": "2026-12-21T03:10+07:00"
   },
   {
    "name": "SOWATCO PIONEER",
