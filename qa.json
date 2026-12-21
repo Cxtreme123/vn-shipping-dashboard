@@ -1,40 +1,40 @@
 {
- "calls": 735,
- "ataCoverage": 0.996,
- "atdCoverage": 0.766,
- "planLinked": 0.033,
- "predictedEtd": 0.259,
- "dupSchedEtaShare": 0.683,
- "modalTeu4Share": 0.208,
+ "calls": 740,
+ "ataCoverage": 0.976,
+ "atdCoverage": 0.765,
+ "planLinked": 0.031,
+ "predictedEtd": 0.247,
+ "dupSchedEtaShare": 0.677,
+ "modalTeu4Share": 0.211,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 26,
+   "n": 16,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.75994,
-    106.79861
+    10.76049,
+    106.79857
    ],
-   "driftKm": 0.16,
+   "driftKm": 0.1,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "VICT",
-   "n": 9,
+   "n": 8,
    "declared": [
     10.7692,
     106.7364
    ],
    "observedMedian": [
-    10.7684,
-    106.73401
+    10.76839,
+    106.73586
    ],
-   "driftKm": 0.28,
+   "driftKm": 0.11,
    "flag": false
   },
   {
@@ -46,8 +46,8 @@
     106.7342
    ],
    "observedMedian": [
-    10.76135,
-    106.73407
+    10.76133,
+    106.73405
    ],
    "driftKm": 0.04,
    "flag": false
@@ -55,14 +55,14 @@
   {
    "port": "CAIMEP",
    "terminal": "TCIT",
-   "n": 5,
+   "n": 9,
    "declared": [
     10.5383,
     107.0289
    ],
    "observedMedian": [
-    10.53733,
-    107.02844
+    10.53735,
+    107.02845
    ],
    "driftKm": 0.12,
    "flag": false
@@ -70,36 +70,21 @@
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 6,
+   "n": 5,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57422,
-    107.02391
+    10.57319,
+    107.02332
    ],
-   "driftKm": 0.39,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "SITV",
-   "n": 5,
-   "declared": [
-    10.5985,
-    107.0257
-   ],
-   "observedMedian": [
-    10.59794,
-    107.02357
-   ],
-   "driftKm": 0.24,
+   "driftKm": 0.29,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-21T22:41+07:00"
+ "generatedAt": "2026-12-22T06:14+07:00"
 }
