@@ -1,40 +1,40 @@
 {
- "calls": 793,
- "ataCoverage": 0.975,
- "atdCoverage": 0.772,
- "planLinked": 0.032,
- "predictedEtd": 0.235,
- "dupSchedEtaShare": 0.67,
- "modalTeu4Share": 0.192,
+ "calls": 763,
+ "ataCoverage": 0.978,
+ "atdCoverage": 0.752,
+ "planLinked": 0.033,
+ "predictedEtd": 0.263,
+ "dupSchedEtaShare": 0.675,
+ "modalTeu4Share": 0.201,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 18,
+   "n": 26,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.7592,
-    106.79663
+    10.75993,
+    106.79776
    ],
-   "driftKm": 0.32,
+   "driftKm": 0.18,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "VICT",
-   "n": 6,
+   "n": 9,
    "declared": [
     10.7692,
     106.7364
    ],
    "observedMedian": [
-    10.77141,
-    106.73594
+    10.77017,
+    106.73401
    ],
-   "driftKm": 0.25,
+   "driftKm": 0.28,
    "flag": false
   },
   {
@@ -54,21 +54,6 @@
   },
   {
    "port": "CAIMEP",
-   "terminal": "TCIT",
-   "n": 5,
-   "declared": [
-    10.5383,
-    107.0289
-   ],
-   "observedMedian": [
-    10.53633,
-    107.02818
-   ],
-   "driftKm": 0.23,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
    "terminal": "SP-PSA",
    "n": 5,
    "declared": [
@@ -76,45 +61,30 @@
     107.0242
    ],
    "observedMedian": [
-    10.57718,
-    107.02592
+    10.57741,
+    107.02606
    ],
-   "driftKm": 0.74,
-   "flag": false
-  },
-  {
-   "port": "CAIMEP",
-   "terminal": "SITV",
-   "n": 5,
-   "declared": [
-    10.5985,
-    107.0257
-   ],
-   "observedMedian": [
-    10.59788,
-    107.0236
-   ],
-   "driftKm": 0.24,
+   "driftKm": 0.77,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "Phuoc An",
-   "n": 5,
+   "n": 6,
    "declared": [
     10.616,
     107.0009
    ],
    "observedMedian": [
-    10.61721,
-    106.99951
+    10.61712,
+    107.00093
    ],
-   "driftKm": 0.2,
+   "driftKm": 0.12,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-21T06:48+07:00"
+ "generatedAt": "2026-12-21T12:56+07:00"
 }
