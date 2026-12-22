@@ -1,55 +1,55 @@
 {
- "calls": 740,
- "ataCoverage": 0.976,
- "atdCoverage": 0.765,
- "planLinked": 0.031,
- "predictedEtd": 0.247,
- "dupSchedEtaShare": 0.677,
- "modalTeu4Share": 0.211,
+ "calls": 679,
+ "ataCoverage": 0.978,
+ "atdCoverage": 0.761,
+ "planLinked": 0.034,
+ "predictedEtd": 0.249,
+ "dupSchedEtaShare": 0.667,
+ "modalTeu4Share": 0.218,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 16,
+   "n": 18,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.76049,
-    106.79857
+    10.76002,
+    106.80007
    ],
-   "driftKm": 0.1,
+   "driftKm": 0.23,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "VICT",
-   "n": 8,
+   "n": 6,
    "declared": [
     10.7692,
     106.7364
    ],
    "observedMedian": [
-    10.76839,
-    106.73586
+    10.77024,
+    106.73583
    ],
-   "driftKm": 0.11,
+   "driftKm": 0.13,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "Ben Nghe",
-   "n": 5,
+   "n": 7,
    "declared": [
     10.7617,
     106.7342
    ],
    "observedMedian": [
-    10.76133,
-    106.73405
+    10.76135,
+    106.73324
    ],
-   "driftKm": 0.04,
+   "driftKm": 0.11,
    "flag": false
   },
   {
@@ -61,30 +61,45 @@
     107.0289
    ],
    "observedMedian": [
-    10.53735,
+    10.53773,
     107.02845
    ],
-   "driftKm": 0.12,
+   "driftKm": 0.08,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 5,
+   "n": 6,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57319,
-    107.02332
+    10.57419,
+    107.02388
    ],
-   "driftKm": 0.29,
+   "driftKm": 0.39,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "Phuoc An",
+   "n": 6,
+   "declared": [
+    10.616,
+    107.0009
+   ],
+   "observedMedian": [
+    10.61593,
+    107.0031
+   ],
+   "driftKm": 0.24,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-22T06:14+07:00"
+ "generatedAt": "2026-12-22T13:58+07:00"
 }
