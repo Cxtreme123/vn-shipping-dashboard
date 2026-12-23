@@ -1,75 +1,105 @@
 {
- "calls": 641,
- "ataCoverage": 0.95,
- "atdCoverage": 0.685,
- "planLinked": 0.128,
- "predictedEtd": 0.264,
- "dupSchedEtaShare": 0.651,
- "modalTeu4Share": 0.222,
+ "calls": 603,
+ "ataCoverage": 0.99,
+ "atdCoverage": 0.706,
+ "planLinked": 0.041,
+ "predictedEtd": 0.302,
+ "dupSchedEtaShare": 0.648,
+ "modalTeu4Share": 0.242,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 21,
+   "n": 15,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.76089,
-    106.79866
+    10.76306,
+    106.80092
    ],
-   "driftKm": 0.06,
+   "driftKm": 0.32,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "VICT",
-   "n": 5,
+   "n": 6,
    "declared": [
     10.7692,
     106.7364
    ],
    "observedMedian": [
-    10.76643,
-    106.73375
+    10.76664,
+    106.73398
    ],
-   "driftKm": 0.42,
+   "driftKm": 0.39,
    "flag": false
   },
   {
-   "port": "HCMC",
-   "terminal": "Ben Nghe",
-   "n": 5,
+   "port": "CAIMEP",
+   "terminal": "Gemalink",
+   "n": 7,
    "declared": [
-    10.7617,
-    106.7342
+    10.4978,
+    107.0014
    ],
    "observedMedian": [
-    10.76116,
-    106.7339
+    10.49505,
+    107.00062
    ],
-   "driftKm": 0.07,
+   "driftKm": 0.32,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "TCIT",
+   "n": 8,
+   "declared": [
+    10.5383,
+    107.0289
+   ],
+   "observedMedian": [
+    10.5407,
+    107.02876
+   ],
+   "driftKm": 0.27,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 10,
+   "n": 7,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57233,
+    10.57239,
     107.02265
    ],
    "driftKm": 0.25,
+   "flag": false
+  },
+  {
+   "port": "CAIMEP",
+   "terminal": "Phuoc An",
+   "n": 6,
+   "declared": [
+    10.616,
+    107.0009
+   ],
+   "observedMedian": [
+    10.61812,
+    107.00044
+   ],
+   "driftKm": 0.24,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-23T18:38+07:00"
+ "generatedAt": "2026-12-24T02:08+07:00"
 }
