@@ -1,5 +1,746 @@
 [
  {
+  "mmsi": "574401586",
+  "name": "PHUOC LONG 26",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 76.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "567571000",
+  "name": "JARU BHUM",
+  "port": "HCMC",
+  "terminal": "Cat Lai",
+  "loa": 172.0,
+  "draught": 8.8,
+  "dest": "VNSGN",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "352456000",
+  "name": "MIYUNHE",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 183.0,
+  "draught": 9.6,
+  "dest": "VN SGN",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574014449",
+  "name": "LONG TAN 268",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 94.0,
+  "draught": 7.1,
+  "dest": "HO CHI MINH",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574896000",
+  "name": "THALEXIM OIL",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 98.0,
+  "draught": 5.7,
+  "dest": "VUNG TAU",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574001900",
+  "name": "LONG PHU 10",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 112.0,
+  "draught": 7.0,
+  "dest": "NHA BE",
+  "ata": "2026-12-25T21:04+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401538",
+  "name": "TAYNAM30",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574001980",
+  "name": "VSC PROMOTE",
+  "port": "HCMC",
+  "terminal": "VICT",
+  "loa": 184.0,
+  "draught": 9.8,
+  "dest": "HCM",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401557",
+  "name": "CAI",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574400902",
+  "name": "SP-ITC 02",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401535",
+  "name": "TAY NAM 26",
+  "port": "HCMC",
+  "terminal": "Cat Lai",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401856",
+  "name": "SP ITC 07",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 89.0,
+  "draught": 0,
+  "dest": "ZHOUSHAN",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574404957",
+  "name": "AN TAY 25",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401529",
+  "name": "TAY NAM 15",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 92.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574404957",
+  "name": "AN TAY 25",
+  "port": "ICDSOTRANS",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574014869",
+  "name": "GIA LINH 368",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 117.0,
+  "draught": 8.6,
+  "dest": "SAI GON",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574252000",
+  "name": "PETROLIMEX 16",
+  "port": "HCMC",
+  "terminal": "Tan Cang Hiep Phuoc",
+  "loa": 182.0,
+  "draught": 10.0,
+  "dest": "VN VUT",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "219028421",
+  "name": "TORM CAVATINA",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 183.0,
+  "draught": 11.0,
+  "dest": "VNONB",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "538005516",
+  "name": "YANGTZE LEGEND",
+  "port": "HCMC",
+  "terminal": "Ben Nghe",
+  "loa": 180.0,
+  "draught": 10.2,
+  "dest": "VN SGN",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574404254",
+  "name": "THANG LOI 888",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 80.0,
+  "draught": 7.0,
+  "dest": "HP QN",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574012722",
+  "name": "VINABUNKER 05",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 55.0,
+  "draught": 3.0,
+  "dest": "BOBANG",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "677057200",
+  "name": "MANTA 8",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 56.0,
+  "draught": 3.2,
+  "dest": "PENGERANG MALAYSIA",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "351181000",
+  "name": "EMINENCE",
+  "port": "HCMC",
+  "terminal": "SPCT",
+  "loa": 147.0,
+  "draught": 7.7,
+  "dest": "VUNG TAU P/S",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574911000",
+  "name": "NEW SUN GREEN 03",
+  "port": "CAIMEP",
+  "terminal": "Phuoc An",
+  "loa": 100.0,
+  "draught": 5.0,
+  "dest": "VUNG TAU",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574012609",
+  "name": "DAIPHUC68",
+  "port": "CAIMEP",
+  "terminal": "SITV",
+  "loa": 78.0,
+  "draught": 5.4,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574015092",
+  "name": "HOANGPHUC99",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 79.0,
+  "draught": 5.7,
+  "dest": "ANGIANG QUANGNINH",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "311002338",
+  "name": "SUNNY ROUTE",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 128.0,
+  "draught": 5.2,
+  "dest": "VN CMT",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574014459",
+  "name": "TRUNG THANG 56",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 106.0,
+  "draught": 7.5,
+  "dest": "",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574014916",
+  "name": "TRUONG NGUYEN SKY",
+  "port": "CAIMEP",
+  "terminal": "SP-PSA",
+  "loa": 290.0,
+  "draught": 4.5,
+  "dest": "CAM  PHA",
+  "ata": "2026-12-25T21:03+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401543",
+  "name": "TAY NAM 45",
+  "port": "HCMC",
+  "terminal": "Cat Lai",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574400767",
+  "name": "TRANSIMEX 66",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 75.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574403521",
+  "name": "TRANSIMEX25",
+  "port": "HCMC",
+  "terminal": "Ben Nghe",
+  "loa": 80.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574403756",
+  "name": "MK20......",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 80.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574400761",
+  "name": "TRANSIMEX 06",
+  "port": "HCMC",
+  "terminal": "Ben Nghe",
+  "loa": 75.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574015418",
+  "name": "VTT 99",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "PHUMY  THANH HOA",
+  "ata": "2026-12-25T21:02+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "477871900",
+  "name": "ASL PEONY",
+  "port": "HCMC",
+  "terminal": "SPCT",
+  "loa": 172.0,
+  "draught": 7.5,
+  "dest": "HO CHI MINH",
+  "ata": "2026-12-25T21:01+07:00",
+  "lastSeen": "2026-12-25T21:01+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401567",
+  "name": "TAY",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T21:00+07:00",
+  "lastSeen": "2026-12-25T21:00+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574402044",
+  "name": "PHUOC LONG 72",
+  "port": "CAIMEP",
+  "terminal": "Phuoc An",
+  "loa": 78.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:59+07:00",
+  "lastSeen": "2026-12-25T20:59+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "477441800",
+  "name": "CSCL BOHAI SEA",
+  "port": "CAIMEP",
+  "terminal": "TCTT",
+  "loa": 335.0,
+  "draught": 11.4,
+  "dest": "VN CMP",
+  "ata": "2026-12-25T20:58+07:00",
+  "lastSeen": "2026-12-25T20:58+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574404401",
+  "name": "PHUOCLONG100",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 79.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:57+07:00",
+  "lastSeen": "2026-12-25T20:57+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401086",
+  "name": "SVM 08",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 15.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:57+07:00",
+  "lastSeen": "2026-12-25T20:57+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574014924",
+  "name": "HAI PHAT 135",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 120.0,
+  "draught": 8.1,
+  "dest": "VUNG-TAU",
+  "ata": "2026-12-25T20:57+07:00",
+  "lastSeen": "2026-12-25T20:57+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "636026263",
+  "name": "ELIM TREASURE",
+  "port": "CAIMEP",
+  "terminal": "SP-PSA",
+  "loa": 199.0,
+  "draught": 13.5,
+  "dest": "VN PHU",
+  "ata": "2026-12-25T20:57+07:00",
+  "lastSeen": "2026-12-25T20:57+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574402116",
+  "name": "PHUOC LONG 78",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 80.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:56+07:00",
+  "lastSeen": "2026-12-25T20:56+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574402265",
+  "name": "PHUOC LONG 80",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 80.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:55+07:00",
+  "lastSeen": "2026-12-25T20:55+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "538009550",
+  "name": "LILA MONTREAL",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 145.0,
+  "draught": 9.3,
+  "dest": "VNDNA",
+  "ata": "2026-12-25T20:54+07:00",
+  "lastSeen": "2026-12-25T20:54+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574013798",
+  "name": "OPEC GAS",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 60.0,
+  "draught": 2.8,
+  "dest": "PVGAS VUNG TAU",
+  "ata": "2026-12-25T20:52+07:00",
+  "lastSeen": "2026-12-25T20:52+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574400772",
+  "name": "TRANSIMEX 172",
+  "port": "CAIMEP",
+  "terminal": "SSIT",
+  "loa": 76.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:51+07:00",
+  "lastSeen": "2026-12-25T20:51+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574405112",
+  "name": "PHUOC LONG 94",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 79.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:47+07:00",
+  "lastSeen": "2026-12-25T20:47+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401495",
+  "name": "CAI",
+  "port": "CAIMEP",
+  "terminal": "TCIT",
+  "loa": 68.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:41+07:00",
+  "lastSeen": "2026-12-25T20:41+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574404881",
+  "name": "LONG SON 06",
+  "port": "CAIMEP",
+  "terminal": "Gemalink",
+  "loa": 79.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:35+07:00",
+  "lastSeen": "2026-12-25T20:35+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574015101",
+  "name": "THANH DAT 628",
+  "port": "CAIMEP",
+  "terminal": "",
+  "loa": 79.0,
+  "draught": 5.8,
+  "dest": "HAI PHONG",
+  "ata": "2026-12-25T20:29+07:00",
+  "lastSeen": "2026-12-25T20:29+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574013511",
+  "name": "VNL 03",
+  "port": "CAIMEP",
+  "terminal": "CMIT",
+  "loa": 29.0,
+  "draught": 3.0,
+  "dest": "",
+  "ata": "2026-12-25T20:23+07:00",
+  "lastSeen": "2026-12-25T20:23+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401497",
+  "name": "CAI",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T20:11+07:00",
+  "lastSeen": "2026-12-25T20:11+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401542",
+  "name": "TAY",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T19:47+07:00",
+  "lastSeen": "2026-12-25T19:47+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401542",
+  "name": "TAY",
+  "port": "ICDSOTRANS",
+  "terminal": "",
+  "loa": 0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T19:47+07:00",
+  "lastSeen": "2026-12-25T19:47+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
+  "mmsi": "574401854",
+  "name": "SP ITC05",
+  "port": "HCMC",
+  "terminal": "",
+  "loa": 80.0,
+  "draught": 0,
+  "dest": "",
+  "ata": "2026-12-25T19:42+07:00",
+  "lastSeen": "2026-12-25T19:42+07:00",
+  "atd": null,
+  "departed": false
+ },
+ {
   "mmsi": "574014364",
   "name": "PACIFIC 18",
   "port": "HCMC",
@@ -9,8 +750,8 @@
   "dest": "TP.HO CHI MINH",
   "ata": "2026-12-25T13:14+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574005860",
@@ -22,8 +763,8 @@
   "dest": "SSIC DRY DOCK",
   "ata": "2026-12-25T13:14+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574159149",
@@ -35,8 +776,8 @@
   "dest": "VUNG TAU",
   "ata": "2026-12-25T13:14+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "477466300",
@@ -47,7 +788,7 @@
   "draught": 9.0,
   "dest": "VN SGN",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -60,7 +801,7 @@
   "draught": 2.8,
   "dest": "ANGIANG HOCHIMINH",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -73,7 +814,7 @@
   "draught": 8.0,
   "dest": "VN VUT",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -86,7 +827,7 @@
   "draught": 2.9,
   "dest": "VINH TAN",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -99,7 +840,7 @@
   "draught": 4.5,
   "dest": "TPHCM/VN",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -109,10 +850,10 @@
   "port": "HCMC",
   "terminal": "Cat Lai",
   "loa": 172.0,
-  "draught": 8.7,
+  "draught": 8.6,
   "dest": "VN CLI",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -138,7 +879,7 @@
   "draught": 4.2,
   "dest": "MANILA",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -151,7 +892,7 @@
   "draught": 3.5,
   "dest": "VNSGN",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -165,8 +906,8 @@
   "dest": "VN DNA",
   "ata": "2026-12-25T13:14+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574909000",
@@ -178,8 +919,8 @@
   "dest": "VUNGTAU",
   "ata": "2026-12-25T13:14+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "563292600",
@@ -190,7 +931,7 @@
   "draught": 11.3,
   "dest": "VNTCT",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -203,7 +944,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T13:14+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -217,8 +958,8 @@
   "dest": "",
   "ata": "2026-12-25T13:13+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:13+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401536",
@@ -230,8 +971,8 @@
   "dest": "",
   "ata": "2026-12-25T13:12+07:00",
   "lastSeen": "2026-12-25T13:12+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:12+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401344",
@@ -243,8 +984,8 @@
   "dest": "SG CM SG",
   "ata": "2026-12-25T13:11+07:00",
   "lastSeen": "2026-12-25T13:11+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:11+07:00",
+  "departed": true
  },
  {
   "mmsi": "574403877",
@@ -256,8 +997,8 @@
   "dest": "",
   "ata": "2026-12-25T13:11+07:00",
   "lastSeen": "2026-12-25T13:11+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:11+07:00",
+  "departed": true
  },
  {
   "mmsi": "574400356",
@@ -269,8 +1010,8 @@
   "dest": "",
   "ata": "2026-12-25T13:06+07:00",
   "lastSeen": "2026-12-25T13:06+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:06+07:00",
+  "departed": true
  },
  {
   "mmsi": "574402132",
@@ -282,8 +1023,8 @@
   "dest": "",
   "ata": "2026-12-25T12:48+07:00",
   "lastSeen": "2026-12-25T12:48+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T12:48+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401525",
@@ -295,8 +1036,8 @@
   "dest": "",
   "ata": "2026-12-25T10:52+07:00",
   "lastSeen": "2026-12-25T10:52+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T10:52+07:00",
+  "departed": true
  },
  {
   "mmsi": "574400548",
@@ -308,8 +1049,8 @@
   "dest": "",
   "ata": "2026-12-25T06:00+07:00",
   "lastSeen": "2026-12-25T12:00+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T12:00+07:00",
+  "departed": true
  },
  {
   "mmsi": "574116106",
@@ -333,7 +1074,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -346,7 +1087,7 @@
   "draught": 8.3,
   "dest": "VN DONGNAI",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -367,12 +1108,12 @@
   "mmsi": "574387000",
   "name": "BIENDONG STAR",
   "port": "HCMC",
-  "terminal": "Ben Nghe",
+  "terminal": "Tan Cang Hiep Phuoc",
   "loa": 121.0,
-  "draught": 8.1,
-  "dest": "HCM VN",
+  "draught": 8.2,
+  "dest": "HPG VN",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -385,7 +1126,7 @@
   "draught": 10.3,
   "dest": "HKHKG>VNCLI",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -398,7 +1139,7 @@
   "draught": 5.6,
   "dest": "DUNG QUAT",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -411,7 +1152,7 @@
   "draught": 10.3,
   "dest": "VNCLP",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:12+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -424,7 +1165,7 @@
   "draught": 6.8,
   "dest": "TANTHUAN",
   "ata": "2026-12-25T06:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -476,7 +1217,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T05:59+07:00",
-  "lastSeen": "2026-12-25T05:59+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -489,7 +1230,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T05:59+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -503,8 +1244,8 @@
   "dest": "",
   "ata": "2026-12-25T05:59+07:00",
   "lastSeen": "2026-12-25T12:02+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T12:02+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401548",
@@ -515,7 +1256,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T05:59+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -541,7 +1282,7 @@
   "draught": 6.7,
   "dest": "VN SGN",
   "ata": "2026-12-25T05:59+07:00",
-  "lastSeen": "2026-12-25T13:11+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -581,8 +1322,8 @@
   "dest": "HCM",
   "ata": "2026-12-25T05:58+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:13+07:00",
+  "departed": true
  },
  {
   "mmsi": "574403686",
@@ -620,8 +1361,8 @@
   "dest": "",
   "ata": "2026-12-25T05:56+07:00",
   "lastSeen": "2026-12-25T05:56+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T05:56+07:00",
+  "departed": true
  },
  {
   "mmsi": "574014882",
@@ -646,8 +1387,8 @@
   "dest": "",
   "ata": "2026-12-25T05:55+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:13+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401543",
@@ -710,7 +1451,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T05:39+07:00",
-  "lastSeen": "2026-12-25T12:55+07:00",
+  "lastSeen": "2026-12-25T20:51+07:00",
   "atd": null,
   "departed": false
  },
@@ -763,8 +1504,8 @@
   "dest": "NAM DINH",
   "ata": "2026-12-25T05:26+07:00",
   "lastSeen": "2026-12-25T05:26+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T05:26+07:00",
+  "departed": true
  },
  {
   "mmsi": "574400358",
@@ -815,8 +1556,8 @@
   "dest": "",
   "ata": "2026-12-25T05:19+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574404022",
@@ -842,19 +1583,6 @@
   "ata": "2026-12-25T05:08+07:00",
   "lastSeen": "2026-12-25T05:08+07:00",
   "atd": "2026-12-25T05:08+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401495",
-  "name": "CAI",
-  "port": "CAIMEP",
-  "terminal": "",
-  "loa": 68.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-25T05:06+07:00",
-  "lastSeen": "2026-12-25T05:06+07:00",
-  "atd": "2026-12-25T05:06+07:00",
   "departed": true
  },
  {
@@ -893,20 +1621,7 @@
   "dest": "",
   "ata": "2026-12-25T04:38+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "574404881",
-  "name": "LONG SON 06",
-  "port": "CAIMEP",
-  "terminal": "",
-  "loa": 79.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-25T04:30+07:00",
-  "lastSeen": "2026-12-25T04:30+07:00",
-  "atd": "2026-12-25T04:30+07:00",
+  "atd": "2026-12-25T13:13+07:00",
   "departed": true
  },
  {
@@ -958,19 +1673,19 @@
   "dest": "",
   "ata": "2026-12-25T04:02+07:00",
   "lastSeen": "2026-12-25T13:05+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:05+07:00",
+  "departed": true
  },
  {
   "mmsi": "574401561",
   "name": "CAI MEP 38",
   "port": "HCMC",
-  "terminal": "Cat Lai",
+  "terminal": "",
   "loa": 0,
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T03:58+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T20:41+07:00",
   "atd": null,
   "departed": false
  },
@@ -997,8 +1712,8 @@
   "dest": "",
   "ata": "2026-12-25T03:14+07:00",
   "lastSeen": "2026-12-25T10:25+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T10:25+07:00",
+  "departed": true
  },
  {
   "mmsi": "440442000",
@@ -1010,8 +1725,8 @@
   "dest": "VNSGN",
   "ata": "2026-12-25T00:27+07:00",
   "lastSeen": "2026-12-25T06:00+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T06:00+07:00",
+  "departed": true
  },
  {
   "mmsi": "574006250",
@@ -1036,8 +1751,8 @@
   "dest": "VN CLP>CN SKU",
   "ata": "2026-12-25T00:27+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:13+07:00",
+  "departed": true
  },
  {
   "mmsi": "636093367",
@@ -1045,10 +1760,10 @@
   "port": "CAIMEP",
   "terminal": "CMIT",
   "loa": 366.0,
-  "draught": 12.7,
-  "dest": "CNYTN>>VNVUT",
+  "draught": 14.0,
+  "dest": "VNVUT>>MYTPP",
   "ata": "2026-12-25T00:27+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1059,19 +1774,6 @@
   "terminal": "",
   "loa": 0,
   "draught": 0,
-  "dest": "",
-  "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T05:55+07:00",
-  "atd": "2026-12-25T05:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574013511",
-  "name": "VNL 03",
-  "port": "CAIMEP",
-  "terminal": "CMIT",
-  "loa": 29.0,
-  "draught": 3.0,
   "dest": "",
   "ata": "2026-12-25T00:26+07:00",
   "lastSeen": "2026-12-25T05:55+07:00",
@@ -1113,7 +1815,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1126,7 +1828,7 @@
   "draught": 8.4,
   "dest": "VN VUT",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1139,7 +1841,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1166,8 +1868,8 @@
   "dest": "VN CLP",
   "ata": "2026-12-25T00:26+07:00",
   "lastSeen": "2026-12-25T06:00+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T06:00+07:00",
+  "departed": true
  },
  {
   "mmsi": "538090743",
@@ -1179,8 +1881,8 @@
   "dest": "VNSGN",
   "ata": "2026-12-25T00:26+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574012376",
@@ -1191,7 +1893,7 @@
   "draught": 4.7,
   "dest": "",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1204,7 +1906,7 @@
   "draught": 4.8,
   "dest": "NGHI SON   ,QUANGNIH",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -1217,7 +1919,7 @@
   "draught": 2.5,
   "dest": "AN GIANG",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -1231,8 +1933,8 @@
   "dest": "VNDAD>VNSGN",
   "ata": "2026-12-25T00:26+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574014342",
@@ -1244,8 +1946,8 @@
   "dest": "VINH LONG",
   "ata": "2026-12-25T00:26+07:00",
   "lastSeen": "2026-12-25T13:13+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:13+07:00",
+  "departed": true
  },
  {
   "mmsi": "574012065",
@@ -1269,7 +1971,7 @@
   "draught": 12.4,
   "dest": "VN DNA>SG SIN",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1282,7 +1984,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T10:37+07:00",
+  "lastSeen": "2026-12-25T20:59+07:00",
   "atd": null,
   "departed": false
  },
@@ -1308,7 +2010,7 @@
   "draught": 12.5,
   "dest": "VN CMT",
   "ata": "2026-12-25T00:26+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -1347,7 +2049,7 @@
   "draught": 14.0,
   "dest": "HCM_VN",
   "ata": "2026-12-25T00:25+07:00",
-  "lastSeen": "2026-12-25T13:03+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -1361,8 +2063,8 @@
   "dest": "VNCMP",
   "ata": "2026-12-25T00:25+07:00",
   "lastSeen": "2026-12-25T13:10+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:10+07:00",
+  "departed": true
  },
  {
   "mmsi": "574400765",
@@ -1373,7 +2075,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-25T00:24+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T20:59+07:00",
   "atd": null,
   "departed": false
  },
@@ -1399,7 +2101,7 @@
   "draught": 14.8,
   "dest": "GO GIA",
   "ata": "2026-12-25T00:23+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -1439,8 +2141,8 @@
   "dest": "",
   "ata": "2026-12-25T00:21+07:00",
   "lastSeen": "2026-12-25T13:12+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:12+07:00",
+  "departed": true
  },
  {
   "mmsi": "574402045",
@@ -1466,19 +2168,6 @@
   "ata": "2026-12-25T00:20+07:00",
   "lastSeen": "2026-12-25T00:20+07:00",
   "atd": "2026-12-25T00:20+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574015101",
-  "name": "THANH DAT 628",
-  "port": "CAIMEP",
-  "terminal": "",
-  "loa": 79.0,
-  "draught": 5.8,
-  "dest": "HAI PHONG",
-  "ata": "2026-12-25T00:20+07:00",
-  "lastSeen": "2026-12-25T05:57+07:00",
-  "atd": "2026-12-25T05:57+07:00",
   "departed": true
  },
  {
@@ -1544,19 +2233,6 @@
   "ata": "2026-12-25T00:16+07:00",
   "lastSeen": "2026-12-25T06:00+07:00",
   "atd": "2026-12-25T06:00+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574402116",
-  "name": "PHUOC LONG 78",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-25T00:15+07:00",
-  "lastSeen": "2026-12-25T05:54+07:00",
-  "atd": "2026-12-25T05:54+07:00",
   "departed": true
  },
  {
@@ -1659,7 +2335,7 @@
   "draught": 6.8,
   "dest": "GODAU VN",
   "ata": "2026-12-24T23:43+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T20:37+07:00",
   "atd": null,
   "departed": false
  },
@@ -1711,7 +2387,7 @@
   "draught": 4.7,
   "dest": "",
   "ata": "2026-12-24T22:54+07:00",
-  "lastSeen": "2026-12-25T13:09+07:00",
+  "lastSeen": "2026-12-25T20:53+07:00",
   "atd": null,
   "departed": false
  },
@@ -1789,7 +2465,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:11+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1802,7 +2478,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1815,7 +2491,7 @@
   "draught": 2.8,
   "dest": "SAI GON",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -1854,7 +2530,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T20:36+07:00",
   "atd": null,
   "departed": false
  },
@@ -1890,10 +2566,10 @@
   "port": "CAIMEP",
   "terminal": "Phuoc An",
   "loa": 212.0,
-  "draught": 11.2,
+  "draught": 0,
   "dest": "DONG NAI",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:11+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1906,7 +2582,7 @@
   "draught": 7.4,
   "dest": "VUNGTAU",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1919,7 +2595,7 @@
   "draught": 0,
   "dest": "GO DAU-QUANG NINH",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -1958,7 +2634,7 @@
   "draught": 4.4,
   "dest": "LONG AN",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -1984,7 +2660,7 @@
   "draught": 6.4,
   "dest": "VN SGN",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -2023,7 +2699,7 @@
   "draught": 13.5,
   "dest": "VN_PHU",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2036,7 +2712,7 @@
   "draught": 7.3,
   "dest": "VN PHU",
   "ata": "2026-12-24T16:01+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2101,7 +2777,7 @@
   "draught": 9.8,
   "dest": "VNDNA - CNXIM",
   "ata": "2026-12-24T16:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2114,7 +2790,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T16:00+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -2153,7 +2829,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T15:59+07:00",
-  "lastSeen": "2026-12-25T13:12+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2166,7 +2842,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T15:59+07:00",
-  "lastSeen": "2026-12-25T00:18+07:00",
+  "lastSeen": "2026-12-25T20:55+07:00",
   "atd": null,
   "departed": false
  },
@@ -2192,7 +2868,7 @@
   "draught": 12.0,
   "dest": "VNCMP",
   "ata": "2026-12-24T15:59+07:00",
-  "lastSeen": "2026-12-25T13:02+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2219,8 +2895,8 @@
   "dest": "",
   "ata": "2026-12-24T15:58+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "574660000",
@@ -2231,7 +2907,7 @@
   "draught": 3.5,
   "dest": "VUNG TAU",
   "ata": "2026-12-24T15:58+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T21:01+07:00",
   "atd": null,
   "departed": false
  },
@@ -2259,19 +2935,6 @@
   "ata": "2026-12-24T15:58+07:00",
   "lastSeen": "2026-12-24T15:58+07:00",
   "atd": "2026-12-24T15:58+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574403756",
-  "name": "MK20......",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T15:57+07:00",
-  "lastSeen": "2026-12-24T15:57+07:00",
-  "atd": "2026-12-24T15:57+07:00",
   "departed": true
  },
  {
@@ -2392,19 +3055,6 @@
   "departed": true
  },
  {
-  "mmsi": "574401854",
-  "name": "SP ITC05",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T14:48+07:00",
-  "lastSeen": "2026-12-24T14:48+07:00",
-  "atd": "2026-12-24T14:48+07:00",
-  "departed": true
- },
- {
   "mmsi": "574401496",
   "name": "CAIMEP22",
   "port": "HCMC",
@@ -2428,19 +3078,6 @@
   "ata": "2026-12-24T14:44+07:00",
   "lastSeen": "2026-12-24T14:44+07:00",
   "atd": "2026-12-24T14:44+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574013798",
-  "name": "OPEC GAS",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 60.0,
-  "draught": 2.8,
-  "dest": "PVGAS VUNG TAU",
-  "ata": "2026-12-24T14:15+07:00",
-  "lastSeen": "2026-12-24T14:15+07:00",
-  "atd": "2026-12-24T14:15+07:00",
   "departed": true
  },
  {
@@ -2543,7 +3180,7 @@
   "draught": 2.0,
   "dest": "",
   "ata": "2026-12-24T07:31+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2570,8 +3207,8 @@
   "dest": "",
   "ata": "2026-12-24T07:31+07:00",
   "lastSeen": "2026-12-25T13:11+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:11+07:00",
+  "departed": true
  },
  {
   "mmsi": "574400761",
@@ -2608,7 +3245,7 @@
   "draught": 7.9,
   "dest": "VN SGN",
   "ata": "2026-12-24T07:31+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -2647,7 +3284,7 @@
   "draught": 3.1,
   "dest": "",
   "ata": "2026-12-24T07:31+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -2699,19 +3336,6 @@
   "draught": 10.1,
   "dest": "VN SGN",
   "ata": "2026-12-24T07:26+07:00",
-  "lastSeen": "2026-12-24T16:01+07:00",
-  "atd": "2026-12-24T16:01+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401535",
-  "name": "TAY NAM 26",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T07:25+07:00",
   "lastSeen": "2026-12-24T16:01+07:00",
   "atd": "2026-12-24T16:01+07:00",
   "departed": true
@@ -2985,7 +3609,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-24T02:04+07:00",
-  "lastSeen": "2026-12-25T13:12+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -2998,7 +3622,7 @@
   "draught": 4.6,
   "dest": "HOCHIMINH",
   "ata": "2026-12-24T02:04+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -3081,19 +3705,6 @@
   "departed": true
  },
  {
-  "mmsi": "574402265",
-  "name": "PHUOC LONG 80",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T02:03+07:00",
-  "lastSeen": "2026-12-24T02:03+07:00",
-  "atd": "2026-12-24T02:03+07:00",
-  "departed": true
- },
- {
   "mmsi": "574403578",
   "name": "TN0709",
   "port": "HCMC",
@@ -3141,7 +3752,7 @@
   "draught": 7.2,
   "dest": "TP HCM",
   "ata": "2026-12-24T02:03+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -3219,7 +3830,7 @@
   "draught": 6.7,
   "dest": "VT-P\\S",
   "ata": "2026-12-24T02:01+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -3286,32 +3897,6 @@
   "ata": "2026-12-24T01:58+07:00",
   "lastSeen": "2026-12-24T01:58+07:00",
   "atd": "2026-12-24T01:58+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574405112",
-  "name": "PHUOC LONG 94",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 79.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T01:57+07:00",
-  "lastSeen": "2026-12-24T01:57+07:00",
-  "atd": "2026-12-24T01:57+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401586",
-  "name": "PHUOC LONG 26",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 76.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-24T01:57+07:00",
-  "lastSeen": "2026-12-24T01:57+07:00",
-  "atd": "2026-12-24T01:57+07:00",
   "departed": true
  },
  {
@@ -3523,32 +4108,6 @@
   "departed": true
  },
  {
-  "mmsi": "574401567",
-  "name": "TAY",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-23T18:34+07:00",
-  "lastSeen": "2026-12-23T18:34+07:00",
-  "atd": "2026-12-23T18:34+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401856",
-  "name": "SP ITC 07",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 89.0,
-  "draught": 0,
-  "dest": "ZHOUSHAN",
-  "ata": "2026-12-23T18:34+07:00",
-  "lastSeen": "2026-12-23T18:34+07:00",
-  "atd": "2026-12-23T18:34+07:00",
-  "departed": true
- },
- {
   "mmsi": "574401422",
   "name": "PHUOC LONG 66",
   "port": "HCMC",
@@ -3578,12 +4137,12 @@
   "mmsi": "574013566",
   "name": "PHU LOC 01",
   "port": "HCMC",
-  "terminal": "",
+  "terminal": "Tan Cang Hiep Phuoc",
   "loa": 62.0,
   "draught": 0,
   "dest": "",
   "ata": "2026-12-23T18:34+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T20:58+07:00",
   "atd": null,
   "departed": false
  },
@@ -3620,9 +4179,9 @@
   "terminal": "",
   "loa": 105.0,
   "draught": 6.2,
-  "dest": "H0 CHI MINH",
+  "dest": "HO CHI MINH",
   "ata": "2026-12-23T18:34+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -3701,8 +4260,8 @@
   "dest": "NHA BE-VIET NAM",
   "ata": "2026-12-23T18:34+07:00",
   "lastSeen": "2026-12-25T06:00+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T06:00+07:00",
+  "departed": true
  },
  {
   "mmsi": "255806095",
@@ -3778,7 +4337,7 @@
   "draught": 6.2,
   "dest": "VN PHU",
   "ata": "2026-12-23T18:34+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -3792,8 +4351,8 @@
   "dest": "VN DNA",
   "ata": "2026-12-23T18:34+07:00",
   "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T13:14+07:00",
+  "departed": true
  },
  {
   "mmsi": "372653000",
@@ -3848,19 +4407,6 @@
   "departed": true
  },
  {
-  "mmsi": "574401538",
-  "name": "TAYNAM30",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-23T18:32+07:00",
-  "lastSeen": "2026-12-24T02:01+07:00",
-  "atd": "2026-12-24T02:01+07:00",
-  "departed": true
- },
- {
   "mmsi": "574404265",
   "name": "AN TAY 27",
   "port": "HCMC",
@@ -3895,7 +4441,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-23T18:32+07:00",
-  "lastSeen": "2026-12-25T13:07+07:00",
+  "lastSeen": "2026-12-25T20:58+07:00",
   "atd": null,
   "departed": false
  },
@@ -3921,7 +4467,7 @@
   "draught": 13.4,
   "dest": "VN PHU",
   "ata": "2026-12-23T18:32+07:00",
-  "lastSeen": "2026-12-25T13:13+07:00",
+  "lastSeen": "2026-12-25T20:59+07:00",
   "atd": null,
   "departed": false
  },
@@ -3974,8 +4520,8 @@
   "dest": "",
   "ata": "2026-12-23T18:30+07:00",
   "lastSeen": "2026-12-25T03:18+07:00",
-  "atd": null,
-  "departed": false
+  "atd": "2026-12-25T03:18+07:00",
+  "departed": true
  },
  {
   "mmsi": "352004390",
@@ -3986,7 +4532,7 @@
   "draught": 5.1,
   "dest": "VN SGN",
   "ata": "2026-12-23T18:30+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -4012,7 +4558,7 @@
   "draught": 11.3,
   "dest": "VNPHU",
   "ata": "2026-12-23T18:28+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T20:50+07:00",
   "atd": null,
   "departed": false
  },
@@ -4116,7 +4662,7 @@
   "draught": 2.7,
   "dest": "",
   "ata": "2026-12-23T09:34+07:00",
-  "lastSeen": "2026-12-25T12:52+07:00",
+  "lastSeen": "2026-12-25T20:34+07:00",
   "atd": null,
   "departed": false
  },
@@ -4168,7 +4714,7 @@
   "draught": 7.1,
   "dest": "VN PHU",
   "ata": "2026-12-23T09:34+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -4235,19 +4781,6 @@
   "ata": "2026-12-23T09:30+07:00",
   "lastSeen": "2026-12-23T09:30+07:00",
   "atd": "2026-12-23T09:30+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401542",
-  "name": "TAY",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-23T09:29+07:00",
-  "lastSeen": "2026-12-23T09:29+07:00",
-  "atd": "2026-12-23T09:29+07:00",
   "departed": true
  },
  {
@@ -4326,19 +4859,6 @@
   "ata": "2026-12-23T06:45+07:00",
   "lastSeen": "2026-12-24T07:31+07:00",
   "atd": "2026-12-24T07:31+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574400902",
-  "name": "SP-ITC 02",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-23T04:37+07:00",
-  "lastSeen": "2026-12-23T04:37+07:00",
-  "atd": "2026-12-23T04:37+07:00",
   "departed": true
  },
  {
@@ -4428,7 +4948,7 @@
   "draught": 6.1,
   "dest": "VN SGN (NHA BE)",
   "ata": "2026-12-23T04:37+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -4441,7 +4961,7 @@
   "draught": 5.9,
   "dest": "VN SGN",
   "ata": "2026-12-23T04:37+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -4454,7 +4974,7 @@
   "draught": 12.6,
   "dest": "GO GIA",
   "ata": "2026-12-23T04:37+07:00",
-  "lastSeen": "2026-12-25T12:55+07:00",
+  "lastSeen": "2026-12-25T20:58+07:00",
   "atd": null,
   "departed": false
  },
@@ -4779,7 +5299,7 @@
   "draught": 5.4,
   "dest": "SAIGON",
   "ata": "2026-12-22T23:04+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -4966,19 +5486,6 @@
   "departed": true
  },
  {
-  "mmsi": "574404957",
-  "name": "AN TAY 25",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-22T23:02+07:00",
-  "lastSeen": "2026-12-23T09:34+07:00",
-  "atd": "2026-12-23T09:34+07:00",
-  "departed": true
- },
- {
   "mmsi": "574014548",
   "name": "LONG PHU 16",
   "port": "HCMC",
@@ -5065,7 +5572,7 @@
   "draught": 14.2,
   "dest": "GO GIA HOCHIMINH",
   "ata": "2026-12-22T23:00+07:00",
-  "lastSeen": "2026-12-25T13:10+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -5187,19 +5694,6 @@
   "departed": true
  },
  {
-  "mmsi": "574401557",
-  "name": "CAI",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-22T20:18+07:00",
-  "lastSeen": "2026-12-22T20:18+07:00",
-  "atd": "2026-12-22T20:18+07:00",
-  "departed": true
- },
- {
   "mmsi": "574012142",
   "name": "AN THANG 39",
   "port": "CAIMEP",
@@ -5208,7 +5702,7 @@
   "draught": 5.1,
   "dest": "DA NAMG",
   "ata": "2026-12-22T13:54+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:01+07:00",
   "atd": null,
   "departed": false
  },
@@ -5234,7 +5728,7 @@
   "draught": 3.6,
   "dest": "HCM VIETNAM",
   "ata": "2026-12-22T13:54+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -5260,7 +5754,7 @@
   "draught": 7.9,
   "dest": "H0CHIMINH",
   "ata": "2026-12-22T13:54+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -5273,7 +5767,7 @@
   "draught": 0,
   "dest": "",
   "ata": "2026-12-22T13:53+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:04+07:00",
   "atd": null,
   "departed": false
  },
@@ -5377,7 +5871,7 @@
   "draught": 9.8,
   "dest": "VN PHU",
   "ata": "2026-12-22T13:53+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -5416,7 +5910,7 @@
   "draught": 4.8,
   "dest": "VEDAN.DN",
   "ata": "2026-12-22T13:50+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:02+07:00",
   "atd": null,
   "departed": false
  },
@@ -5533,7 +6027,7 @@
   "draught": 6.5,
   "dest": "VN SGN",
   "ata": "2026-12-22T06:09+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -5650,7 +6144,7 @@
   "draught": 4.3,
   "dest": "HCM-VN",
   "ata": "2026-12-22T06:09+07:00",
-  "lastSeen": "2026-12-25T11:25+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -5845,7 +6339,7 @@
   "draught": 3.4,
   "dest": "SAI GON",
   "ata": "2026-12-21T22:35+07:00",
-  "lastSeen": "2026-12-25T13:09+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
  },
@@ -6001,502 +6495,8 @@
   "draught": 6.4,
   "dest": "VN PHU",
   "ata": "2026-12-21T22:35+07:00",
-  "lastSeen": "2026-12-25T13:10+07:00",
+  "lastSeen": "2026-12-25T21:03+07:00",
   "atd": null,
   "departed": false
- },
- {
-  "mmsi": "574400767",
-  "name": "TRANSIMEX 66",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 75.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-24T02:04+07:00",
-  "atd": "2026-12-24T02:04+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574015112",
-  "name": "HOANG HA OCEAN",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 110.0,
-  "draught": 5.7,
-  "dest": "VUNG TAU",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-21T22:34+07:00",
-  "atd": "2026-12-21T22:34+07:00",
-  "departed": true
- },
- {
-  "mmsi": "374782000",
-  "name": "KMTC NAGOYA",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 172.0,
-  "draught": 8.8,
-  "dest": "VN SGN",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-21T22:34+07:00",
-  "atd": "2026-12-21T22:34+07:00",
-  "departed": true
- },
- {
-  "mmsi": "352148000",
-  "name": "EVER CHAMPION",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 121.0,
-  "draught": 9.1,
-  "dest": "IN BOM",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-24T02:03+07:00",
-  "atd": "2026-12-24T02:03+07:00",
-  "departed": true
- },
- {
-  "mmsi": "636020992",
-  "name": "ARCHER",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 227.0,
-  "draught": 10.5,
-  "dest": "SGSINPS>VNSGNCL",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-22T06:09+07:00",
-  "atd": "2026-12-22T06:09+07:00",
-  "departed": true
- },
- {
-  "mmsi": "351376000",
-  "name": "GREAT PRINCESS",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 146.0,
-  "draught": 7.9,
-  "dest": "VUNGTAU/VN",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-22T13:53+07:00",
-  "atd": "2026-12-22T13:53+07:00",
-  "departed": true
- },
- {
-  "mmsi": "636017562",
-  "name": "DONGHONG 8",
-  "port": "HCMC",
-  "terminal": "Ben Nghe",
-  "loa": 149.0,
-  "draught": 7.3,
-  "dest": "VN SGN",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-22T23:04+07:00",
-  "atd": "2026-12-22T23:04+07:00",
-  "departed": true
- },
- {
-  "mmsi": "440851000",
-  "name": "SAWASDEE MIMOSA",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 172.0,
-  "draught": 10.1,
-  "dest": "VN SGN",
-  "ata": "2026-12-21T22:34+07:00",
-  "lastSeen": "2026-12-22T06:09+07:00",
-  "atd": "2026-12-22T06:09+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574402223",
-  "name": "AN TAY 17",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T22:33+07:00",
-  "lastSeen": "2026-12-22T13:49+07:00",
-  "atd": "2026-12-22T13:49+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574001250",
-  "name": "NEW VISION",
-  "port": "HCMC",
-  "terminal": "VICT",
-  "loa": 184.0,
-  "draught": 9.7,
-  "dest": "HCM VN",
-  "ata": "2026-12-21T22:33+07:00",
-  "lastSeen": "2026-12-22T13:53+07:00",
-  "atd": "2026-12-22T13:53+07:00",
-  "departed": true
- },
- {
-  "mmsi": "636020205",
-  "name": "EVER SHINING",
-  "port": "CAIMEP",
-  "terminal": "SSIT",
-  "loa": 229.0,
-  "draught": 8.8,
-  "dest": "VNPHU",
-  "ata": "2026-12-21T22:32+07:00",
-  "lastSeen": "2026-12-25T05:57+07:00",
-  "atd": "2026-12-25T05:57+07:00",
-  "departed": true
- },
- {
-  "mmsi": "249808000",
-  "name": "THESEUS",
-  "port": "CAIMEP",
-  "terminal": "Gemalink",
-  "loa": 369.0,
-  "draught": 12.2,
-  "dest": "VNGTL",
-  "ata": "2026-12-21T22:32+07:00",
-  "lastSeen": "2026-12-22T06:09+07:00",
-  "atd": "2026-12-22T06:09+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574014847",
-  "name": "TRUONG THANH 16",
-  "port": "CAIMEP",
-  "terminal": "SP-PSA",
-  "loa": 128.0,
-  "draught": 8.0,
-  "dest": "HO CHI MINH",
-  "ata": "2026-12-21T22:32+07:00",
-  "lastSeen": "2026-12-23T08:55+07:00",
-  "atd": "2026-12-23T08:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "538012404",
-  "name": "SILK JAKARTA",
-  "port": "CAIMEP",
-  "terminal": "CMIT",
-  "loa": 260.0,
-  "draught": 12.5,
-  "dest": "VNVUN",
-  "ata": "2026-12-21T22:31+07:00",
-  "lastSeen": "2026-12-22T05:55+07:00",
-  "atd": "2026-12-22T05:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401517",
-  "name": "TB5555",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 70.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T22:30+07:00",
-  "lastSeen": "2026-12-22T21:31+07:00",
-  "atd": "2026-12-22T21:31+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401644",
-  "name": "PHUOC LONG 68",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T22:28+07:00",
-  "lastSeen": "2026-12-21T22:28+07:00",
-  "atd": "2026-12-21T22:28+07:00",
-  "departed": true
- },
- {
-  "mmsi": "563257700",
-  "name": "INTERASIA TRIUMPH",
-  "port": "CAIMEP",
-  "terminal": "TCIT",
-  "loa": 204.0,
-  "draught": 10.9,
-  "dest": "THLCH",
-  "ata": "2026-12-21T22:27+07:00",
-  "lastSeen": "2026-12-22T05:58+07:00",
-  "atd": "2026-12-22T05:58+07:00",
-  "departed": true
- },
- {
-  "mmsi": "538009740",
-  "name": "ORION GLOBE",
-  "port": "CAIMEP",
-  "terminal": "SP-PSA",
-  "loa": 229.0,
-  "draught": 13.5,
-  "dest": "VNPHU",
-  "ata": "2026-12-21T22:21+07:00",
-  "lastSeen": "2026-12-25T13:11+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "574403539",
-  "name": "SEAL02",
-  "port": "CAIMEP",
-  "terminal": "",
-  "loa": 79.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T21:58+07:00",
-  "lastSeen": "2026-12-21T21:58+07:00",
-  "atd": "2026-12-21T21:58+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574401497",
-  "name": "CAI",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-22T20:21+07:00",
-  "atd": "2026-12-22T20:21+07:00",
-  "departed": true
- },
- {
-  "mmsi": "636018768",
-  "name": "HANSA HOMBURG",
-  "port": "CAIMEP",
-  "terminal": "TCTT",
-  "loa": 175.0,
-  "draught": 10.7,
-  "dest": "SGSIN",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T22:33+07:00",
-  "atd": "2026-12-21T22:33+07:00",
-  "departed": true
- },
- {
-  "mmsi": "352005136",
-  "name": "HAI TIANLONG",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 90.0,
-  "draught": 4.9,
-  "dest": "VNSGN",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T12:55+07:00",
-  "atd": "2026-12-21T12:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "311935000",
-  "name": "RENOWN",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 140.0,
-  "draught": 7.4,
-  "dest": "VN SGN",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T12:55+07:00",
-  "atd": "2026-12-21T12:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "477154500",
-  "name": "JOSCO REAL",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 172.0,
-  "draught": 9.4,
-  "dest": "VN HCM",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T12:55+07:00",
-  "atd": "2026-12-21T12:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574412000",
-  "name": "HOANG HAI STAR",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 87.0,
-  "draught": 3.2,
-  "dest": "HOCHIMINH",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "477387600",
-  "name": "IAL001",
-  "port": "HCMC",
-  "terminal": "Cat Lai",
-  "loa": 146.0,
-  "draught": 8.3,
-  "dest": "VNCLP",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T12:55+07:00",
-  "atd": "2026-12-21T12:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "314908000",
-  "name": "MALED",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 148.0,
-  "draught": 8.8,
-  "dest": "DONG NAI",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "538090733",
-  "name": "HANSA BREITENBURG",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 175.0,
-  "draught": 9.1,
-  "dest": "CNXCT",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-21T12:55+07:00",
-  "atd": "2026-12-21T12:55+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574408000",
-  "name": "QUANG MINH 18",
-  "port": "HCMC",
-  "terminal": "VICT",
-  "loa": 91.0,
-  "draught": 3.4,
-  "dest": "HCM/VN",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-25T13:14+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "574014564",
-  "name": "LONG TAN 368",
-  "port": "CAIMEP",
-  "terminal": "SP-PSA",
-  "loa": 95.0,
-  "draught": 7.0,
-  "dest": "TPHCM",
-  "ata": "2026-12-21T12:55+07:00",
-  "lastSeen": "2026-12-22T23:04+07:00",
-  "atd": "2026-12-22T23:04+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574400248",
-  "name": "PHUOC LONG 10",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:54+07:00",
-  "lastSeen": "2026-12-21T12:54+07:00",
-  "atd": "2026-12-21T12:54+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574405114",
-  "name": "TIEN THANH 156",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 5.0,
-  "dest": "M",
-  "ata": "2026-12-21T12:54+07:00",
-  "lastSeen": "2026-12-22T06:09+07:00",
-  "atd": "2026-12-22T06:09+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574002750",
-  "name": "TRUNG THAO 1818BLC",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 76.0,
-  "draught": 5.4,
-  "dest": "SAIGON VN",
-  "ata": "2026-12-21T12:54+07:00",
-  "lastSeen": "2026-12-24T02:03+07:00",
-  "atd": "2026-12-24T02:03+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574402125",
-  "name": "VL15131",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 75.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:54+07:00",
-  "lastSeen": "2026-12-21T12:54+07:00",
-  "atd": "2026-12-21T12:54+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574404265",
-  "name": "AN TAY 27",
-  "port": "ICDSOTRANS",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:54+07:00",
-  "lastSeen": "2026-12-21T12:54+07:00",
-  "atd": "2026-12-21T12:54+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574403556",
-  "name": "DUC PHONG 02",
-  "port": "HCMC",
-  "terminal": "VICT",
-  "loa": 0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:53+07:00",
-  "lastSeen": "2026-12-25T12:50+07:00",
-  "atd": null,
-  "departed": false
- },
- {
-  "mmsi": "574400431",
-  "name": "NEWPORT CYRESS 16",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 80.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:53+07:00",
-  "lastSeen": "2026-12-22T13:54+07:00",
-  "atd": "2026-12-22T13:54+07:00",
-  "departed": true
- },
- {
-  "mmsi": "574403238",
-  "name": "MHH23 156",
-  "port": "HCMC",
-  "terminal": "",
-  "loa": 76.0,
-  "draught": 0,
-  "dest": "",
-  "ata": "2026-12-21T12:53+07:00",
-  "lastSeen": "2026-12-21T12:53+07:00",
-  "atd": "2026-12-21T12:53+07:00",
-  "departed": true
  }
 ]
