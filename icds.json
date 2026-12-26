@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:23+07:00",
+ "generatedAt": "2026-12-27T02:05+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,10 +23,10 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "HOANGQUAN18",
-     "mmsi": "574400322",
-     "loa": 79.0,
-     "draught": 0.0
+     "vessel": null,
+     "mmsi": null,
+     "loa": null,
+     "draught": null
     },
     {
      "id": "B2",
@@ -70,7 +70,7 @@
     }
    ],
    "overflow": [],
-   "alongside": 1,
+   "alongside": 0,
    "recent": [
     {
      "name": "HOANGQUAN18",
@@ -281,16 +281,16 @@
   {
    "name": "SOWATCO 17",
    "mmsi": "574400208",
-   "inRange": true,
-   "underway": true,
-   "sog": 3.6,
-   "lat": 10.777965,
-   "lon": 106.70884166666666,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.719908333333333,
+   "lon": 106.75692833333332,
    "loa": 58.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Saigon river (central)",
-   "lastSeen": "2026-12-26T20:17+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-12-26T02:36+07:00"
   },
   {
    "name": "SOWATCO 18",
@@ -340,27 +340,27 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.82248,
-   "lon": 106.75543166666667,
+   "lat": 10.823478333333332,
+   "lon": 106.75544666666666,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Trường Thọ channel — ICD row",
-   "lastSeen": "2026-12-26T20:17+07:00"
+   "lastSeen": "2026-12-27T01:59+07:00"
   },
   {
    "name": "SOWATCO DISCOVER",
    "mmsi": "574400188",
-   "inRange": true,
-   "underway": true,
-   "sog": 4.4,
-   "lat": 10.647001666666666,
-   "lon": 106.87244833333332,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.660236666666666,
+   "lon": 106.79689666666667,
    "loa": 85.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2026-12-26T20:10+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-12-23T23:54+07:00"
   },
   {
    "name": "SOWATCO EXPLORER",
@@ -452,27 +452,27 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.892975,
-   "lon": 106.84007,
+   "lat": 10.894113333333333,
+   "lon": 106.83995166666666,
    "loa": 0.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-26T20:02+07:00"
+   "lastSeen": "2026-12-27T01:58+07:00"
   },
   {
    "name": "SOWATCO PLATINUM 2",
    "mmsi": "574403748",
-   "inRange": false,
-   "underway": false,
-   "sog": null,
-   "lat": 10.645058333333333,
-   "lon": 106.80994833333332,
+   "inRange": true,
+   "underway": true,
+   "sog": 4.1,
+   "lat": 10.6468,
+   "lon": 106.87169333333333,
    "loa": 0.0,
-   "draught": 0,
+   "draught": 0.0,
    "dest": "",
-   "area": "last: HCMC (departed)",
-   "lastSeen": "2026-12-24T23:34+07:00"
+   "area": "Soài Rạp / Lòng Tàu channel",
+   "lastSeen": "2026-12-27T01:54+07:00"
   },
   {
    "name": "SOWATCO VENUS",
@@ -480,13 +480,13 @@
    "inRange": true,
    "underway": false,
    "sog": 0.0,
-   "lat": 10.88223,
-   "lon": 106.84563,
+   "lat": 10.882101666666667,
+   "lon": 106.84479,
    "loa": 80.0,
    "draught": 0.0,
    "dest": "",
    "area": "Bình Triệu reach — Saigon R.",
-   "lastSeen": "2026-12-26T20:00+07:00"
+   "lastSeen": "2026-12-27T01:55+07:00"
   },
   {
    "name": "SOWATCO-15",

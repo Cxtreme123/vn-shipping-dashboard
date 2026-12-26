@@ -1,70 +1,55 @@
 {
- "calls": 680,
- "ataCoverage": 0.988,
- "atdCoverage": 0.679,
- "planLinked": 0.035,
- "predictedEtd": 0.35,
- "dupSchedEtaShare": 0.671,
+ "calls": 701,
+ "ataCoverage": 0.989,
+ "atdCoverage": 0.686,
+ "planLinked": 0.037,
+ "predictedEtd": 0.348,
+ "dupSchedEtaShare": 0.655,
  "modalTeu4Share": 0.193,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 23,
+   "n": 19,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.76228,
-    106.80087
+    10.76095,
+    106.79942
    ],
-   "driftKm": 0.28,
-   "flag": false
-  },
-  {
-   "port": "HCMC",
-   "terminal": "VICT",
-   "n": 5,
-   "declared": [
-    10.7692,
-    106.7364
-   ],
-   "observedMedian": [
-    10.76839,
-    106.73372
-   ],
-   "driftKm": 0.31,
+   "driftKm": 0.11,
    "flag": false
   },
   {
    "port": "HCMC",
    "terminal": "Ben Nghe",
-   "n": 5,
+   "n": 8,
    "declared": [
     10.7617,
     106.7342
    ],
    "observedMedian": [
-    10.76158,
+    10.76331,
     106.73428
    ],
-   "driftKm": 0.02,
+   "driftKm": 0.18,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 8,
+   "n": 7,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57417,
-    107.02393
+    10.57277,
+    107.02297
    ],
-   "driftKm": 0.38,
+   "driftKm": 0.27,
    "flag": false
   },
   {
@@ -76,8 +61,8 @@
     107.0257
    ],
    "observedMedian": [
-    10.59778,
-    107.02351
+    10.59781,
+    107.02352
    ],
    "driftKm": 0.25,
    "flag": false
@@ -85,21 +70,21 @@
   {
    "port": "CAIMEP",
    "terminal": "Phuoc An",
-   "n": 7,
+   "n": 8,
    "declared": [
     10.616,
     107.0009
    ],
    "observedMedian": [
-    10.61977,
-    106.99745
+    10.6187,
+    106.99898
    ],
-   "driftKm": 0.56,
+   "driftKm": 0.36,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-26T20:23+07:00"
+ "generatedAt": "2026-12-27T02:05+07:00"
 }
