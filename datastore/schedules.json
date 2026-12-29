@@ -10,7 +10,7 @@
   "terminalHint": "Cat Lai",
   "pob": "00:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -23,7 +23,7 @@
   "terminalHint": "Cat Lai",
   "pob": "00:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -36,7 +36,7 @@
   "terminalHint": "Cat Lai",
   "pob": "01:00",
   "alongside": "03:00",
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -49,7 +49,7 @@
   "terminalHint": "Cat Lai",
   "pob": "03:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -61,8 +61,8 @@
   "port": "HCMC",
   "terminalHint": "Cat Lai",
   "pob": "03:30",
-  "alongside": "07:00",
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "alongside": null,
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -75,7 +75,7 @@
   "terminalHint": "Cat Lai",
   "pob": "03:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -83,12 +83,12 @@
   "vessel": "HAI TIAN LONG",
   "draught": 4.5,
   "loa": 98.0,
-  "wharf": "P/s1 - CL4",
+  "wharf": "P/s1 - CL7",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
   "pob": "10:30",
   "alongside": "14:00",
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -101,7 +101,7 @@
   "terminalHint": "Cat Lai",
   "pob": "17:30",
   "alongside": "20:30",
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -112,9 +112,9 @@
   "wharf": "P/s3 - CL7",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
-  "pob": "19:00",
+  "pob": "18:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -122,12 +122,12 @@
   "vessel": "PANCON BRIDGE",
   "draught": 9.0,
   "loa": 172.0,
-  "wharf": "P/s3 - CL4-5",
+  "wharf": "P/s3 - CL5",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
   "pob": "23:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -140,7 +140,7 @@
   "terminalHint": "TCTT",
   "pob": "12:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -153,20 +153,20 @@
   "terminalHint": "TCTT",
   "pob": "16:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
   "direction": "DEPARTING",
   "vessel": "SEASPAN BENEFACTOR",
-  "draught": 14.0,
+  "draught": 14.6,
   "loa": 337.0,
   "wharf": "CM3 - P/s3",
   "port": "CAIMEP",
   "terminalHint": "TCIT",
   "pob": "18:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -179,7 +179,7 @@
   "terminalHint": "TCIT",
   "pob": "19:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -192,7 +192,7 @@
   "terminalHint": "TCIT",
   "pob": "22:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -205,7 +205,7 @@
   "terminalHint": "Cat Lai",
   "pob": "01:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -218,7 +218,7 @@
   "terminalHint": "Cat Lai",
   "pob": "04:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -231,7 +231,7 @@
   "terminalHint": "Cat Lai",
   "pob": "09:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -244,7 +244,7 @@
   "terminalHint": "Cat Lai",
   "pob": "08:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -257,7 +257,7 @@
   "terminalHint": "Cat Lai",
   "pob": "08:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -265,12 +265,12 @@
   "vessel": "HAI TIAN LONG",
   "draught": 4.5,
   "loa": 98.0,
-  "wharf": "CL4 - P/s2",
+  "wharf": "CL7 - P/s2",
   "port": "HCMC",
   "terminalHint": "Cat Lai",
   "pob": "20:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -283,7 +283,7 @@
   "terminalHint": "Cat Lai",
   "pob": "06:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -296,7 +296,7 @@
   "terminalHint": "Cat Lai",
   "pob": "00:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -309,7 +309,20 @@
   "terminalHint": "Cat Lai",
   "pob": "03:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
+ },
+ {
+  "source": "tancangpilot",
+  "direction": "DEPARTING",
+  "vessel": "EVER CAST",
+  "draught": 7.2,
+  "loa": 173.0,
+  "wharf": "CL1 - P/s3",
+  "port": "HCMC",
+  "terminalHint": "Cat Lai",
+  "pob": "23:00",
+  "alongside": null,
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -322,7 +335,7 @@
   "terminalHint": "Cat Lai",
   "pob": "14:00",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  },
  {
   "source": "tancangpilot",
@@ -335,6 +348,6 @@
   "terminalHint": "Cat Lai",
   "pob": "14:30",
   "alongside": null,
-  "planDt": "2026-12-29T07:50:00+07:00"
+  "planDt": "2026-12-29T17:50:00+07:00"
  }
 ]
