@@ -1,25 +1,40 @@
 {
- "calls": 752,
+ "calls": 764,
  "ataCoverage": 0.979,
- "atdCoverage": 0.714,
- "planLinked": 0.032,
- "predictedEtd": 0.311,
- "dupSchedEtaShare": 0.661,
- "modalTeu4Share": 0.166,
+ "atdCoverage": 0.681,
+ "planLinked": 0.031,
+ "predictedEtd": 0.346,
+ "dupSchedEtaShare": 0.657,
+ "modalTeu4Share": 0.157,
  "berthDrift": [
   {
    "port": "HCMC",
    "terminal": "Cat Lai",
-   "n": 16,
+   "n": 15,
    "declared": [
     10.7614,
     106.7985
    ],
    "observedMedian": [
-    10.75976,
-    106.79901
+    10.7597,
+    106.79889
    ],
    "driftKm": 0.19,
+   "flag": false
+  },
+  {
+   "port": "HCMC",
+   "terminal": "Tan Thuan",
+   "n": 5,
+   "declared": [
+    10.7415,
+    106.745
+   ],
+   "observedMedian": [
+    10.7407,
+    106.74577
+   ],
+   "driftKm": 0.12,
    "flag": false
   },
   {
@@ -31,7 +46,7 @@
     106.7364
    ],
    "observedMedian": [
-    10.77131,
+    10.77129,
     106.73589
    ],
    "driftKm": 0.24,
@@ -40,16 +55,16 @@
   {
    "port": "CAIMEP",
    "terminal": "Gemalink",
-   "n": 6,
+   "n": 5,
    "declared": [
     10.4978,
     107.0014
    ],
    "observedMedian": [
-    10.49762,
-    107.00083
+    10.49469,
+    107.00071
    ],
-   "driftKm": 0.06,
+   "driftKm": 0.35,
    "flag": false
   },
   {
@@ -61,45 +76,45 @@
     107.0289
    ],
    "observedMedian": [
-    10.53486,
-    107.02815
+    10.53263,
+    107.02651
    ],
-   "driftKm": 0.39,
+   "driftKm": 0.68,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SP-PSA",
-   "n": 5,
+   "n": 7,
    "declared": [
     10.5707,
     107.0242
    ],
    "observedMedian": [
-    10.57544,
-    107.0248
+    10.57381,
+    107.02362
    ],
-   "driftKm": 0.53,
+   "driftKm": 0.35,
    "flag": false
   },
   {
    "port": "CAIMEP",
    "terminal": "SITV",
-   "n": 8,
+   "n": 7,
    "declared": [
     10.5985,
     107.0257
    ],
    "observedMedian": [
-    10.59773,
-    107.02437
+    10.59783,
+    107.02354
    ],
-   "driftKm": 0.17,
+   "driftKm": 0.25,
    "flag": false
   }
  ],
  "berthDriftFlagged": 0,
  "status": "PASS",
  "warnings": [],
- "generatedAt": "2026-12-31T06:41+07:00"
+ "generatedAt": "2026-12-31T08:16+07:00"
 }
