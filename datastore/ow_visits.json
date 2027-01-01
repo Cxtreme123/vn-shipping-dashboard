@@ -2431,23 +2431,6 @@
    "terminal": "",
    "atd": "2027-01-01T06:03+07:00"
   },
-  "574401495|CAIMEP": {
-   "mmsi": "574401495",
-   "port": "CAIMEP",
-   "ata": "2026-12-25T20:41+07:00",
-   "name": "CAI",
-   "imo": "",
-   "type": 70,
-   "loa": 68.0,
-   "draught": 0.0,
-   "dest": "",
-   "lat": 10.542048333333334,
-   "lon": 107.03060166666667,
-   "lastSeen": "2026-12-25T20:41+07:00",
-   "departed": true,
-   "terminal": "TCIT",
-   "atd": "2026-12-25T20:41+07:00"
-  },
   "529949000|HCMC": {
    "mmsi": "529949000",
    "port": "HCMC",
@@ -2805,23 +2788,6 @@
    "terminal": "",
    "atd": "2026-12-31T15:52+07:00"
   },
-  "574431000|HCMC": {
-   "mmsi": "574431000",
-   "port": "HCMC",
-   "ata": "2026-12-15T18:37+07:00",
-   "name": "AN PHU OCEAN",
-   "imo": "9548108",
-   "type": 70,
-   "loa": 97.0,
-   "draught": 3.8,
-   "dest": "HCM",
-   "lat": 10.747133333333332,
-   "lon": 106.781115,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "",
-   "atd": "2026-12-25T21:03+07:00"
-  },
   "574400899|HCMC": {
    "mmsi": "574400899",
    "port": "HCMC",
@@ -2974,23 +2940,6 @@
    "departed": true,
    "terminal": "",
    "atd": "2026-12-28T07:05+07:00"
-  },
-  "574001170|HCMC": {
-   "mmsi": "574001170",
-   "port": "HCMC",
-   "ata": "2026-12-17T00:22+07:00",
-   "name": "TD SUNSHINE",
-   "imo": "9629471",
-   "type": 70,
-   "loa": 108.0,
-   "draught": 3.8,
-   "dest": "HCM",
-   "lat": 10.729903333333334,
-   "lon": 106.76376666666667,
-   "lastSeen": "2026-12-25T21:04+07:00",
-   "departed": true,
-   "terminal": "",
-   "atd": "2026-12-25T21:04+07:00"
   },
   "574401383|CAIMEP": {
    "mmsi": "574401383",
@@ -5389,23 +5338,6 @@
    "terminal": "",
    "atd": "2026-12-26T20:18+07:00"
   },
-  "563296500|CAIMEP": {
-   "mmsi": "563296500",
-   "port": "CAIMEP",
-   "ata": "2026-12-24T15:59+07:00",
-   "name": "ONE FOREVER",
-   "imo": "9944807",
-   "type": 71,
-   "loa": 366.0,
-   "draught": 12.0,
-   "dest": "VNCMP",
-   "lat": 10.536663333333333,
-   "lon": 107.02826,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "TCIT",
-   "atd": "2026-12-25T21:03+07:00"
-  },
   "538010975|CAIMEP": {
    "mmsi": "538010975",
    "port": "CAIMEP",
@@ -5440,40 +5372,6 @@
    "terminal": "SITV",
    "atd": "2026-12-26T07:06+07:00"
   },
-  "636023062|CAIMEP": {
-   "mmsi": "636023062",
-   "port": "CAIMEP",
-   "ata": "2026-12-24T16:00+07:00",
-   "name": "KOSTAS K",
-   "imo": "9260469",
-   "type": 71,
-   "loa": 353.0,
-   "draught": 9.8,
-   "dest": "VNDNA - CNXIM",
-   "lat": 10.615316666666667,
-   "lon": 107.00181666666667,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "Phuoc An",
-   "atd": "2026-12-25T21:03+07:00"
-  },
-  "574015027|CAIMEP": {
-   "mmsi": "574015027",
-   "port": "CAIMEP",
-   "ata": "2026-12-24T16:00+07:00",
-   "name": "DINH GIA 79",
-   "imo": "",
-   "type": null,
-   "loa": 120.0,
-   "draught": 0.0,
-   "dest": "",
-   "lat": 10.650453333333333,
-   "lon": 107.01506333333333,
-   "lastSeen": "2026-12-25T21:04+07:00",
-   "departed": true,
-   "terminal": "",
-   "atd": "2026-12-25T21:04+07:00"
-  },
   "574012376|HCMC": {
    "mmsi": "574012376",
    "port": "HCMC",
@@ -5490,23 +5388,6 @@
    "departed": true,
    "terminal": "",
    "atd": "2026-12-28T13:50+07:00"
-  },
-  "574404386|HCMC": {
-   "mmsi": "574404386",
-   "port": "HCMC",
-   "ata": "2026-12-25T00:26+07:00",
-   "name": "TU LINH 68",
-   "imo": "",
-   "type": 70,
-   "loa": 79.0,
-   "draught": 4.8,
-   "dest": "NGHI SON   ,QUANGNIH",
-   "lat": 10.744405,
-   "lon": 106.74891833333332,
-   "lastSeen": "2026-12-25T21:02+07:00",
-   "departed": true,
-   "terminal": "Tan Thuan",
-   "atd": "2026-12-25T21:02+07:00"
   },
   "574015262|HCMC": {
    "mmsi": "574015262",
@@ -5678,23 +5559,6 @@
    "terminal": "SITV",
    "atd": "2026-12-31T08:14+07:00"
   },
-  "636093367|CAIMEP": {
-   "mmsi": "636093367",
-   "port": "CAIMEP",
-   "ata": "2026-12-25T00:27+07:00",
-   "name": "SHANGHAI EXPRESS",
-   "imo": "9501368",
-   "type": 71,
-   "loa": 366.0,
-   "draught": 14.0,
-   "dest": "VNVUT>>MYTPP",
-   "lat": 10.514498333333334,
-   "lon": 107.01255833333333,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "CMIT",
-   "atd": "2026-12-25T21:03+07:00"
-  },
   "412050990|CAIMEP": {
    "mmsi": "412050990",
    "port": "CAIMEP",
@@ -5780,23 +5644,6 @@
    "terminal": "",
    "atd": "2026-12-27T20:30+07:00"
   },
-  "574387000|HCMC": {
-   "mmsi": "574387000",
-   "port": "HCMC",
-   "ata": "2026-12-25T06:00+07:00",
-   "name": "BIENDONG STAR",
-   "imo": "9228289",
-   "type": 70,
-   "loa": 121.0,
-   "draught": 8.2,
-   "dest": "HPG VN",
-   "lat": 10.707583333333334,
-   "lon": 106.74911666666667,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "Tan Cang Hiep Phuoc",
-   "atd": "2026-12-25T21:03+07:00"
-  },
   "563347200|HCMC": {
    "mmsi": "563347200",
    "port": "HCMC",
@@ -5813,23 +5660,6 @@
    "departed": true,
    "terminal": "",
    "atd": "2026-12-29T19:46+07:00"
-  },
-  "563259400|HCMC": {
-   "mmsi": "563259400",
-   "port": "HCMC",
-   "ata": "2026-12-25T06:00+07:00",
-   "name": "YM CELEBRITY",
-   "imo": "9864502",
-   "type": 74,
-   "loa": 210.0,
-   "draught": 10.3,
-   "dest": "HKHKG>VNCLI",
-   "lat": 10.761848333333335,
-   "lon": 106.798695,
-   "lastSeen": "2026-12-25T21:04+07:00",
-   "departed": true,
-   "terminal": "Cat Lai",
-   "atd": "2026-12-25T21:04+07:00"
   },
   "574013307|HCMC": {
    "mmsi": "574013307",
@@ -5949,23 +5779,6 @@
    "departed": true,
    "terminal": "Phuoc An",
    "atd": "2027-01-01T06:24+07:00"
-  },
-  "477466300|HCMC": {
-   "mmsi": "477466300",
-   "port": "HCMC",
-   "ata": "2026-12-25T13:14+07:00",
-   "name": "SITC SHANDONG",
-   "imo": "9691113",
-   "type": 71,
-   "loa": 172.0,
-   "draught": 9.0,
-   "dest": "VN SGN",
-   "lat": 10.760673333333333,
-   "lon": 106.795855,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "Cat Lai",
-   "atd": "2026-12-25T21:03+07:00"
   },
   "574403777|HCMC": {
    "mmsi": "574403777",
@@ -6137,23 +5950,6 @@
    "terminal": "SSIT",
    "atd": "2026-12-26T07:09+07:00"
   },
-  "574015334|CAIMEP": {
-   "mmsi": "574015334",
-   "port": "CAIMEP",
-   "ata": "2026-12-25T13:14+07:00",
-   "name": "THANG LOI 158",
-   "imo": "",
-   "type": 70,
-   "loa": 0.0,
-   "draught": 0.0,
-   "dest": "",
-   "lat": 10.59871,
-   "lon": 107.02286333333333,
-   "lastSeen": "2026-12-25T21:02+07:00",
-   "departed": true,
-   "terminal": "SITV",
-   "atd": "2026-12-25T21:02+07:00"
-  },
   "574401086|HCMC": {
    "mmsi": "574401086",
    "port": "HCMC",
@@ -6290,23 +6086,6 @@
    "terminal": "Ben Nghe",
    "atd": "2026-12-27T02:02+07:00"
   },
-  "477871900|HCMC": {
-   "mmsi": "477871900",
-   "port": "HCMC",
-   "ata": "2026-12-25T21:01+07:00",
-   "name": "ASL PEONY",
-   "imo": "9935870",
-   "type": 71,
-   "loa": 172.0,
-   "draught": 7.5,
-   "dest": "HO CHI MINH",
-   "lat": 10.6404,
-   "lon": 106.76063333333333,
-   "lastSeen": "2026-12-25T21:01+07:00",
-   "departed": true,
-   "terminal": "SPCT",
-   "atd": "2026-12-25T21:01+07:00"
-  },
   "574404254|HCMC": {
    "mmsi": "574404254",
    "port": "HCMC",
@@ -6409,23 +6188,6 @@
    "terminal": "SPCT",
    "atd": "2026-12-27T02:02+07:00"
   },
-  "574911000|CAIMEP": {
-   "mmsi": "574911000",
-   "port": "CAIMEP",
-   "ata": "2026-12-25T21:03+07:00",
-   "name": "NEW SUN GREEN 03",
-   "imo": "9527350",
-   "type": 79,
-   "loa": 100.0,
-   "draught": 5.0,
-   "dest": "VUNG TAU",
-   "lat": 10.61914,
-   "lon": 106.99782333333333,
-   "lastSeen": "2026-12-25T21:03+07:00",
-   "departed": true,
-   "terminal": "Phuoc An",
-   "atd": "2026-12-25T21:03+07:00"
-  },
   "574402044|CAIMEP": {
    "mmsi": "574402044",
    "port": "CAIMEP",
@@ -6442,23 +6204,6 @@
    "departed": true,
    "terminal": "Phuoc An",
    "atd": "2026-12-26T02:00+07:00"
-  },
-  "574014924|CAIMEP": {
-   "mmsi": "574014924",
-   "port": "CAIMEP",
-   "ata": "2026-12-25T20:57+07:00",
-   "name": "HAI PHAT 135",
-   "imo": "",
-   "type": 70,
-   "loa": 120.0,
-   "draught": 8.1,
-   "dest": "VUNG-TAU",
-   "lat": 10.637196666666666,
-   "lon": 107.01599166666666,
-   "lastSeen": "2026-12-25T20:57+07:00",
-   "departed": true,
-   "terminal": "",
-   "atd": "2026-12-25T20:57+07:00"
   },
   "574015418|CAIMEP": {
    "mmsi": "574015418",
@@ -18038,5 +17783,5 @@
    "atd": "2027-01-01T06:48+07:00"
   }
  },
- "updatedAt": "2027-01-01T14:10+07:00"
+ "updatedAt": "2027-01-01T23:55+07:00"
 }
