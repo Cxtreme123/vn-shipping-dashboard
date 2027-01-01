@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:50+07:00",
+ "generatedAt": "2027-01-01T14:10+07:00",
  "icds": [
   {
    "id": "ICDSOTRANS",
@@ -23,10 +23,10 @@
      "lenM": 82,
      "draftM": null,
      "maxDwt": 1500,
-     "vessel": "CAI MEP 29",
-     "mmsi": "574401548",
-     "loa": 0.0,
-     "draught": 0.0
+     "vessel": null,
+     "mmsi": null,
+     "loa": null,
+     "draught": null
     },
     {
      "id": "B2",
@@ -70,14 +70,14 @@
     }
    ],
    "overflow": [],
-   "alongside": 1,
+   "alongside": 0,
    "recent": [
     {
      "name": "CAI MEP 29",
      "mmsi": "574401548",
      "ata": "2027-01-01T06:48+07:00",
-     "atd": null,
-     "departed": false,
+     "atd": "2027-01-01T06:48+07:00",
+     "departed": true,
      "stayH": 0.0,
      "loa": 0,
      "draught": 0
@@ -233,7 +233,7 @@
    "loa": 71.0,
    "draught": 0,
    "dest": "",
-   "area": "last: HAIPHONG (AIS silent)",
+   "area": "last: HAIPHONG (departed)",
    "lastSeen": "2027-01-01T06:32+07:00"
   },
   {
@@ -295,16 +295,16 @@
   {
    "name": "SOWATCO 18",
    "mmsi": "574400316",
-   "inRange": true,
-   "underway": true,
-   "sog": 5.3,
-   "lat": 10.627711666666666,
-   "lon": 106.83123,
+   "inRange": false,
+   "underway": false,
+   "sog": null,
+   "lat": 10.766531666666667,
+   "lon": 106.73362166666668,
    "loa": 0.0,
-   "draught": 0.0,
+   "draught": 0,
    "dest": "",
-   "area": "Soài Rạp / Lòng Tàu channel",
-   "lastSeen": "2027-01-01T06:49+07:00"
+   "area": "last: HCMC (departed)",
+   "lastSeen": "2026-12-30T04:16+07:00"
   },
   {
    "name": "SOWATCO 20",
@@ -449,7 +449,7 @@
   {
    "name": "SOWATCO PLATINUM 1",
    "mmsi": "574403747",
-   "inRange": true,
+   "inRange": false,
    "underway": false,
    "sog": 0.4,
    "lat": 10.626313333333334,
