@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:38+07:00",
+ "generatedAt": "2027-01-02T22:34+07:00",
  "dataMode": "live",
  "schedSources": [
   "tancangpilot"
@@ -27,7 +27,7 @@
    "month": "2026-09"
   },
   "HCMC": {
-   "factor": 0.701,
+   "factor": 0.699,
    "days": 14,
    "anchor": 907692,
    "region": "Southeast (HCMC · Dong Nai)",
@@ -102,21 +102,21 @@
    "id": "ais-hcmc",
    "label": "AIS snapshot · Ho Chi Minh (Cat Lai)",
    "ok": true,
-   "rows": 207,
+   "rows": 203,
    "err": ""
   },
   {
    "id": "ais-caimep",
    "label": "AIS snapshot · Cai Mep - Thi Vai",
    "ok": true,
-   "rows": 137,
+   "rows": 136,
    "err": ""
   },
   {
    "id": "ais-fleet",
    "label": "AIS snapshot · SOWATCO fleet (wide SE box)",
    "ok": true,
-   "rows": 468,
+   "rows": 462,
    "err": ""
   },
   {
